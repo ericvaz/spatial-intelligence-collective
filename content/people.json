@@ -734,6 +734,23 @@
    "scholar": null,
    "bio": "",
    "research": ""
+  },
+  {
+   "id": "tim-schwanen",
+   "name": "Tim Schwanen",
+   "sort": "Schwanen",
+   "category": "honorary",
+   "position": "Professor of Transport Studies and Geography",
+   "institution": "University of Oxford",
+   "country": "United Kingdom",
+   "strange": null,
+   "orcid": "0000-0001-7376-5854",
+   "openalex": [
+    "A5017565781"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
   }
  ]
 }

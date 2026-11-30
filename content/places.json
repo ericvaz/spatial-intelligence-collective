@@ -160,6 +160,11 @@
    "city": "Saclay",
    "lat": 48.7113,
    "lon": 2.1708
+  },
+  "University of Oxford": {
+   "city": "Oxford",
+   "lat": 51.7548,
+   "lon": -1.2544
   }
  }
 }
