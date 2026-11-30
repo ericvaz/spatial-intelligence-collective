@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "updated": "2026-11-26",
+ "updated": "2026-11-29",
  "policy": "Matched by ORCID. Works deduplicated by OpenAlex ID, DOI and title. Counts include articles, reviews, books, book chapters and conference papers.",
  "members_indexed": [
   "eric-vaz",
@@ -39,7 +39,8 @@
   "richard-shaker",
   "andre-samora-arvela",
   "bruno-damasio",
-  "fernando-bacao"
+  "fernando-bacao",
+  "andre-torre"
  ],
  "author_ids": {
   "eric-vaz": [
@@ -168,12 +169,15 @@
   ],
   "fernando-bacao": [
    "A5053763560"
+  ],
+  "andre-torre": [
+   "A5003139487"
   ]
  },
  "totals": {
-  "publications": 5843,
-  "citations": 299087,
-  "multi_fellow": 135
+  "publications": 6381,
+  "citations": 313731,
+  "multi_fellow": 136
  },
  "multi_fellow": [
   {
@@ -757,6 +761,18 @@
    "members": [
     "greg-rybarczyk",
     "richard-shaker"
+   ]
+  },
+  {
+   "title": "Conclusion",
+   "year": 2020,
+   "type": "book-chapter",
+   "venue": "Routledge eBooks",
+   "doi": "https://doi.org/10.4324/9780429464102-17",
+   "openalex": "W3112762524",
+   "members": [
+    "alessandra-faggian",
+    "andre-torre"
    ]
   },
   {
@@ -1853,6 +1869,8 @@
   "urbanhabitatsandtheinjurylandscape": "https://doi.org/10.1016/j.habitatint.2016.04.006",
   "analysisofwetlandlandcoverchangeingreatlakesurbanareasusingselforganizingmaps": "https://doi.org/10.3390/rs13244960",
   "didcovid19lockdownpositivelyaffecttheurbanenvironmentandunsustainabledevelopmentgoals": "https://doi.org/10.1371/journal.pone.0274621",
+  "traumaticbraininjuryabuseandpoorsustainedattentioninyouthandyoungadultswhopreviouslyexperi": "https://doi.org/10.1089/neur.2020.0030",
+  "spatialspilloversandknowledgestructures": "https://doi.org/10.1007/978-3-031-76906-1_2",
   "amultilevelspatialurbanpressureanalysisofthegizapyramidplateauinegypt": "https://doi.org/10.1080/1743873x.2011.553285",
   "ageographicalexplorationofenvironmentalandlandusecharacteristicsofsuicideinthegreatertoron": "https://doi.org/10.1016/j.psychres.2020.112790",
   "crossroadsoftourismacomplexspatialsystemsanalysisoftourismandurbansprawlinthealgarve": "https://doi.org/10.1504/ijsd.2011.041963",
@@ -1863,7 +1881,6 @@
   "archaeologicalsitesinsmalltownsasustainabilityassessmentofnorthumberlandcounty": "https://doi.org/10.3390/su12052018",
   "tourismclimatechangeandwellbeingtheproductsdiversityasanopportunity": "https://doi.org/10.1007/978-3-031-19871-7_7",
   "usinggistowardsthecharacterizationandsoilmappingofthecaiairrigationperimeter": "https://doi.org/10.3390/su8040368",
-  "traumaticbraininjuryabuseandpoorsustainedattentioninyouthandyoungadultswhopreviouslyexperi": "https://doi.org/10.1089/neur.2020.0030",
   "mumbaisbusinesslandscapeaspatialanalyticalapproachtourbanisation": "https://doi.org/10.1016/j.heliyon.2021.e07522",
   "geographyofhappinessaspatialanalysisofsubjectivewellbeing": "https://doi.org/10.1007/978-3-031-19871-7",
   "urbanhabitatsandfoodinsecuritylessonslearnedthroughoutapandemic": "https://doi.org/10.1016/j.habitatint.2023.102779",
@@ -1871,33 +1888,32 @@
   "artificialterrariumsasurbanhabitatsinnovativesolutionsforenvironmentaleconomicandsocialdev": "https://doi.org/10.1016/j.habitatint.2024.103017",
   "innovationsinspatialanalysistheimpactofgisandpythoninknowledgesocieties": "https://doi.org/10.1007/978-3-031-76906-1_6",
   "technologicaladvancementsandknowledgedistribution": "https://doi.org/10.1007/978-3-031-76906-1_7",
-  "spatialspilloversandknowledgestructures": "https://doi.org/10.1007/978-3-031-76906-1_2",
   "howcorporationsdealwithreportingsustainabilityassessmentusingthemulticriterialogisticbiplo": "https://doi.org/10.3390/systems3010006",
   "historicoculturalsustainabilityandurbandynamics": "https://doi.org/10.1007/978-90-481-2419-0_8",
   "marsterraformingageographicinformationsystemsframework": "https://doi.org/10.1016/j.lssr.2019.12.001",
   "resilienceandregionaldynamicsaninternationalapproachtoanewresearchagenda": "https://doi.org/10.1007/978-3-319-95135-5",
   "mergingentropyinselforganisationageographicalapproach": "https://doi.org/10.1007/978-3-319-95135-5_9",
-  "modellingtheimpactoftemperatureunderclimatechangescenariosonnativeandinvasivevascularveget": "https://doi.org/10.3390/geomatics2040022",
   "touristsresidentsandexpertsrethinkthefutureofmediterraneanregionsaquestionofregionalintell": "https://doi.org/10.1007/978-3-030-36479-3_8",
   "theuseofgravityconceptsforagriculturallandusedynamicsacasestudyonthealgarve": "https://doi.org/10.1504/ijfip.2012.046113",
   "regionalintelligencespatialanalysisandanthropogenicregionalchallengesinthedigitalage": "https://doi.org/10.1007/978-3-030-36479-3",
   "recoveringancientlandscapesincoastalzonesforculturaltourismaspatialanalysis": "https://doi.org/10.1007/978-3-030-36479-3_2",
   "spatialanalysesforpolicyevaluationoftheruralworldportugueseagricultureinthelastdecade": "https://doi.org/10.1007/978-3-7908-2422-3_6",
   "pollensleuthingforterrestrialplantsurveyslocatingplantpopulationsbyexploitingpollenmovemen": "https://doi.org/10.1002/aps3.1020",
+  "modellingtheimpactoftemperatureunderclimatechangescenariosonnativeandinvasivevascularveget": "https://doi.org/10.3390/geomatics2040022",
   "conclusionresiliencewhatsnext": "https://doi.org/10.1007/978-3-319-95135-5_13",
   "heritagepreservationforlocalknowledgeandinnovation": "https://doi.org/10.1007/978-3-031-76906-1_9",
   "historicalpathdependenciesandplacetheoryinknowledgesocieties": "https://doi.org/10.1007/978-3-031-76906-1_4",
   "happinessgeographydefiningthefield": "https://doi.org/10.1007/978-3-031-19871-7_1",
   "aspatialanalysisoftheinstagramhashtaghappyanassessmentoftoronto": "https://doi.org/10.1007/978-3-031-19871-7_2",
   "canadianregionalscience20": "https://doi.org/10.1007/978-981-33-4098-5_3",
-  "sustainabledevelopmentinsoutherneuropespatialanalysisofregionalchallenges": "https://doi.org/10.1007/978-3-662-62177-6",
   "regionalandurbanchangeandgeographicalinformationsystemsandscienceananalysisofnortherncanad": "https://doi.org/10.1007/978-3-032-19211-0",
-  "faithpolicyandsuicideamachinelearningandspatialanalysisapproachofreligiousaffiliationandsu": "https://doi.org/10.1016/j.habitatint.2024.103119",
   "introductionresilienceconceptsandgeography": "https://doi.org/10.1007/978-3-319-95135-5_1",
   "agovernaoemsiocasodagestodasconveneseacordosdesadedoalgarve": "https://doi.org/10.17013/risti.15.69-81",
   "introductionregionalintelligenceanewkindofscience": "https://doi.org/10.1007/978-3-030-36479-3_1",
+  "sustainabledevelopmentinsoutherneuropespatialanalysisofregionalchallenges": "https://doi.org/10.1007/978-3-662-62177-6",
   "dynamicsustainabilitybacktohistorytoadvocateforsmallandmediumsizedtowns": "https://doi.org/10.1007/978-981-33-4098-5_4",
   "thespatialinstitutionalarchitectureoffirmsinnovativebehaviour": "https://doi.org/10.1007/978-3-642-37819-5_3",
+  "faithpolicyandsuicideamachinelearningandspatialanalysisapproachofreligiousaffiliationandsu": "https://doi.org/10.1016/j.habitatint.2024.103119",
   "theemergenceofglobalknowledgenetworksandcollaborationplatforms": "https://doi.org/10.1007/978-3-031-76906-1_5",
   "thesubjectivewellbeinginnorthafricaandtheimpactsonagricultureandurbanland": "https://doi.org/10.1007/978-3-031-19871-7_3",
   "urbansprawlintotheniagararegionurbanencroachmentonagriculture": "https://doi.org/10.1007/978-3-031-24731-6_2",

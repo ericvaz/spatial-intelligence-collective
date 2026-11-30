@@ -155,6 +155,11 @@
    "city": "Porto",
    "lat": 41.1474,
    "lon": -8.6127
+  },
+  "Université Paris-Saclay": {
+   "city": "Saclay",
+   "lat": 48.7113,
+   "lon": 2.1708
   }
  }
 }

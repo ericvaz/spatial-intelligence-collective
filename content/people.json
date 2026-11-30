@@ -716,6 +716,24 @@
    "scholar": "sFoh1WAAAAAJ",
    "bio": "",
    "research": ""
+  },
+  {
+   "id": "andre-torre",
+   "name": "André Torre",
+   "sort": "Torre",
+   "category": "honorary",
+   "position": "Research Director",
+   "institution": "Université Paris-Saclay",
+   "country": "France",
+   "strange": null,
+   "orcid": "0000-0001-5644-7520",
+   "openalex": [
+    "A5003139487",
+    "A5152310275"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
   }
  ]
 }
