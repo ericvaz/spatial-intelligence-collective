@@ -4,7 +4,7 @@
   content/people.json    every member, their roles and profile links (edit by hand)
   content/openalex.json  dated research snapshot (refresh with tools/fetch_openalex.py)
   content/director.json  Eric Vaz's curated record and Springer volumes
-  content/strange.json   essays published on STRANGE's Substack (refresh with tools/fetch_strange.py)
+  content/strange.json   pieces published in the STRANGE journal (refresh with tools/fetch_strange.py)
 
 Writes people/, strange/, publications/, sitemap.xml and robots.txt, and fills
 the marked <!--b:...--> regions of index.html, so the counts, people lists and
@@ -254,24 +254,24 @@ write('people/index.html', page(
     f'The director, {N_FELLOWS} fellows and doctoral researchers of the Spatial Intelligence Collective, at {N_UNIS} universities in {N_COUNTRIES} countries.',
     people_body, 'people', jsonld=people_ld))
 
-# ================================================================== STRANGE essays (from Substack)
-SUBSTACK = 'https://strangemagazine.substack.com'
+# ================================================================== STRANGE pieces (from the journal's feed)
+JOURNAL = 'https://journals.library.torontomu.ca/index.php/strange'   # TMU Libraries' OJS
 ESSAYS_SHOWN = 6
 ISSUE_CAPTION = '<figcaption><b>Issue 01</b> · Winter 2026 <span class="status">Published in instalments</span></figcaption>'
 
 
 def essays_block():
-    """The list under the cover: newest first, author over title, each opening the essay on Substack."""
+    """The list under the cover: newest first, author over title, each opening the piece on the journal (same tab)."""
     if not STRANGE_POSTS:
         return ''
     li = ''.join(
-        f'<li><a class="essay" href="{esc(e["url"])}" target="_blank" rel="noopener">'
+        f'<li><a class="essay" href="{esc(e["url"])}">'
         + (f'<span class="e-author">{esc(e["author"])}</span>' if e['author'] else '')
         + f'<span class="e-title">{esc(e["title"])}</span><span class="e-arrow" aria-hidden="true">↗</span></a></li>'
         for e in STRANGE_POSTS[:ESSAYS_SHOWN])
-    more = (f'<p class="essays-all"><a href="{SUBSTACK}/archive" target="_blank" rel="noopener">All essays on Substack</a></p>'
+    more = (f'<p class="essays-all"><a href="{JOURNAL}/issue/current">All pieces in the current issue</a></p>'
             if len(STRANGE_POSTS) > ESSAYS_SHOWN else '')
-    return (f'<section class="essays" aria-labelledby="essays-h"><h3 id="essays-h">The essays</h3>'
+    return (f'<section class="essays" aria-labelledby="essays-h"><h3 id="essays-h">In this issue</h3>'
             f'<ul class="essay-list">{li}</ul>{more}</section>')
 
 
@@ -287,6 +287,10 @@ strange_body = f"""<div class="strange-band strange-page">
         <p class="label">The Collective's magazine</p>
         <h1><img class="wordmark" src="../assets/strange/wordmark.svg" alt="STRANGE" width="300" height="51"></h1>
         <p class="tagline">Space, place, and imagination.</p>
+        <div class="cta">
+          <a class="btn solid" href="{JOURNAL}">Read STRANGE</a>
+          <a class="btn" href="#submit">Write for STRANGE</a>
+        </div>
       </div>
       <div class="cover-col">
       <figure class="issue">
@@ -297,7 +301,7 @@ strange_body = f"""<div class="strange-band strange-page">
       </div>
       <div class="s-body">
         <p class="lede">STRANGE explores space, place, and imagination through essays, images, letters, and conversations. It welcomes short reflections as well as longer contributions, and it gives the stranger problems of spatial analysis a place to be thought through in public.</p>
-        <p class="note">STRANGE is an editorially curated magazine published by the Spatial Intelligence Collective.</p>
+        <p class="note">STRANGE is an editorially curated magazine of the Spatial Intelligence Collective, published with the support of TMU Libraries on the <a href="{JOURNAL}">STRANGE journal site</a>.</p>
       </div>
     </div>
   </div>
@@ -317,22 +321,21 @@ strange_body = f"""<div class="strange-band strange-page">
   <div class="wrap">
     <p class="label">Contributing</p>
     <h2>Write for STRANGE.</h2>
-    <p class="lede muted">Submission guidelines and a submission form will be published here before Issue 01 appears. Until then, contributors can <a href="mailto:evaz@torontomu.ca?subject=STRANGE%20contribution">write to the editors</a> with a short description of their idea.</p>
+    <p class="lede muted">STRANGE welcomes essays, fiction, photography, maps, artwork, letters, and conversations. Read the <a href="{JOURNAL}/about/submissions">guidelines for contributors</a> on the journal site, or <a href="mailto:evaz@torontomu.ca?subject=STRANGE%20contribution">write to the editors</a> with a short description of your idea.</p>
   </div>
 </section>
 
 <section id="issues">
   <div class="wrap">
     <p class="label">Issues</p>
-    <!-- When Issue 01 is published, give it a page at strange/issue-01/ and list it here, newest first:
-         <li><a href="issue-01/"><img src="../assets/strange/strange-01-sm.webp" alt="STRANGE Issue 01 cover">Issue 01 · Winter 2027</a></li> -->
-    <ul class="archive"></ul>
-    <p class="muted">Issue 01 is appearing in instalments on <a href="https://strangemagazine.substack.com" target="_blank" rel="noopener">Substack</a>. The essays will be collected in a single PDF once the issue is complete.</p>
+    <!-- Each issue lives on the journal; list it here, newest first, with its cover and the journal's issue page. -->
+    <ul class="archive"><li><a href="{JOURNAL}/issue/view/174"><img src="../assets/strange/strange-01-sm.webp" width="600" height="800" loading="lazy" alt="Cover of STRANGE Issue 01">Issue 01 · Winter 2026</a></li></ul>
+    <p class="muted">Issue 01 is appearing in instalments on the <a href="{JOURNAL}">STRANGE journal site</a>, and each piece is added there as it is published. All issues are kept in the <a href="{JOURNAL}/issue/archive">journal's archive</a>.</p>
   </div>
 </section>"""
 strange_ld = {'@context': 'https://schema.org', '@type': 'Periodical', 'name': 'STRANGE',
               'description': 'The magazine of the Spatial Intelligence Collective: space, place, and imagination.',
-              'url': f'{SITE}/strange/', 'image': f'{SITE}/assets/strange/strange-01.webp',
+              'url': f'{SITE}/strange/', 'sameAs': JOURNAL, 'image': f'{SITE}/assets/strange/strange-01.webp',
               'publisher': {'@type': 'Organization', 'name': 'Spatial Intelligence Collective', 'url': f'{SITE}/'},
               'editor': {'@type': 'Person', 'name': director_p[0]['name']} if director_p else None}
 write('strange/index.html', page(
@@ -506,7 +509,7 @@ write('learn/index.html', page(
 # ================================================================== about/
 FAQ = [
     ('What is the Spatial Intelligence Collective?',
-     'The Spatial Intelligence Collective (SIC) is an international network of researchers and practitioners who study cities and regions as complex adaptive systems through geocomputation, GeoAI, spatial statistics, and spatial econometrics. It grew out of the Laboratory for Geocomputation at Toronto Metropolitan University. SIC is preparing the first issue of STRANGE, a magazine of space, place, and imagination, and maintains the SIC Lab, an open resource for spatial data and methods.'),
+     'The Spatial Intelligence Collective (SIC) is an international network of researchers and practitioners who study cities and regions as complex adaptive systems through geocomputation, GeoAI, spatial statistics, and spatial econometrics. It grew out of the Laboratory for Geocomputation at Toronto Metropolitan University. SIC publishes STRANGE, a magazine of space, place, and imagination, with the support of TMU Libraries, and maintains the SIC Lab, an open resource for spatial data and methods.'),
     ('Is SIC a university research centre?',
      'SIC is a faculty-led research network and has no formal research centre status at Toronto Metropolitan University or any other institution. It is unincorporated, has no employees, holds no funds, and signs no contracts of its own; any funding for its activities is held by an eligible host institution under that institution\'s rules. Members take part in their individual capacities, and membership does not imply that their institutions endorse SIC.'),
     ('Who leads the Collective?',

@@ -1,12 +1,18 @@
 {
- "source": "https://strangemagazine.substack.com/feed",
- "updated": "2026-11-26",
+ "source": "https://journals.library.torontomu.ca/index.php/strange/gateway/plugin/WebFeedGatewayPlugin/atom",
+ "updated": "2026-12-07",
  "posts": [
   {
    "title": "Why Local Spatial Modelling is Important to Understanding Human Behaviour",
    "author": "A. Stewart Fotheringham",
-   "url": "https://strangemagazine.substack.com/p/why-local-spatial-modelling-is-important",
-   "date": "2026-11-26"
+   "url": "https://journals.library.torontomu.ca/index.php/strange/article/view/3067",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "The Golem of Prague",
+   "author": "Eric Vaz",
+   "url": "https://journals.library.torontomu.ca/index.php/strange/article/view/3068",
+   "date": "2026-12-06"
   }
  ]
 }
