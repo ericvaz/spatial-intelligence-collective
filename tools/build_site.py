@@ -16,7 +16,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 SITE = 'https://spatialintelligence.network'
-CSS_V = 18
+CSS_V = 21
 # Visitor statistics: GoatCounter (no cookies, no personal data), dashboard at https://spatialintelligence.goatcounter.com
 COUNTER = '<script data-goatcounter="https://spatialintelligence.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 
@@ -90,6 +90,71 @@ ICON = "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='124 
 OWL = '<svg class="brand-owl" viewBox="135 120 627 627" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M534.0 127.0 L558.0 127.9 L581.0 132.4 L603.0 140.6 L623.0 152.2 L640.0 166.6 L653.1 183.0 L662.4 201.0 L667.8 221.0 L668.8 242.0 L664.8 264.0 L657.0 283.9 L638.7 318.0 L634.3 334.0 L634.3 349.0 L640.1 394.0 L641.8 424.0 L640.7 456.0 L636.5 489.0 L630.9 515.0 L623.5 540.0 L614.4 564.0 L604.0 585.8 L585.0 616.3 L563.0 641.5 L540.0 659.3 L528.0 665.6 L516.0 669.9 L501.0 672.6 L486.0 672.1 L472.0 668.6 L458.4 662.0 L447.0 653.6 L435.7 642.0 L406.0 600.0 L400.0 595.8 L394.0 594.9 L386.0 597.5 L377.0 603.3 L321.0 650.8 L287.0 674.8 L271.0 683.2 L258.0 687.9 L247.0 689.5 L238.0 687.6 L232.5 683.0 L229.1 675.0 L228.4 665.0 L230.0 653.0 L240.1 622.0 L258.5 585.0 L280.6 549.0 L306.8 512.0 L333.0 478.8 L381.7 421.0 L399.2 398.0 L421.8 363.0 L435.0 337.0 L437.8 325.0 L436.9 314.0 L417.8 270.0 L414.1 257.0 L412.1 244.0 L411.9 230.0 L413.6 217.0 L417.3 204.0 L423.0 191.0 L431.2 178.0 L442.0 165.4 L454.0 154.9 L468.0 145.6 L483.0 138.2 L499.0 132.6 L516.0 128.8 L534.0 127.0"/><path d="M247.3 645.7 L472.0 373.9"/><path d="M272.0 666.1 L496.7 394.3"/><path d="M436.0 379.3 L455.0 366.4 L471.0 357.7 L484.0 352.6 L497.0 350.5 L505.2 352.0 L512.2 358.0 L515.2 367.0 L515.0 381.1 L510.2 401.0 L503.0 420.0 L481.5 462.0 L449.6 511.0 L414.0 557.1"/><path d="M486.0 166.9 L503.0 168.4 L519.0 175.0 L532.0 186.2 L541.0 200.9 L546.3 191.0 L554.0 182.0 L563.0 175.0 L573.0 170.2 L584.0 167.4 L596.0 166.9 L607.0 168.9 L617.4 173.0 L626.6 179.0 L634.0 186.2 L640.1 195.0 L644.5 205.0 L646.9 216.0 L647.0 227.0 L645.0 237.4 L641.0 247.4 L633.8 258.0 L624.0 267.0 L612.0 273.4 L599.0 276.8 L581.0 276.1 L564.0 269.6 L550.2 258.0 L541.0 243.1 L535.7 253.0 L528.0 262.0 L519.0 269.0 L509.0 273.8 L498.0 276.6 L486.0 277.1 L475.0 275.1 L464.6 271.0 L450.0 260.0 L440.3 246.0 L435.2 229.0 L435.9 211.0 L442.4 194.0 L454.0 180.2 L469.0 171.0 L486.0 166.9"/><path d="M482.0 190.0 L495.0 189.4 L507.0 193.7 L516.2 202.0 L522.0 214.0 L522.6 227.0 L518.3 239.0 L510.0 248.2 L498.0 254.0 L485.0 254.6 L473.0 250.3 L463.8 242.0 L458.0 230.0 L457.4 217.0 L461.7 205.0 L470.0 195.8 L482.0 190.0"/><path d="M584.0 190.0 L597.0 189.4 L609.0 193.7 L618.2 202.0 L624.0 214.0 L624.6 227.0 L620.3 239.0 L612.0 248.2 L600.0 254.0 L587.0 254.6 L575.0 250.3 L565.8 242.0 L560.0 230.0 L559.4 217.0 L563.7 205.0 L572.0 195.8 L584.0 190.0"/><path d="M486.0 210.7 L491.0 210.0 L495.0 211.1 L498.9 214.0 L501.3 218.0 L502.0 223.0 L500.9 227.0 L498.0 230.9 L494.0 233.3 L489.0 234.0 L485.0 232.9 L481.1 230.0 L478.7 226.0 L478.0 221.0 L479.1 217.0 L482.0 213.1 L486.0 210.7"/><path d="M588.0 210.7 L593.0 210.0 L597.0 211.1 L600.9 214.0 L603.3 218.0 L604.0 223.0 L602.9 227.0 L600.0 230.9 L596.0 233.3 L591.0 234.0 L587.0 232.9 L583.1 230.0 L580.7 226.0 L580.0 221.0 L581.1 217.0 L584.0 213.1 L588.0 210.7"/><path d="M541.0 242.0 L554.0 268.0 L541.0 294.0 L528.0 268.0 L541.0 242.0"/><path d="M500.0 664.0 L500.0 740.0"/><path d="M556.0 664.0 L556.0 740.0"/></svg>'
 
 
+# ---- "Listen while you read": a small floating Spotify player on every page of the site.
+# Each mood plays its own public Spotify playlist. Paste a playlist's share link (Spotify: Share >
+# Copy link to playlist) as the last item of its line; a mood with no link is simply not shown.
+# The first mood with a link is the default. Readers who have not picked a mood get one guessed from
+# their clock (late night, Monday morning, Friday afternoon), which is the joke.
+# The Spotify frame loads only after a reader opens the player, and "Pop out" moves it to its own
+# small window so the music keeps playing between pages. Set every link to '' to remove the player.
+LISTEN_MOODS = [
+    # key,        button label,                 line under the buttons,                                    Spotify link
+    ('reading',   'Reading STRANGE',            'The house playlist, for reading slowly.',                 'https://open.spotify.com/playlist/1N7aelj3GR8t1X74dB9n0e'),
+    ('fieldwork', 'Fieldwork, somewhere far',   'For trains, ferries, and long drives to the study area.', 'https://open.spotify.com/playlist/78fCrFOF1YZAMMjdBSxGFT'),
+    ('reviewer2', 'Reviewer 2 has opinions',    'Consolation in four chords. It is not you, it is them.',  'https://open.spotify.com/playlist/7C5EqZkKfvAgSIyEYdVkI6'),
+    ('deadline',  'Grant deadline at 5 pm',     'Tempo over thought. Submit first, reflect later.',        'https://open.spotify.com/playlist/5D1CgMLPf09FF7tRnDwcbe'),
+    ('converged', 'The model converged',        'Rare. Celebrate accordingly, then check the residuals.',  'https://open.spotify.com/playlist/1jszlAxbFKCTzjwjxi27QU'),
+    ('revising',  '3 a.m., still revising',     'Quiet enough not to wake anyone.',                        'https://open.spotify.com/playlist/4yN3bvS4CyfzvNcthS3oY0'),
+]
+LISTEN_LABEL = 'Listen while you read'
+LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
+LISTEN_BLOCK = ''
+_moods = []
+for _k, _lab, _line, _url in LISTEN_MOODS:
+    _m = re.search(r'open\.spotify\.com/(playlist|album|track)/([A-Za-z0-9]+)', _url or '')
+    if _m:
+        _moods.append({'k': _k, 'label': _lab, 'line': _line,
+                       'src': f'https://open.spotify.com/embed/{_m.group(1)}/{_m.group(2)}?theme=0'})
+if _moods:
+    _q = urllib.parse.quote
+    _suggest = (f'mailto:{LISTEN_SUGGEST_TO}?subject=' + _q('A song for the STRANGE playlist')
+                + '&body=' + _q('Song:\nArtist:\nWhich mood (optional):\n'))
+    _chips = ''.join(f'<button type="button" class="listen-mood" data-k="{_d["k"]}" aria-pressed="false">{html.escape(_d["label"])}</button>' for _d in _moods)
+    _data = html.escape(json.dumps(_moods, ensure_ascii=False))
+    LISTEN_BLOCK = f"""
+<aside class="listen" aria-label="{html.escape(LISTEN_LABEL)}">
+  <button class="listen-btn" type="button" aria-expanded="false" aria-controls="listen-panel" title="{html.escape(LISTEN_LABEL)}">
+    <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span class="listen-label">{html.escape(LISTEN_LABEL)}</span>
+  </button>
+  <div class="listen-panel" id="listen-panel" hidden data-moods="{_data}">
+    <p class="listen-head"><span>STRANGE · what is your mood?</span><span class="listen-tools"><button class="listen-pop" type="button" title="Keep playing in a small window while you browse">Pop out</button><button class="listen-x" type="button" aria-label="Close the player">×</button></span></p>
+    <div class="listen-moods" role="group" aria-label="Choose a mood">{_chips}</div>
+    <p class="listen-line" aria-live="polite"></p>
+    <p class="listen-foot">Fellows, suggest a song and we will try to add it. <a class="listen-suggest" href="{html.escape(_suggest)}">Suggest a song</a></p>
+  </div>
+</aside>
+<script>
+(function(){{var a=document.querySelector('.listen');if(!a)return;var b=a.querySelector('.listen-btn'),p=a.querySelector('.listen-panel'),x=a.querySelector('.listen-x'),o=a.querySelector('.listen-pop'),ln=a.querySelector('.listen-line');
+var M=JSON.parse(p.dataset.moods),cur=null,guessed=false;function by(k){{for(var i=0;i<M.length;i++)if(M[i].k===k)return M[i];return null;}}
+function guess(){{var d=new Date(),h=d.getHours(),w=d.getDay(),k='reading',why='';
+ if(h>=23||h<5){{k='revising';why='It is late. We guessed you are revising.';}}
+ else if(w===1&&h<12){{k='deadline';why='Monday morning. We guessed there is a deadline.';}}
+ else if(w===5&&h>=15){{k='converged';why='Friday afternoon. We guessed something finally worked.';}}
+ return by(k)?{{m:by(k),why:why}}:{{m:M[0],why:''}};}}
+function frame(){{var f=p.querySelector('iframe');if(!f){{f=document.createElement('iframe');f.title='STRANGE playlist on Spotify';f.loading='lazy';
+ f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';p.insertBefore(f,p.querySelector('.listen-foot'));}}return f;}}
+function pick(m,why){{cur=m;var c=a.querySelectorAll('.listen-mood');for(var i=0;i<c.length;i++){{var on=c[i].dataset.k===m.k;c[i].setAttribute('aria-pressed',on);if(on)c[i].parentNode.scrollLeft=c[i].offsetLeft-c[i].parentNode.offsetLeft-10;}}
+ ln.textContent=why?why+' '+m.line:m.line;var f=frame();if(f.getAttribute('src')!==m.src)f.setAttribute('src',m.src);}}
+function set(v){{p.hidden=!v;a.classList.toggle('open',v);b.setAttribute('aria-expanded',v);
+ if(v&&!cur){{var s=null;try{{s=by(localStorage.getItem('strange-mood'));}}catch(e){{}}if(s)pick(s,'');else{{var g=guess();pick(g.m,g.why);}}}}}}
+a.querySelector('.listen-moods').addEventListener('click',function(e){{var t=e.target.closest('.listen-mood');if(!t)return;var m=by(t.dataset.k);
+ try{{localStorage.setItem('strange-mood',m.k);}}catch(err){{}}pick(m,'');}});
+b.addEventListener('click',function(){{set(p.hidden);}});x.addEventListener('click',function(){{set(false);b.focus();}});
+o.addEventListener('click',function(){{var w=window.open((cur||M[0]).src,'strange-listen','popup,width=380,height=480');if(w){{var f=p.querySelector('iframe');if(f)f.remove();set(false);}}}});
+document.addEventListener('keydown',function(e){{if(e.key==='Escape'&&!p.hidden){{set(false);b.focus();}}}});}})();
+</script>"""
+
 def page(path, title, desc, body, here, script='', jsonld=None, og_image='assets/art/og-sic-owl.png'):
     depth = path.count('/')
     up = '../' * depth
@@ -144,6 +209,7 @@ var m=document.querySelector('.menu'), nv=document.getElementById('nav'), h=docu
 m.addEventListener('click',function(){{var o=nv.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu';}});
 window.addEventListener('scroll',function(){{h.classList.toggle('scrolled',window.scrollY>8);}},{{passive:true}});
 {script}</script>
+{LISTEN_BLOCK}
 </body>
 </html>
 """
@@ -604,6 +670,7 @@ org_ld = {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'Sp
           'founder': {'@type': 'Person', 'name': lead[0]['name'],
                       'affiliation': {'@type': 'CollegeOrUniversity', 'name': lead[0]['institution']}},
           'member': [person_ld(p) for p in fellows]}
+region('listen', LISTEN_BLOCK + '\n')
 region('jsonld', f'<script type="application/ld+json">{json.dumps(org_ld, ensure_ascii=False)}</script>')
 if 'data-goatcounter' not in idx:
     idx = idx.replace('</head>', COUNTER + '\n</head>', 1)

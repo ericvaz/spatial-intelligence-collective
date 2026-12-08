@@ -278,3 +278,31 @@ code{font-size:.9em;overflow-wrap:anywhere;word-break:break-word}
 
 .ftr-id{display:flex;flex-direction:column;gap:8px}.ftr-brand{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:13px;color:var(--ink)!important;text-decoration:none}.ftr-brand .brand-owl{width:44px;height:44px;margin:0 0 0 -4px}.qa-owl{position:relative}.owl-emblem{float:right;width:72px;height:72px;margin:0 0 8px 24px}
 .qa p+p{margin-top:10px}
+
+/* "Listen while you read": a small floating player on every page, bottom right */
+.listen{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:15;display:flex;flex-direction:column;align-items:flex-end}
+.listen-btn{display:inline-flex;align-items:center;gap:0;height:40px;min-width:40px;padding:0 11px;font:500 13px/1 Inter,system-ui,sans-serif;color:var(--ink);background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(29,29,31,.12);border-radius:999px;cursor:pointer;opacity:.72;box-shadow:0 2px 10px rgba(0,0,0,.06);transition:opacity .2s ease,box-shadow .2s ease,gap .2s ease}
+.listen-btn svg{flex:none}
+.listen-label{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .25s ease}
+.listen-btn:hover,.listen-btn:focus-visible{opacity:1;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,.10)}
+.listen-btn:hover .listen-label,.listen-btn:focus-visible .listen-label{max-width:200px}
+.listen.open .listen-btn{display:none}
+.listen-panel{width:min(320px,calc(100vw - 28px));background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 32px rgba(0,0,0,.14);overflow:hidden}
+.listen-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:6px 6px 6px 12px;font:500 12px/1.2 Inter,system-ui,sans-serif;letter-spacing:.02em;color:var(--ink);background:var(--paper)}
+.listen-tools{display:flex;align-items:center;gap:2px}
+.listen-pop{border:0;background:none;font:500 12px/1 Inter,system-ui,sans-serif;color:var(--ink);padding:7px 8px;border-radius:6px;cursor:pointer;opacity:.7}
+.listen-pop:hover{opacity:1;background:rgba(0,0,0,.05)}
+.listen-x{border:0;background:none;font-size:20px;line-height:1;width:28px;height:28px;border-radius:6px;cursor:pointer;color:var(--ink)}
+.listen-x:hover{background:rgba(0,0,0,.06)}
+.listen-panel iframe{display:block;width:100%;height:152px;border:0}
+.listen-moods{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 2px;background:var(--paper);scrollbar-width:none}
+.listen-moods::-webkit-scrollbar{display:none}
+.listen-mood{flex:none;font:500 12px/1 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid rgba(29,29,31,.16);border-radius:999px;padding:7px 10px;cursor:pointer;white-space:nowrap}
+.listen-mood:hover{background:rgba(0,0,0,.04)}
+.listen-mood[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.listen-line{margin:0;padding:6px 12px 8px;font:400 12px/1.4 Inter,system-ui,sans-serif;color:var(--ink);opacity:.75;background:var(--paper)}
+.listen-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;padding:8px 8px 8px 12px;font:400 12px/1.35 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);border-top:1px solid var(--rule)}
+.listen-suggest{flex:none;font-weight:500;color:var(--ink);text-decoration:none;border:1px solid rgba(29,29,31,.18);border-radius:999px;padding:6px 10px}
+.listen-suggest:hover{background:rgba(0,0,0,.05)}
+@media (hover:none){.listen-btn{opacity:.85}}
+@media print{.listen{display:none}}
