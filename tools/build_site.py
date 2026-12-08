@@ -16,7 +16,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 SITE = 'https://spatialintelligence.network'
-CSS_V = 24
+CSS_V = 25
 # Visitor statistics: GoatCounter (no cookies, no personal data), dashboard at https://spatialintelligence.goatcounter.com
 COUNTER = '<script data-goatcounter="https://spatialintelligence.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 
@@ -107,8 +107,8 @@ LISTEN_MOODS = [
 ]
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
-# The player script. It sits at the top right under the header, opens by default on the STRANGE page,
-# and remembers whether a reader minimized it. While music plays, links inside the site swap the page
+# The player script. It sits at the top right under the header as a pill, with a small note on a reader's
+# first visits, and remembers whether a reader left it open. While music plays, links inside the site swap the page
 # in place, so the song keeps going from page to page.
 LISTEN_JS = r"""(function(){var a=document.querySelector('.listen');if(!a||a.dataset.ready)return;a.dataset.ready='1';
 var b=a.querySelector('.listen-btn'),p=a.querySelector('.listen-panel'),x=a.querySelector('.listen-x'),o=a.querySelector('.listen-pop'),ln=a.querySelector('.listen-line'),box=a.querySelector('.listen-frame');
@@ -135,14 +135,17 @@ function boot(){if(window.__listenApi)return;window.__listenApi=1;
  setTimeout(function(){if(!api&&!ctl){late=true;if(cur)load(cur);}},5000);}
 function pick(m,why){cur=m;var c=a.querySelectorAll('.listen-mood');for(var i=0;i<c.length;i++){var on=c[i].dataset.k===m.k;c[i].setAttribute('aria-pressed',on);if(on)c[i].parentNode.scrollLeft=c[i].offsetLeft-c[i].parentNode.offsetLeft-10;}
  ln.textContent=why?why+' '+m.line:m.line;boot();load(m);}
-function set(v,save){p.hidden=!v;a.classList.toggle('open',v);b.setAttribute('aria-expanded',v);if(save)put('strange-listen',v?'open':'min');
+function set(v,save){if(v&&hint)unhint();p.hidden=!v;a.classList.toggle('open',v);b.setAttribute('aria-expanded',v);if(save)put('strange-listen',v?'open':'min');
  if(v&&!cur){var s=by(get('strange-mood'));if(s)pick(s,'');else{var g=guess();pick(g.m,g.why);}}}
 a.querySelector('.listen-moods').addEventListener('click',function(e){var t=e.target.closest('.listen-mood');if(!t)return;var m=by(t.dataset.k);put('strange-mood',m.k);pick(m,'');});
 b.addEventListener('click',function(){set(p.hidden,true);});x.addEventListener('click',function(){set(false,true);b.focus();});
 o.addEventListener('click',function(){var w=window.open((cur||M[0]).src,'strange-listen','popup,width=380,height=480');
  if(w){if(ctl&&ctl.destroy)try{ctl.destroy();}catch(e){}box.innerHTML='';ctl=null;plain=null;late=true;cur=null;play(false);set(false,true);}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false,true);b.focus();}});
-var st=get('strange-listen');if(st?st==='open':/\/strange\//.test(location.pathname))set(true,false);
+var hint=a.querySelector('.listen-hint');function unhint(){hint.hidden=true;put('strange-hint','9');}
+hint.addEventListener('click',function(){set(true,true);});
+var st=get('strange-listen');if(st==='open')set(true,false);
+else{var hn=+(get('strange-hint')||0);if(hn<3){hint.hidden=false;put('strange-hint',String(hn+1));}}
 function swap(url,push){return fetch(url,{credentials:'same-origin'}).then(function(r){var t=r.headers.get('content-type')||'';if(!r.ok||t.indexOf('text/html')<0)throw 0;return r.text();}).then(function(t){
  var d=new DOMParser().parseFromString(t,'text/html'),parts=['.hdr','main','.ftr'];
  for(var i=0;i<parts.length;i++)if(!d.querySelector(parts[i])||!document.querySelector(parts[i]))throw 0;
@@ -181,6 +184,7 @@ if _moods:
     <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
     <span class="listen-label">{html.escape(LISTEN_LABEL)}</span><span class="listen-eq" aria-hidden="true"><i></i><i></i><i></i></span>
   </button>
+  <button class="listen-hint" type="button" hidden>New: the STRANGE playlist</button>
   <div class="listen-panel" id="listen-panel" hidden data-moods="{_data}">
     <p class="listen-head"><span>STRANGE · what is your mood?</span><span class="listen-tools"><button class="listen-pop" type="button" title="Keep playing in a small window">Pop out</button><button class="listen-x" type="button" aria-label="Minimize the player" title="Minimize">{_minus}</button></span></p>
     <div class="listen-moods" role="group" aria-label="Choose a mood">{_chips}</div>
