@@ -108,7 +108,7 @@ LISTEN_MOODS = [
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
 # The player script. It sits at the top right under the header as a pill, with a small note on a reader's
-# first visits, and remembers whether a reader left it open. While music plays, links inside the site swap the page
+# first visits. Every page load starts minimized. While music plays, links inside the site swap the page
 # in place, so the song keeps going from page to page.
 LISTEN_JS = r"""(function(){var a=document.querySelector('.listen');if(!a||a.dataset.ready)return;a.dataset.ready='1';
 var b=a.querySelector('.listen-btn'),p=a.querySelector('.listen-panel'),x=a.querySelector('.listen-x'),o=a.querySelector('.listen-pop'),ln=a.querySelector('.listen-line'),box=a.querySelector('.listen-frame');
@@ -138,14 +138,14 @@ function pick(m,why){cur=m;var c=a.querySelectorAll('.listen-mood');for(var i=0;
 function set(v,save){if(v&&hint)unhint();p.hidden=!v;a.classList.toggle('open',v);b.setAttribute('aria-expanded',v);if(save)put('strange-listen',v?'open':'min');
  if(v&&!cur){var s=by(get('strange-mood'));if(s)pick(s,'');else{var g=guess();pick(g.m,g.why);}}}
 a.querySelector('.listen-moods').addEventListener('click',function(e){var t=e.target.closest('.listen-mood');if(!t)return;var m=by(t.dataset.k);put('strange-mood',m.k);pick(m,'');});
-b.addEventListener('click',function(){set(p.hidden,true);});x.addEventListener('click',function(){set(false,true);b.focus();});
+b.addEventListener('click',function(){set(p.hidden,false);});x.addEventListener('click',function(){set(false,true);b.focus();});
 o.addEventListener('click',function(){var w=window.open((cur||M[0]).src,'strange-listen','popup,width=380,height=480');
  if(w){if(ctl&&ctl.destroy)try{ctl.destroy();}catch(e){}box.innerHTML='';ctl=null;plain=null;late=true;cur=null;play(false);set(false,true);}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false,true);b.focus();}});
 var hint=a.querySelector('.listen-hint');function unhint(){hint.hidden=true;put('strange-hint','9');}
 hint.addEventListener('click',function(){set(true,true);});
-var st=get('strange-listen');if(st==='open')set(true,false);
-else{var hn=+(get('strange-hint')||0);if(hn<3){hint.hidden=false;put('strange-hint',String(hn+1));}}
+try{localStorage.removeItem('strange-listen');}catch(e){}
+var hn=+(get('strange-hint')||0);if(hn<3){hint.hidden=false;put('strange-hint',String(hn+1));}
 function swap(url,push){return fetch(url,{credentials:'same-origin'}).then(function(r){var t=r.headers.get('content-type')||'';if(!r.ok||t.indexOf('text/html')<0)throw 0;return r.text();}).then(function(t){
  var d=new DOMParser().parseFromString(t,'text/html'),parts=['.hdr','main','.ftr'];
  for(var i=0;i<parts.length;i++)if(!d.querySelector(parts[i])||!document.querySelector(parts[i]))throw 0;
