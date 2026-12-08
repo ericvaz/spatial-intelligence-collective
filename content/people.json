@@ -56,6 +56,25 @@
    "research": ""
   },
   {
+   "id": "manfred-m-fischer",
+   "name": "Manfred M. Fischer",
+   "sort": "Fischer",
+   "category": "honorary",
+   "position": "Professor Emeritus",
+   "institution": "Vienna University of Economics and Business",
+   "country": "Austria",
+   "strange": null,
+   "orcid": "0000-0002-0033-2510",
+   "openalex": [
+    "A5037982517",
+    "A5129106069",
+    "A5049977392"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
+  },
+  {
    "id": "amitrajeet-batabyal",
    "name": "Amitrajeet A. Batabyal",
    "sort": "Batabyal",

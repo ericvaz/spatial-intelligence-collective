@@ -165,6 +165,11 @@
    "city": "Oxford",
    "lat": 51.7548,
    "lon": -1.2544
+  },
+  "Vienna University of Economics and Business": {
+   "city": "Vienna",
+   "lat": 48.2133,
+   "lon": 16.4086
   }
  }
 }
