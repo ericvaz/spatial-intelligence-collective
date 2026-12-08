@@ -397,6 +397,7 @@ strange_body = f"""<div class="strange-band strange-page">
         <div class="cta">
           <a class="btn solid" href="{JOURNAL}">Read STRANGE</a>
           <a class="btn" href="#submit">Write for STRANGE</a>
+          <a class="btn" href="https://strangemagazine.substack.com/subscribe">New pieces by email</a>
         </div>
       </div>
       <div class="cover-col">
