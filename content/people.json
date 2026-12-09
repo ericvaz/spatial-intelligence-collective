@@ -75,6 +75,23 @@
    "research": ""
   },
   {
+   "id": "josef-strobl",
+   "name": "Josef Strobl",
+   "sort": "Strobl",
+   "category": "honorary",
+   "position": "Full Professor",
+   "institution": "University of Salzburg",
+   "country": "Austria",
+   "strange": null,
+   "orcid": "0000-0001-6234-9812",
+   "openalex": [
+    "A5023815396"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
+  },
+  {
    "id": "amitrajeet-batabyal",
    "name": "Amitrajeet A. Batabyal",
    "sort": "Batabyal",

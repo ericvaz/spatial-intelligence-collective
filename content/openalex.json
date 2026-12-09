@@ -1,12 +1,13 @@
 {
  "source": "OpenAlex",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "policy": "Matched by ORCID. Works deduplicated by OpenAlex ID, DOI and title. Counts include articles, reviews, books, book chapters and conference papers.",
  "members_indexed": [
   "eric-vaz",
   "godwin-arku",
   "michael-batty",
   "manfred-m-fischer",
+  "josef-strobl",
   "amitrajeet-batabyal",
   "fabio-breunig",
   "luis-serra-coelho",
@@ -60,6 +61,9 @@
    "A5037982517",
    "A5049977392",
    "A5129106069"
+  ],
+  "josef-strobl": [
+   "A5023815396"
   ],
   "amitrajeet-batabyal": [
    "A5072639493"
@@ -185,9 +189,9 @@
   ]
  },
  "totals": {
-  "publications": 7200,
-  "citations": 355107,
-  "multi_fellow": 144
+  "publications": 7281,
+  "citations": 357858,
+  "multi_fellow": 148
  },
  "multi_fellow": [
   {
@@ -248,6 +252,18 @@
    "members": [
     "godwin-arku",
     "jinhyung-lee"
+   ]
+  },
+  {
+   "title": "Enhancing reproducibility in hybrid Earth system models",
+   "year": 2026,
+   "type": "article",
+   "venue": "Nature Machine Intelligence",
+   "doi": "https://doi.org/10.1038/s42256-026-01299-5",
+   "openalex": "W7204554535",
+   "members": [
+    "josef-strobl",
+    "michael-batty"
    ]
   },
   {
@@ -383,6 +399,18 @@
    ]
   },
   {
+   "title": "Collaboration between artificial intelligence and Earth science communities for mutual benefit",
+   "year": 2024,
+   "type": "article",
+   "venue": "Nature Geoscience",
+   "doi": "https://doi.org/10.1038/s41561-024-01550-x",
+   "openalex": "W4403243443",
+   "members": [
+    "josef-strobl",
+    "michael-batty"
+   ]
+  },
+  {
    "title": "Faith, policy, and suicide: A Machine learning and spatial analysis approach of religious affiliation and suicide rates in Toronto",
    "year": 2024,
    "type": "article",
@@ -474,6 +502,7 @@
    "doi": "https://doi.org/10.1016/j.earscirev.2023.104438",
    "openalex": "W4367043536",
    "members": [
+    "josef-strobl",
     "michael-batty",
     "songnian-li",
     "xintao-liu"
@@ -597,6 +626,7 @@
    "doi": "https://doi.org/10.1016/j.xinn.2022.100279",
    "openalex": "W4283826507",
    "members": [
+    "josef-strobl",
     "michael-batty",
     "songnian-li",
     "xintao-liu"
@@ -636,6 +666,20 @@
    "members": [
     "michael-batty",
     "xintao-liu"
+   ]
+  },
+  {
+   "title": "АНАЛИЗ ЗЕЛЕНЫХ ЗОН И ОСТРОВОВ ТЕПЛА ГОРОДА АЛМАТЫ НА ОСНОВЕ КОСМИЧЕСКИХ СНИМКОВ",
+   "year": 2022,
+   "type": "article",
+   "venue": "Journal of Geography and Environmental Management",
+   "doi": "https://doi.org/10.26577/jgem.2022.v67.i4.07",
+   "openalex": "W4313589668",
+   "members": [
+    "amitrajeet-batabyal",
+    "josef-strobl",
+    "manfred-m-fischer",
+    "suzana-dragicevic"
    ]
   },
   {
@@ -988,6 +1032,18 @@
    "members": [
     "andre-samora-arvela",
     "eric-vaz"
+   ]
+  },
+  {
+   "title": "Reflections and speculations on the progress in Geographic Information Systems (GIS): a geographic perspective",
+   "year": 2018,
+   "type": "article",
+   "venue": "International Journal of Geographical Information Science",
+   "doi": "https://doi.org/10.1080/13658816.2018.1533136",
+   "openalex": "W2896006854",
+   "members": [
+    "josef-strobl",
+    "michael-batty"
    ]
   },
   {
@@ -1988,11 +2044,11 @@
   "didcovid19lockdownpositivelyaffecttheurbanenvironmentandunsustainabledevelopmentgoals": "https://doi.org/10.1371/journal.pone.0274621",
   "historicoculturalsustainabilityandurbandynamics": "https://doi.org/10.1007/978-90-481-2419-0_8",
   "doeslanduseandlandscapecontributetoselfharmasustainabilitycitiesframework": "https://doi.org/10.3390/data5010009",
+  "geographyofhappinessaspatialanalysisofsubjectivewellbeing": "https://doi.org/10.1007/978-3-031-19871-7",
   "urbanhabitatsandfoodinsecuritylessonslearnedthroughoutapandemic": "https://doi.org/10.1016/j.habitatint.2023.102779",
   "archaeologicalsitesinsmalltownsasustainabilityassessmentofnorthumberlandcounty": "https://doi.org/10.3390/su12052018",
   "traumaticbraininjuryabuseandpoorsustainedattentioninyouthandyoungadultswhopreviouslyexperi": "https://doi.org/10.1089/neur.2020.0030",
   "usinggistowardsthecharacterizationandsoilmappingofthecaiairrigationperimeter": "https://doi.org/10.3390/su8040368",
-  "geographyofhappinessaspatialanalysisofsubjectivewellbeing": "https://doi.org/10.1007/978-3-031-19871-7",
   "regionalresilienceanddependenceontourisminachangingclimatestrategicpathwaysforthealgarvere": "https://doi.org/10.1007/978-3-031-59431-1_6",
   "spatialanalysisofsustainabilityofurbanhabitatsintroduction": "https://doi.org/10.1016/j.habitatint.2014.06.029",
   "marsterraformingageographicinformationsystemsframework": "https://doi.org/10.1016/j.lssr.2019.12.001",
@@ -2039,10 +2095,10 @@
   "quantumcomputationalparadigmsinspatialanalyticsadvancingenvironmentalandresourceeconometri": "https://doi.org/10.1007/978-3-031-76906-1_10",
   "amultidasymetricmappingapproachfortourism": "https://doi.org/10.32920/ryerson.14636172",
   "aregionalspatialretrofittingapproachtogeovisualiseregionalurbangrowthanapplicationtothegol": "https://doi.org/10.32920/ryerson.14639694",
+  "covid19intorontoinvestigatingthespatialimpactofretailersinthefoodretailandfoodservicesecto": "https://doi.org/10.1007/978-3-031-24731-6_3",
   "sociospatialvariationininformalcaregivingtoontarioseniors": "https://doi.org/10.1007/978-3-031-24731-6_5",
   "whyamultidisciplinaryagendaforsoutherneurope": "https://doi.org/10.18335/region.v6i4.280",
   "thesubjectivewellbeinginnorthafricaandtheimpactsonagricultureandurbanland": "https://doi.org/10.1007/978-3-031-19871-7_3",
-  "covid19intorontoinvestigatingthespatialimpactofretailersinthefoodretailandfoodservicesecto": "https://doi.org/10.1007/978-3-031-24731-6_3",
   "urbansprawlintotheniagararegionurbanencroachmentonagriculture": "https://doi.org/10.1007/978-3-031-24731-6_2",
   "couplingagentbasedmodellingwithgeographicinformationsystemsforenvironmentalstudiesareview": "https://doi.org/10.1007/978-3-030-36479-3_12",
   "regionalopportunitiesinsoutherneurope": "https://doi.org/10.1007/978-3-662-62177-6_2",
@@ -2087,6 +2143,7 @@
   "countingtherightentrepreneursselfemploymentstartupsanddecentworkacrossuscounties": "https://doi.org/10.1007/s12076-026-00454-1",
   "whenaggregationlookslikecoordinationcodeandresultsforlandusecellularautomataasspatialgames": "https://doi.org/10.5281/zenodo.24513057",
   "replicationpackageformodelassistedindicatorcloudsforauditingareabaseddesignationsweightssu": "https://doi.org/10.5281/zenodo.24056431",
-  "thefunctionalgeographyofrecurrenturbanmobilitycodepreregistrationandderivedresults": "https://doi.org/10.5281/zenodo.24736809"
+  "thefunctionalgeographyofrecurrenturbanmobilitycodepreregistrationandderivedresults": "https://doi.org/10.5281/zenodo.24736809",
+  "theinvisiblefacultyautismmaskingandspatialjusticeintheuniversity": "https://doi.org/10.1080/09687599.2026.2774209"
  }
 }

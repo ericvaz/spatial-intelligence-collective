@@ -170,6 +170,11 @@
    "city": "Vienna",
    "lat": 48.2133,
    "lon": 16.4086
+  },
+  "University of Salzburg": {
+   "city": "Salzburg",
+   "lat": 47.8227,
+   "lon": 13.0402
   }
  }
 }
