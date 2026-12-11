@@ -57,6 +57,8 @@ fellows = az([p for p in PEOPLE if p['category'] in ('fellow', 'honorary', 'advi
 honorary = [p for p in fellows if p['category'] == 'honorary']
 advisory = [p for p in fellows if p['category'] == 'advisory']
 doctoral = [p for p in PEOPLE if p['category'] == 'doctoral']
+social = [p for p in PEOPLE if p.get('sic') == 'social']
+LINKEDIN = 'https://www.linkedin.com/company/spatial-intelligence-collective'
 academics = [p for p in lead + fellows if not p.get('nonacademic')]   # university-based members
 practitioners = [p for p in fellows if p.get('nonacademic') and p['category'] != 'honorary']
 N_FELLOWS = len(fellows)
@@ -286,6 +288,8 @@ def pills(p):
     out = [PILL[p['category']]] if p['category'] in PILL else []
     if p.get('strange') == 'board':
         out.append('STRANGE board')
+    if p.get('sic') == 'social':
+        out.append('Social media')
     return ''.join(f' <span class="tag">{t}</span>' for t in out)
 
 
@@ -340,6 +344,7 @@ people_body = f"""<section class="page-head">
   <div class="wrap">
     <p class="label">Doctoral researchers · {len(doctoral)}</p>
     <ul class="people cols">{''.join(entry(p) for p in doctoral)}</ul>
+    {f'<p class="more">{" and ".join(esc(p["name"]) for p in social)} run the Collective\'s social media, starting with its <a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn page</a>.</p>' if social else ''}
     <p class="more">Researchers whose work fits the Collective are welcome to <a href="mailto:evaz@torontomu.ca?subject=Spatial%20Intelligence%20Collective">write to Eric Vaz</a>. Each fellow's own research record is linked from their entry, and the <a href="../publications/">publications page</a> lists work fellows have written together.</p>
   </div>
 </section>
