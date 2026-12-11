@@ -175,6 +175,11 @@
    "city": "Salzburg",
    "lat": 47.8227,
    "lon": 13.0402
+  },
+  "University of Waterloo": {
+   "city": "Waterloo",
+   "lat": 43.4723,
+   "lon": -80.5449
   }
  }
 }

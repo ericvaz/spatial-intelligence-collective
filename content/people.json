@@ -787,6 +787,23 @@
    "scholar": null,
    "bio": "",
    "research": ""
+  },
+  {
+   "id": "markus-moos",
+   "name": "Markus Moos",
+   "sort": "Moos",
+   "category": "fellow",
+   "position": "Full Professor",
+   "institution": "University of Waterloo",
+   "country": "Canada",
+   "strange": "board",
+   "orcid": "0000-0003-2667-8664",
+   "openalex": [
+    "A5066385286"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
   }
  ]
 }
