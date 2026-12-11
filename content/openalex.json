@@ -14,6 +14,7 @@
   "suzana-dragicevic",
   "victoria-fast",
   "roberta-capello",
+  "sara-irina-fabrikant",
   "alessandra-faggian",
   "henk-folmer",
   "stewart-fotheringham",
@@ -84,6 +85,9 @@
   "roberta-capello": [
    "A5055294049",
    "A5103807341"
+  ],
+  "sara-irina-fabrikant": [
+   "A5021549430"
   ],
   "alessandra-faggian": [
    "A5030731615"
@@ -193,9 +197,9 @@
   ]
  },
  "totals": {
-  "publications": 7294,
-  "citations": 361064,
-  "multi_fellow": 147
+  "publications": 7460,
+  "citations": 367465,
+  "multi_fellow": 148
  },
  "multi_fellow": [
   {
@@ -1012,6 +1016,18 @@
    "members": [
     "fernando-bacao",
     "marco-painho"
+   ]
+  },
+  {
+   "title": "Geovisualization",
+   "year": 2018,
+   "type": "article",
+   "venue": "Geographic Information Science & Technology Body of Knowledge",
+   "doi": "https://doi.org/10.22224/gistbok/2018.2.6",
+   "openalex": "W4248537123",
+   "members": [
+    "luc-anselin",
+    "sara-irina-fabrikant"
    ]
   },
   {

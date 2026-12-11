@@ -180,6 +180,11 @@
    "city": "Waterloo",
    "lat": 43.4723,
    "lon": -80.5449
+  },
+  "University of Zurich": {
+   "city": "Zurich",
+   "lat": 47.3974,
+   "lon": 8.5489
   }
  }
 }
