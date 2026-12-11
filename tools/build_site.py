@@ -106,6 +106,7 @@ LISTEN_MOODS = [
     ('deadline',  'Grant deadline at 5 pm',     'Tempo over thought. Submit first, reflect later.',        'https://open.spotify.com/playlist/5D1CgMLPf09FF7tRnDwcbe'),
     ('converged', 'The model converged',        'Rare. Celebrate accordingly, then check the residuals.',  'https://open.spotify.com/playlist/1jszlAxbFKCTzjwjxi27QU'),
     ('revising',  '3 a.m., still revising',     'Quiet enough not to wake anyone.',                        'https://open.spotify.com/playlist/4yN3bvS4CyfzvNcthS3oY0'),
+    ('maps',      'Songs with maps in them',    'Geography, maps, and mapping only. Compiled by Sara Fabrikant and her cartography students in Zurich.', 'https://open.spotify.com/playlist/0qqpBoAIXdiLwUVZ1i5rbQ'),
 ]
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
