@@ -95,17 +95,10 @@ OWL = '<svg class="brand-owl" aria-hidden="true" focusable="false" viewBox="0 0 
 # ---- "Listen while you read": a small floating Spotify player on every page of the site.
 # Each mood plays its own public Spotify playlist. Paste a playlist's share link (Spotify: Share >
 # Copy link to playlist) as the last item of its line; a mood with no link is simply not shown.
-# The first mood with a link is the default. Readers who have not picked a mood get one guessed from
-# their clock (late night, Monday morning, Friday afternoon), which is the joke.
+# The first mood with a link is the default for readers who have not picked one.
 # The Spotify frame loads only when the player is open. Set every link to '' to remove the player.
 LISTEN_MOODS = [
     # key,        button label,                 line under the buttons,                                    Spotify link
-    ('reading',   'Reading STRANGE',            'The house playlist, for reading slowly.',                 'https://open.spotify.com/playlist/1N7aelj3GR8t1X74dB9n0e'),
-    ('fieldwork', 'Fieldwork, somewhere far',   'For trains, ferries, and long drives to the study area.', 'https://open.spotify.com/playlist/78fCrFOF1YZAMMjdBSxGFT'),
-    ('reviewer2', 'Reviewer 2 has opinions',    'Consolation in four chords. It is not you, it is them.',  'https://open.spotify.com/playlist/7C5EqZkKfvAgSIyEYdVkI6'),
-    ('deadline',  'Grant deadline at 5 pm',     'Tempo over thought. Submit first, reflect later.',        'https://open.spotify.com/playlist/5D1CgMLPf09FF7tRnDwcbe'),
-    ('converged', 'The model converged',        'Rare. Celebrate accordingly, then check the residuals.',  'https://open.spotify.com/playlist/1jszlAxbFKCTzjwjxi27QU'),
-    ('revising',  '3 a.m., still revising',     'Quiet enough not to wake anyone.',                        'https://open.spotify.com/playlist/4yN3bvS4CyfzvNcthS3oY0'),
     ('maps',      "Sara Fabrikant's Sound of Geographic Information", 'Geography, maps, and mapping only. Compiled over the years with her cartography students in Zurich.', 'https://open.spotify.com/playlist/0qqpBoAIXdiLwUVZ1i5rbQ'),
     ('eric',      "STRANGE - Eric Vaz",         'Songs chosen by Eric Vaz, director of the Collective.',  'https://open.spotify.com/playlist/76ryfsLLOO8srxfMGQlFlm'),
     ('greg',      "STRANGE - Greg Rybarczyk",   'Songs chosen by Greg Rybarczyk, University of Michigan-Flint.', 'https://open.spotify.com/playlist/6WTtZfrwbTOUP3zaUCw25i'),
@@ -121,11 +114,7 @@ var M=JSON.parse(p.dataset.moods),cur=null,api=null,ctl=null,making=false,plain=
 function by(k){for(var i=0;i<M.length;i++)if(M[i].k===k)return M[i];return null;}
 function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function put(k,v){try{localStorage.setItem(k,v);}catch(e){}}
-function guess(){var d=new Date(),h=d.getHours(),w=d.getDay(),k='reading',why='';
- if(h>=23||h<5){k='revising';why='It is late. We guessed you are revising.';}
- else if(w===1&&h<12){k='deadline';why='Monday morning. We guessed there is a deadline.';}
- else if(w===5&&h>=15){k='converged';why='Friday afternoon. We guessed something finally worked.';}
- return by(k)?{m:by(k),why:why}:{m:M[0],why:''};}
+function guess(){return {m:M[0],why:''};}
 function play(v){playing=v;a.classList.toggle('playing',v);}
 function plainLoad(m){if(!plain){plain=document.createElement('iframe');plain.title='STRANGE playlist on Spotify';
  plain.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';box.appendChild(plain);}
