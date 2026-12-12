@@ -107,6 +107,8 @@ LISTEN_MOODS = [
     ('converged', 'The model converged',        'Rare. Celebrate accordingly, then check the residuals.',  'https://open.spotify.com/playlist/1jszlAxbFKCTzjwjxi27QU'),
     ('revising',  '3 a.m., still revising',     'Quiet enough not to wake anyone.',                        'https://open.spotify.com/playlist/4yN3bvS4CyfzvNcthS3oY0'),
     ('maps',      "Sara Fabrikant's Sound of Geographic Information", 'Geography, maps, and mapping only. Compiled over the years with her cartography students in Zurich.', 'https://open.spotify.com/playlist/0qqpBoAIXdiLwUVZ1i5rbQ'),
+    ('eric',      "STRANGE - Eric Vaz",         'Songs chosen by Eric Vaz, director of the Collective.',  'https://open.spotify.com/playlist/76ryfsLLOO8srxfMGQlFlm'),
+    ('greg',      "STRANGE - Greg Rybarczyk",   'Songs chosen by Greg Rybarczyk, University of Michigan-Flint.', 'https://open.spotify.com/playlist/6WTtZfrwbTOUP3zaUCw25i'),
 ]
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
