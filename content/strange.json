@@ -1,6 +1,6 @@
 {
  "source": "https://journals.library.torontomu.ca/index.php/strange/gateway/plugin/WebFeedGatewayPlugin/atom",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "posts": [
   {
    "title": "Life, John Conway, Cellular Cities and All That …",
@@ -9,15 +9,15 @@
    "date": "2026-12-08"
   },
   {
-   "title": "The Golem of Prague",
-   "author": "Eric Vaz",
-   "url": "https://journals.library.torontomu.ca/index.php/strange/article/view/3068",
-   "date": "2026-12-06"
-  },
-  {
    "title": "Why Local Spatial Modelling is Important to Understanding Human Behaviour",
    "author": "A. Stewart Fotheringham",
    "url": "https://journals.library.torontomu.ca/index.php/strange/article/view/3067",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "The Golem of Prague",
+   "author": "Eric Vaz",
+   "url": "https://journals.library.torontomu.ca/index.php/strange/article/view/3068",
    "date": "2026-12-06"
   }
  ]
