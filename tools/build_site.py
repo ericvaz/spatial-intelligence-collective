@@ -99,9 +99,9 @@ OWL = '<svg class="brand-owl" aria-hidden="true" focusable="false" viewBox="0 0 
 # The Spotify frame loads only when the player is open. Set every link to '' to remove the player.
 LISTEN_MOODS = [
     # key,        button label,                 line under the buttons,                                    Spotify link
-    ('maps',      "STRANGE - Sara Fabrikant", 'Geography, maps, and mapping only. Compiled over the years with her cartography students in Zurich.', 'https://open.spotify.com/playlist/0qqpBoAIXdiLwUVZ1i5rbQ'),
-    ('eric',      "STRANGE - Eric Vaz",         'Songs chosen by Eric Vaz, director of the Collective.',  'https://open.spotify.com/playlist/76ryfsLLOO8srxfMGQlFlm'),
-    ('greg',      "STRANGE - Greg Rybarczyk",   'Songs chosen by Greg Rybarczyk, University of Michigan-Flint.', 'https://open.spotify.com/playlist/6WTtZfrwbTOUP3zaUCw25i'),
+    ('maps',      "Sara Fabrikant", 'Geography, maps, and mapping only. Compiled over the years with her cartography students in Zurich.', 'https://open.spotify.com/playlist/0qqpBoAIXdiLwUVZ1i5rbQ'),
+    ('eric',      "Eric Vaz",         'Songs chosen by Eric Vaz, director of the Collective.',  'https://open.spotify.com/playlist/76ryfsLLOO8srxfMGQlFlm'),
+    ('greg',      "Greg Rybarczyk",   'Songs chosen by Greg Rybarczyk, University of Michigan-Flint.', 'https://open.spotify.com/playlist/6WTtZfrwbTOUP3zaUCw25i'),
 ]
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
