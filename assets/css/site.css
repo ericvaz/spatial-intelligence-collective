@@ -38,7 +38,7 @@ a:hover{text-decoration-color:var(--muted)}
 .nav a{text-decoration:none;color:var(--muted)}
 .nav a:hover,.nav a[aria-current]{color:var(--ink)}
 .menu{display:none;background:none;border:0;font:inherit;font-size:15px;padding:8px 0;color:var(--ink);cursor:pointer}
-@media (max-width:759px){
+@media (max-width:1059px){
   .menu{display:block}
   .nav{display:none;position:absolute;left:0;right:0;top:84px;background:#fff;
     flex-direction:column;gap:0;padding:8px var(--gutter) 16px;border-bottom:1px solid var(--rule)}
@@ -315,3 +315,21 @@ body:has(.nav.open) .listen{visibility:hidden}
 .listen-suggest:hover{background:rgba(0,0,0,.05)}
 @media (max-width:560px){.listen{top:92px}.listen-label{display:none}.listen-btn{height:40px;padding:0 13px}}
 @media print{.listen{display:none}}
+
+/* join: membership form */
+.note{font-size:14px;color:var(--muted);max-width:44em;margin:20px 0 0}
+.join{max-width:560px;display:grid;gap:18px;margin-top:8px}
+.join label{display:block;font-size:15px;font-weight:500}
+.join label>input[type=text],.join label>input[type=email],.join label>select{display:block;margin-top:6px}
+.join .opt{font-weight:400;color:var(--muted);font-size:13px}
+.join input[type=text],.join input[type=email],.join select{font:inherit;font-weight:400;padding:11px 12px;border:1px solid #c9c9cc;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+.join input:focus,.join select:focus{outline:2px solid var(--ink);outline-offset:1px}
+.join fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+.join legend{font-size:15px;font-weight:500;padding:0;margin-bottom:8px}
+.join .check{display:flex;gap:10px;align-items:baseline;font-weight:400}
+.join .check input{margin:0;flex:none}
+.join .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.join .note{margin:0}
+.join button{justify-self:start;cursor:pointer;font-family:inherit}
+.join button[disabled]{opacity:.5}
+.join-msg{margin:0;font-size:15px;min-height:1.6em}

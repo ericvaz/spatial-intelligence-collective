@@ -16,7 +16,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 SITE = 'https://spatialintelligence.network'
-CSS_V = 25
+CSS_V = 26
 # Visitor statistics: GoatCounter (no cookies, no personal data), dashboard at https://spatialintelligence.goatcounter.com
 COUNTER = '<script data-goatcounter="https://spatialintelligence.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 
@@ -82,7 +82,7 @@ def nav(depth, here=''):
     items = [('Research', f'{up}#research', ''), ('People', f'{up}people/', 'people'),
              ('STRANGE', f'{up}strange/', 'strange'), ('Publications', f'{up}publications/', 'publications'),
              ('Learn', f'{up}learn/', 'learn'), ('About', f'{up}about/', 'about'),
-             ('Contact', f'{up}#contact', '')]
+             ('Join', f'{up}join/', 'join'), ('Contact', f'{up}#contact', '')]
     return '\n      '.join(
         f'<a href="{h}"' + (' aria-current="page"' if k and k == here else '') + f'>{t}</a>'
         for t, h, k in items)
@@ -234,7 +234,7 @@ def page(path, title, desc, body, here, script='', jsonld=None, og_image='assets
 <footer class="ftr">
   <div class="wrap">
     <div class="ftr-id"><a class="ftr-brand" href="{up or './'}">{OWL}<span>Spatial Intelligence Collective</span></a><span>© <span id="yr">2026</span> Spatial Intelligence Collective</span></div>
-    <span><a href="{up}people/">People</a> · <a href="{up}publications/">Publications</a> · <a href="{up}learn/">Learn</a> · <a href="{up}strange/">STRANGE</a> · <a href="{up}about/">How the Collective works</a> · <a href="{up}#flows">Everything flows</a></span>
+    <span><a href="{up}people/">People</a> · <a href="{up}publications/">Publications</a> · <a href="{up}learn/">Learn</a> · <a href="{up}join/">Join</a> · <a href="{up}strange/">STRANGE</a> · <a href="{up}about/">How the Collective works</a> · <a href="{up}#flows">Everything flows</a></span>
   </div>
 </footer>
 
@@ -595,6 +595,15 @@ learn_body = f"""<section class="page-head">
   </div>
 </section>
 
+<section id="workshops">
+  <div class="wrap">
+    <p class="label">Workshops</p>
+    <h2>Live sessions for members.</h2>
+    <p class="lede muted">The Lab and the tutorials stay open to everyone. Workshops are live sessions on the methods taught here, and places go to registered members. Membership is free.</p>
+    <div class="cta"><a class="btn solid" href="../join/">Become a member</a></div>
+  </div>
+</section>
+
 <section id="open-data">
   <div class="wrap">
     <p class="label">Open data</p>
@@ -715,9 +724,78 @@ if 'data-goatcounter' not in idx:
     idx = idx.replace('</head>', COUNTER + '\n</head>', 1)
 open(idx_path, 'w').write(idx)
 
+# ================================================================== join/
+# Registrations are stored in a Google Form ("SIC workshop registrations"); the page posts to it directly.
+JOIN_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScae_8XxT2kmZHD39Txoywc4nu5Nh12163cT3b-XhYgNGfehQ/formResponse'
+JOIN_FIELDS = {'name': 308979877, 'email': 1229078712, 'institution': 1281382281, 'country': 797677394,
+               'role': 1462988920, 'interests': 565389046, 'newsletter': 673492608}
+JOIN_ROLES = ['Student', 'Researcher or faculty', 'Practitioner', 'Public sector', 'Other']
+JOIN_INTERESTS = ['Spatial statistics', 'GIS and mapping', 'Remote sensing', 'GeoAI and machine learning',
+                  'Urban and regional analysis', 'Writing about place']
+role_opts = ''.join(f'<option>{esc(r)}</option>' for r in JOIN_ROLES)
+int_opts = ''.join(f'<label class="check"><input type="checkbox" name="interests" value="{esc(i)}"> {esc(i)}</label>' for i in JOIN_INTERESTS)
+join_body = f"""<section class="page-head">
+  <div class="wrap">
+    <h1>Join</h1>
+    <p class="lede">Membership of the Collective is free and open to anyone who works with, studies, or is curious about space and place. Members can take part in our workshops and stay informed about what the Collective publishes.</p>
+  </div>
+</section>
+
+<section id="membership">
+  <div class="wrap">
+    <p class="label">Membership</p>
+    <h2>What members receive.</h2>
+    <ul class="rows">
+      <li><span class="k">Workshops</span><span class="v">Places in live workshops on spatial methods. Dates are announced to members first.</span></li>
+      <li><span class="k">Newsletter</span><span class="v">New pieces in STRANGE, new lessons and data in the Lab, and news from the Collective, by email if you ask for it.</span></li>
+      <li><span class="k">Open tools</span><span class="v">The <a href="../learn/">Lab and the tutorials</a> stay open to everyone, with or without membership.</span></li>
+    </ul>
+    <p class="note">Fellows of the Collective are invited. Membership is separate and open to all.</p>
+  </div>
+</section>
+
+<section id="register">
+  <div class="wrap">
+    <p class="label">Register</p>
+    <h2>Become a member.</h2>
+    <form class="join" id="join-form" novalidate>
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Institution or organization <span class="opt">optional</span><input type="text" name="institution" autocomplete="organization"></label>
+      <label>Country <span class="opt">optional</span><input type="text" name="country" autocomplete="country-name"></label>
+      <label>Role<select name="role">{role_opts}</select></label>
+      <fieldset><legend>Workshops that interest you <span class="opt">optional</span></legend>{int_opts}</fieldset>
+      <label class="check"><input type="checkbox" name="newsletter" value="Yes"> Send me the newsletter by email.</label>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="note">We use these details only to run workshops and, if you tick the box, to send the newsletter. We do not share them. To be removed, write to <a href="mailto:evaz@torontomu.ca">evaz@torontomu.ca</a>.</p>
+      <button class="btn solid" type="submit">Register</button>
+      <p class="join-msg" id="join-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>"""
+join_js = """(function(){var f=document.getElementById('join-form');if(!f)return;var m=document.getElementById('join-msg');
+var F=%s,U='%s';
+f.addEventListener('submit',function(e){e.preventDefault();
+if(f.website.value){return}
+var n=f.elements['name'].value.trim(),em=f.email.value.trim();
+if(!n||!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(em)){m.textContent='Please enter your name and a valid email address.';return}
+var ints=[].slice.call(f.querySelectorAll('input[name=interests]:checked')).map(function(x){return x.value}).join('; ');
+var d=new URLSearchParams();
+d.append('entry.'+F.name,n);d.append('entry.'+F.email,em);d.append('entry.'+F.institution,f.institution.value.trim());
+d.append('entry.'+F.country,f.country.value.trim());d.append('entry.'+F.role,f.role.value);d.append('entry.'+F.interests,ints);
+d.append('entry.'+F.newsletter,f.newsletter.checked?'Yes':'No');
+var b=f.querySelector('button');b.disabled=true;m.textContent='Sending...';
+fetch(U,{method:'POST',mode:'no-cors',body:d}).then(function(){f.reset();b.disabled=false;
+m.textContent='Thank you. You are registered as a member of the Collective, and we will write when the first workshop dates are set.'})
+.catch(function(){b.disabled=false;m.textContent='That did not go through. Please try again, or write to evaz@torontomu.ca.'})})})();""" % (json.dumps(JOIN_FIELDS), JOIN_FORM)
+write('join/index.html', page(
+    'join/', 'Join · Spatial Intelligence Collective',
+    'Free membership of the Spatial Intelligence Collective: places in workshops on spatial methods and a newsletter with new work.',
+    join_body, 'join', script=join_js))
+
 # ================================================================== sitemap, robots
 today = datetime.date.today().isoformat()
-urls = ['', 'people/', 'publications/', 'learn/', 'strange/', 'about/']
+urls = ['', 'people/', 'publications/', 'learn/', 'join/', 'strange/', 'about/']
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + ''.join(f'  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
 write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
