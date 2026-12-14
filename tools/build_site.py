@@ -599,7 +599,7 @@ learn_body = f"""<section class="page-head">
   <div class="wrap">
     <p class="label">Workshops</p>
     <h2>Live sessions for members.</h2>
-    <p class="lede muted">The Lab and the tutorials stay open to everyone. Workshops are live sessions on the methods taught here, and places go to registered members. Membership is free.</p>
+    <p class="lede muted">The Lab and the tutorials stay open to everyone. Workshops are occasional live sessions on the methods taught here, and members register first. Membership is free.</p>
     <div class="cta"><a class="btn solid" href="../join/">Become a member</a></div>
   </div>
 </section>
@@ -737,7 +737,7 @@ int_opts = ''.join(f'<label class="check"><input type="checkbox" name="interests
 join_body = f"""<section class="page-head">
   <div class="wrap">
     <h1>Join</h1>
-    <p class="lede">Membership of the Collective is free and open to anyone who works with, studies, or is curious about space and place. Members can take part in our workshops and stay informed about what the Collective publishes.</p>
+    <p class="lede">Membership of the Collective is free and open to anyone who works with, studies, or is curious about space and place. Members have priority registration for our workshops and help decide what they cover.</p>
   </div>
 </section>
 
@@ -746,11 +746,11 @@ join_body = f"""<section class="page-head">
     <p class="label">Membership</p>
     <h2>What members receive.</h2>
     <ul class="rows">
-      <li><span class="k">Workshops</span><span class="v">Places in live workshops on spatial methods. Dates are announced to members first.</span></li>
-      <li><span class="k">Newsletter</span><span class="v">New pieces in STRANGE, new lessons and data in the Lab, and news from the Collective, by email if you ask for it.</span></li>
+      <li><span class="k">Workshops</span><span class="v">Priority registration for occasional live workshops on spatial methods. The first workshop will be chosen from members' stated interests and announced to members first.</span></li>
+      <li><span class="k">Newsletter</span><span class="v">New pieces in STRANGE and news from the Collective by email. The newsletter is separate from membership and open to everyone: <a href="https://strangemagazine.substack.com/subscribe">subscribe on Substack</a>.</span></li>
       <li><span class="k">Open tools</span><span class="v">The <a href="../learn/">Lab and the tutorials</a> stay open to everyone, with or without membership.</span></li>
     </ul>
-    <p class="note">Fellows of the Collective are invited. Membership is separate and open to all.</p>
+    <p class="note">Fellows of the Collective are scholars invited in recognition of their work. Membership is a separate, open way to take part, and it is not a fellowship.</p>
   </div>
 </section>
 
@@ -765,9 +765,8 @@ join_body = f"""<section class="page-head">
       <label>Country <span class="opt">optional</span><input type="text" name="country" autocomplete="country-name"></label>
       <label>Role<select name="role">{role_opts}</select></label>
       <fieldset><legend>Workshops that interest you <span class="opt">optional</span></legend>{int_opts}</fieldset>
-      <label class="check"><input type="checkbox" name="newsletter" value="Yes"> Send me the newsletter by email.</label>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="note">We use these details only to run workshops and, if you tick the box, to send the newsletter. We do not share them. To be removed, write to <a href="mailto:evaz@torontomu.ca">evaz@torontomu.ca</a>.</p>
+      <p class="note">We use these details only to plan and announce workshops. We do not share them. To be removed, write to <a href="mailto:evaz@torontomu.ca">evaz@torontomu.ca</a>.</p>
       <button class="btn solid" type="submit">Register</button>
       <p class="join-msg" id="join-msg" role="status" aria-live="polite"></p>
     </form>
@@ -783,14 +782,13 @@ var ints=[].slice.call(f.querySelectorAll('input[name=interests]:checked')).map(
 var d=new URLSearchParams();
 d.append('entry.'+F.name,n);d.append('entry.'+F.email,em);d.append('entry.'+F.institution,f.institution.value.trim());
 d.append('entry.'+F.country,f.country.value.trim());d.append('entry.'+F.role,f.role.value);d.append('entry.'+F.interests,ints);
-d.append('entry.'+F.newsletter,f.newsletter.checked?'Yes':'No');
 var b=f.querySelector('button');b.disabled=true;m.textContent='Sending...';
 fetch(U,{method:'POST',mode:'no-cors',body:d}).then(function(){f.reset();b.disabled=false;
-m.textContent='Thank you. You are registered as a member of the Collective, and we will write when the first workshop dates are set.'})
+m.textContent='Thank you. You are registered as a member of the Collective, and we will write when the first workshop is announced.'})
 .catch(function(){b.disabled=false;m.textContent='That did not go through. Please try again, or write to evaz@torontomu.ca.'})})})();""" % (json.dumps(JOIN_FIELDS), JOIN_FORM)
 write('join/index.html', page(
     'join/', 'Join · Spatial Intelligence Collective',
-    'Free membership of the Spatial Intelligence Collective: places in workshops on spatial methods and a newsletter with new work.',
+    'Free membership of the Spatial Intelligence Collective, with priority registration for workshops on spatial methods.',
     join_body, 'join', script=join_js))
 
 # ================================================================== sitemap, robots
