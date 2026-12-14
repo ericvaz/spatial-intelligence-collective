@@ -823,6 +823,23 @@
    "scholar": null,
    "bio": "",
    "research": ""
+  },
+  {
+   "id": "coro-chasco",
+   "name": "Coro Chasco",
+   "sort": "Chasco",
+   "category": "honorary",
+   "position": "Full Professor",
+   "institution": "Universidad Autónoma de Madrid",
+   "country": "Spain",
+   "strange": "board",
+   "orcid": "0000-0001-8098-9979",
+   "openalex": [
+    "A5050442801"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
   }
  ]
 }

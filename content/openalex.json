@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "policy": "Matched by ORCID. Works deduplicated by OpenAlex ID, DOI and title. Counts include articles, reviews, books, book chapters and conference papers.",
  "members_indexed": [
   "eric-vaz",
@@ -45,7 +45,8 @@
   "fernando-bacao",
   "andre-torre",
   "tim-schwanen",
-  "markus-moos"
+  "markus-moos",
+  "coro-chasco"
  ],
  "author_ids": {
   "eric-vaz": [
@@ -194,12 +195,15 @@
   ],
   "markus-moos": [
    "A5066385286"
+  ],
+  "coro-chasco": [
+   "A5050442801"
   ]
  },
  "totals": {
-  "publications": 7460,
-  "citations": 367465,
-  "multi_fellow": 148
+  "publications": 7503,
+  "citations": 370047,
+  "multi_fellow": 149
  },
  "multi_fellow": [
   {
@@ -980,6 +984,18 @@
    "members": [
     "songnian-li",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "Probit Models for Grouped-data Migration Flows: A Theoretical Note",
+   "year": 2019,
+   "type": "article",
+   "venue": "Economía",
+   "doi": "https://doi.org/10.18800/economia.201902.001",
+   "openalex": "W2991224690",
+   "members": [
+    "coro-chasco",
+    "luc-anselin"
    ]
   },
   {
@@ -1980,12 +1996,12 @@
    ]
   },
   {
-   "title": "MEASUREMENT OF THE EFFECTS OF REGIONAL POLICY BY MEANS OF TIME SERIES ANALYSIS",
+   "title": "Measurement of the effects of regional policy by means of time series analysis",
    "year": 1982,
    "type": "article",
    "venue": "Papers of the Regional Science Association",
-   "doi": "https://doi.org/10.1111/j.1435-5597.1982.tb00784.x",
-   "openalex": "W2022659981",
+   "doi": "https://doi.org/10.1007/bf01939880",
+   "openalex": "W4231578846",
    "members": [
     "henk-folmer",
     "manfred-m-fischer"
@@ -2014,7 +2030,6 @@
   "crowdsourcedmappingoflanduseinurbandenseenvironmentsanassessmentoftoronto": "https://doi.org/10.1111/cag.12170",
   "dataanalysisoflandusechangeandurbanandruralimpactsinlagosstatenigeria": "https://doi.org/10.3390/data5030072",
   "covid19intorontoaspatialexploratoryanalysis": "https://doi.org/10.3390/su13020498",
-  "assessingcoastalvulnerabilityatthevillagelevelusingarobustframeworktheexampleofcanaconains": "https://doi.org/10.1016/j.isci.2024.109129",
   "adaptivemulticriteriaecotopesamemoryembeddedcellularautomataframework": "https://doi.org/10.1515/geo-2025-0990",
   "statememorychangememoryandthepersistenceceilingreexaminingterritorialmemoryinmarkovcellula": "https://doi.org/10.3390/ijgi15100448",
   "exploratorylandscapemetricsforagriculturalsustainability": "https://doi.org/10.1080/21683565.2013.825829",
@@ -2022,6 +2037,7 @@
   "spatiotemporalmonitoringofbakhteganlakesarealfluctuationsandanexplorationofitsfuturestatus": "https://doi.org/10.1016/j.cageo.2015.02.004",
   "spatiotemporalassessmentofcovid19lockdownimpactonbeachlitterstatusandcompositioningoaindia": "https://doi.org/10.1016/j.marpolbul.2021.113293",
   "modellingfuturewetlandlosswithlanduselandcoverchangesimulationinthegreatertorontoandhamilt": "https://doi.org/10.1016/j.habitatint.2023.102974",
+  "assessingcoastalvulnerabilityatthevillagelevelusingarobustframeworktheexampleofcanaconains": "https://doi.org/10.1016/j.isci.2024.109129",
   "regionalchallengesintouristwetlandsystemsanintegratedapproachtotheriaformosainthealgarvepo": "https://doi.org/10.1007/s10113-012-0310-9",
   "urbanchangeingoaindia": "https://doi.org/10.1016/j.habitatint.2017.07.010",
   "urbansprawlandgrowthpredictionforlagosusingglobeland30dataandcellularautomatamodel": "https://doi.org/10.3390/sci3020023",
@@ -2055,9 +2071,9 @@
   "urbanhabitatsandfoodinsecuritylessonslearnedthroughoutapandemic": "https://doi.org/10.1016/j.habitatint.2023.102779",
   "doeslanduseandlandscapecontributetoselfharmasustainabilitycitiesframework": "https://doi.org/10.3390/data5010009",
   "traumaticbraininjuryabuseandpoorsustainedattentioninyouthandyoungadultswhopreviouslyexperi": "https://doi.org/10.1089/neur.2020.0030",
+  "spatialanalysisofsustainabilityofurbanhabitatsintroduction": "https://doi.org/10.1016/j.habitatint.2014.06.029",
   "regionalresilienceanddependenceontourisminachangingclimatestrategicpathwaysforthealgarvere": "https://doi.org/10.1007/978-3-031-59431-1_6",
   "archaeologicalsitesinsmalltownsasustainabilityassessmentofnorthumberlandcounty": "https://doi.org/10.3390/su12052018",
-  "spatialanalysisofsustainabilityofurbanhabitatsintroduction": "https://doi.org/10.1016/j.habitatint.2014.06.029",
   "usinggistowardsthecharacterizationandsoilmappingofthecaiairrigationperimeter": "https://doi.org/10.3390/su8040368",
   "marsterraformingageographicinformationsystemsframework": "https://doi.org/10.1016/j.lssr.2019.12.001",
   "mumbaisbusinesslandscapeaspatialanalyticalapproachtourbanisation": "https://doi.org/10.1016/j.heliyon.2021.e07522",
@@ -2080,10 +2096,10 @@
   "historicalpathdependenciesandplacetheoryinknowledgesocieties": "https://doi.org/10.1007/978-3-031-76906-1_4",
   "agraphtheoryapproachforgeovisualizationoflandusechangeanapplicationtolisbon": "https://doi.org/10.32920/ryerson.14639208.v2",
   "analysisofregionalinnovationperformanceinportugalresultsfromanexternallogisticbiplotmethod": "https://doi.org/10.2139/ssrn.1898573",
-  "agovernaoemsiocasodagestodasconveneseacordosdesadedoalgarve": "https://doi.org/10.17013/risti.15.69-81",
   "sensingworldheritage": "https://doi.org/10.1007/978-3-319-09129-7_31",
   "pollensleuthingforterrestrialplantsurveyslocatingplantpopulationsbyexploitingpollenmovemen": "https://doi.org/10.1002/aps3.1020",
   "regionalscience": "https://doi.org/10.1016/b978-0-08-102295-5.10695-x",
+  "agovernaoemsiocasodagestodasconveneseacordosdesadedoalgarve": "https://doi.org/10.17013/risti.15.69-81",
   "aregionalspatialretrofittingapproachtogeovisualiseregionalurbangrowthanapplicationtothegol": "https://doi.org/10.32920/ryerson.14639694",
   "regionalandurbanchangeandgeographicalinformationsystemsandscienceananalysisofnortherncanad": "https://doi.org/10.1007/978-3-032-19211-0",
   "touristsresidentsandexpertsrethinkthefutureofmediterraneanregionsaquestionofregionalintell": "https://doi.org/10.1007/978-3-030-36479-3_8",
