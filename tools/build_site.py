@@ -103,6 +103,7 @@ LISTEN_MOODS = [
     ('eric',      "Eric Vaz",         'Songs chosen by Eric Vaz, director of the Collective.',  'https://open.spotify.com/playlist/76ryfsLLOO8srxfMGQlFlm'),
     ('greg',      "Greg Rybarczyk",   'Songs chosen by Greg Rybarczyk, University of Michigan-Flint.', 'https://open.spotify.com/playlist/6WTtZfrwbTOUP3zaUCw25i'),
     ('alysha',    "Alysha van Duynhoven", 'Songs chosen by Alysha van Duynhoven, Wilfrid Laurier University.', 'https://open.spotify.com/playlist/1e5RjGTh8f5MFd4TR9YjxV'),
+    ('liliana',   "Liliana Perez",    'Songs chosen by Liliana Perez, Université de Montréal.', 'https://open.spotify.com/playlist/0KqkaIGOTqUyTmi8alTmDR'),
 ]
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
