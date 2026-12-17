@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "updated": "2026-12-13",
+ "updated": "2026-12-17",
  "policy": "Matched by ORCID. Works deduplicated by OpenAlex ID, DOI and title. Counts include articles, reviews, books, book chapters and conference papers.",
  "members_indexed": [
   "eric-vaz",
@@ -33,6 +33,7 @@
   "robert-gilmore-pontius",
   "dawn-wright",
   "greg-rybarczyk",
+  "syagnik-banerjee",
   "ahmed-shaker",
   "alysha-van-duynhoven",
   "michael-widener",
@@ -151,6 +152,9 @@
   "greg-rybarczyk": [
    "A5058346563"
   ],
+  "syagnik-banerjee": [
+   "A5008197699"
+  ],
   "ahmed-shaker": [
    "A5022818145"
   ],
@@ -201,8 +205,8 @@
   ]
  },
  "totals": {
-  "publications": 7503,
-  "citations": 370047,
+  "publications": 7535,
+  "citations": 371991,
   "multi_fellow": 149
  },
  "multi_fellow": [
@@ -390,7 +394,7 @@
    "title": "Spatiotemporal dynamics of violence in social unrest events based on geo-social media data",
    "year": 2025,
    "type": "article",
-   "venue": "Environment and Planning B Urban Analytics and City Science",
+   "venue": "Environment and Planning B: Urban Analytics and City Science",
    "doi": "https://doi.org/10.1177/23998083251344354",
    "openalex": "W4410717389",
    "members": [
@@ -1091,7 +1095,8 @@
    "openalex": "W2804728848",
    "members": [
     "greg-rybarczyk",
-    "richard-shaker"
+    "richard-shaker",
+    "syagnik-banerjee"
    ]
   },
   {
@@ -1963,7 +1968,7 @@
    "title": "Urban Growth and Form: Scaling, Fractal Geometry, and Diffusion-Limited Aggregation",
    "year": 1989,
    "type": "article",
-   "venue": "Environment and Planning A Economy and Space",
+   "venue": "Environment and Planning A: Economy and Space",
    "doi": "https://doi.org/10.1068/a211447",
    "openalex": "W2022543896",
    "members": [
@@ -2048,10 +2053,10 @@
   "sustainabilityinthetransborderregionsthecaseofandalusiaalgarve": "https://doi.org/10.1504/ijgenvi.2015.067487",
   "theoreticalfoundationsinsupportofsmallandmediumtowns": "https://doi.org/10.3390/su12135312",
   "rethinkingagriculturallanduseinalgiersaspatialanalysisoftheeasternmitidjaplain": "https://doi.org/10.1016/j.habitatint.2020.102239",
-  "regionalknowledgeeconomiesexploringtheintersectionoftechnologygeographyandinnovationinthed": "https://doi.org/10.1007/978-3-031-76906-1",
   "potentialofgeographicinformationsystemsforrefugeecrisissyrianrefugeerelocationinurbanhabit": "https://doi.org/10.1016/j.habitatint.2017.02.001",
   "howcorporationsdealwithreportingsustainabilityassessmentusingthemulticriterialogisticbiplo": "https://doi.org/10.3390/systems3010006",
   "ageographicalexplorationofenvironmentalandlandusecharacteristicsofsuicideinthegreatertoron": "https://doi.org/10.1016/j.psychres.2020.112790",
+  "regionalknowledgeeconomiesexploringtheintersectionoftechnologygeographyandinnovationinthed": "https://doi.org/10.1007/978-3-031-76906-1",
   "theroleofthemetaverseandthegeographicaldimensionofknowledgemanagement": "https://doi.org/10.1007/978-3-031-76906-1_3",
   "amultilevelspatialurbanpressureanalysisofthegizapyramidplateauinegypt": "https://doi.org/10.1080/1743873x.2011.553285",
   "innovativefirmsbehindtheregionsanalysisofregionalinnovationperformanceinportugalbyexternal": "https://doi.org/10.1177/0969776412474675",
@@ -2060,16 +2065,16 @@
   "crossroadsoftourismacomplexspatialsystemsanalysisoftourismandurbansprawlinthealgarve": "https://doi.org/10.1504/ijsd.2011.041963",
   "analyzingcropchangescenariowiththesmartscapespatialdecisionsupportsystem": "https://doi.org/10.1016/j.landusepol.2015.11.002",
   "analysisofwetlandlandcoverchangeingreatlakesurbanareasusingselforganizingmaps": "https://doi.org/10.3390/rs13244960",
+  "tourismclimatechangeandwellbeingtheproductsdiversityasanopportunity": "https://doi.org/10.1007/978-3-031-19871-7_7",
   "diversifyingmediterraneantourismasastrategyforregionalresilienceenhancement": "https://doi.org/10.1007/978-3-319-95135-5_6",
   "urbanhabitatsandtheinjurylandscape": "https://doi.org/10.1016/j.habitatint.2016.04.006",
   "machinelearningforanalysisofwealthincitiesaspatialempiricalexaminationofwealthintoronto": "https://doi.org/10.1016/j.habitatint.2021.102319",
-  "tourismclimatechangeandwellbeingtheproductsdiversityasanopportunity": "https://doi.org/10.1007/978-3-031-19871-7_7",
   "opendataandinjuriesinurbanareasaspatialanalyticalframeworkoftorontousingmachinelearningand": "https://doi.org/10.1371/journal.pone.0248285",
   "historicoculturalsustainabilityandurbandynamics": "https://doi.org/10.1007/978-90-481-2419-0_8",
   "didcovid19lockdownpositivelyaffecttheurbanenvironmentandunsustainabledevelopmentgoals": "https://doi.org/10.1371/journal.pone.0274621",
+  "doeslanduseandlandscapecontributetoselfharmasustainabilitycitiesframework": "https://doi.org/10.3390/data5010009",
   "geographyofhappinessaspatialanalysisofsubjectivewellbeing": "https://doi.org/10.1007/978-3-031-19871-7",
   "urbanhabitatsandfoodinsecuritylessonslearnedthroughoutapandemic": "https://doi.org/10.1016/j.habitatint.2023.102779",
-  "doeslanduseandlandscapecontributetoselfharmasustainabilitycitiesframework": "https://doi.org/10.3390/data5010009",
   "traumaticbraininjuryabuseandpoorsustainedattentioninyouthandyoungadultswhopreviouslyexperi": "https://doi.org/10.1089/neur.2020.0030",
   "spatialanalysisofsustainabilityofurbanhabitatsintroduction": "https://doi.org/10.1016/j.habitatint.2014.06.029",
   "regionalresilienceanddependenceontourisminachangingclimatestrategicpathwaysforthealgarvere": "https://doi.org/10.1007/978-3-031-59431-1_6",
@@ -2088,13 +2093,13 @@
   "recoveringancientlandscapesincoastalzonesforculturaltourismaspatialanalysis": "https://doi.org/10.1007/978-3-030-36479-3_2",
   "mergingentropyinselforganisationageographicalapproach": "https://doi.org/10.1007/978-3-319-95135-5_9",
   "theuseofgravityconceptsforagriculturallandusedynamicsacasestudyonthealgarve": "https://doi.org/10.1504/ijfip.2012.046113",
+  "agraphtheoryapproachforgeovisualizationoflandusechangeanapplicationtolisbon": "https://doi.org/10.32920/ryerson.14639208.v2",
   "regionalintelligenceanewkindofgiscience": "https://doi.org/10.1016/j.habitatint.2017.11.015",
   "introductionresilienceconceptsandgeography": "https://doi.org/10.1007/978-3-319-95135-5_1",
   "aspatialanalysisoftheinstagramhashtaghappyanassessmentoftoronto": "https://doi.org/10.1007/978-3-031-19871-7_2",
   "heritagepreservationforlocalknowledgeandinnovation": "https://doi.org/10.1007/978-3-031-76906-1_9",
   "theemergenceofglobalknowledgenetworksandcollaborationplatforms": "https://doi.org/10.1007/978-3-031-76906-1_5",
   "historicalpathdependenciesandplacetheoryinknowledgesocieties": "https://doi.org/10.1007/978-3-031-76906-1_4",
-  "agraphtheoryapproachforgeovisualizationoflandusechangeanapplicationtolisbon": "https://doi.org/10.32920/ryerson.14639208.v2",
   "analysisofregionalinnovationperformanceinportugalresultsfromanexternallogisticbiplotmethod": "https://doi.org/10.2139/ssrn.1898573",
   "sensingworldheritage": "https://doi.org/10.1007/978-3-319-09129-7_31",
   "pollensleuthingforterrestrialplantsurveyslocatingplantpopulationsbyexploitingpollenmovemen": "https://doi.org/10.1002/aps3.1020",
@@ -2116,9 +2121,9 @@
   "correctiontoresilienceandregionaldynamics": "https://doi.org/10.1007/978-3-319-95135-5_14",
   "elearningtoolforregionaldevelopment": "https://doi.org/10.4018/978-1-59904-885-7.ch062",
   "dynamicsustainabilitybacktohistorytoadvocateforsmallandmediumsizedtowns": "https://doi.org/10.1007/978-981-33-4098-5_4",
+  "amultidasymetricmappingapproachfortourism": "https://doi.org/10.32920/ryerson.14636172",
   "integratinggisinbusinesseducationbridgingdistancelearningandspatialanalyticsforfutureprofe": "https://doi.org/10.1007/978-3-031-76906-1_11",
   "quantumcomputationalparadigmsinspatialanalyticsadvancingenvironmentalandresourceeconometri": "https://doi.org/10.1007/978-3-031-76906-1_10",
-  "amultidasymetricmappingapproachfortourism": "https://doi.org/10.32920/ryerson.14636172",
   "thesubjectivewellbeinginnorthafricaandtheimpactsonagricultureandurbanland": "https://doi.org/10.1007/978-3-031-19871-7_3",
   "covid19intorontoinvestigatingthespatialimpactofretailersinthefoodretailandfoodservicesecto": "https://doi.org/10.1007/978-3-031-24731-6_3",
   "sociospatialvariationininformalcaregivingtoontarioseniors": "https://doi.org/10.1007/978-3-031-24731-6_5",

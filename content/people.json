@@ -519,6 +519,23 @@
    "research": ""
   },
   {
+   "id": "syagnik-banerjee",
+   "name": "Syagnik Banerjee",
+   "sort": "Banerjee",
+   "category": "fellow",
+   "position": "Full Professor",
+   "institution": "University of Michigan-Flint",
+   "country": "United States",
+   "strange": null,
+   "orcid": "0000-0002-5313-9079",
+   "openalex": [
+    "A5008197699"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
+  },
+  {
    "id": "ahmed-shaker",
    "name": "Ahmed Shaker",
    "sort": "Shaker",
