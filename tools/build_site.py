@@ -105,7 +105,7 @@ LISTEN_MOODS = [
     ('alysha',    "Alysha van Duynhoven", 'Songs chosen by Alysha van Duynhoven, Wilfrid Laurier University.', 'https://open.spotify.com/playlist/1e5RjGTh8f5MFd4TR9YjxV'),
     ('liliana',   "Liliana Perez",    'Songs chosen by Liliana Perez, Université de Montréal.', 'https://open.spotify.com/playlist/0KqkaIGOTqUyTmi8alTmDR'),
     ('dawn',      "Dawn Wright",      'Songs chosen by Dawn Wright, Esri.', 'https://open.spotify.com/playlist/49vzFWJ8EnBN9ewrjqST09'),
-    ('batty',     "Michael Batty",    'Songs chosen by Michael Batty, University College London.', 'https://open.spotify.com/playlist/0ocUtXR91Jtj9lvxri9Oe7'),
+    ('batty',     "STRANGE - Michael Batty", 'Songs chosen by Michael Batty, University College London.', 'https://open.spotify.com/playlist/0ocUtXR91Jtj9lvxri9Oe7'),
 ]
 LISTEN_LABEL = 'Listen while you read'
 LISTEN_SUGGEST_TO = 'evaz@torontomu.ca'   # where fellows' song suggestions go
