@@ -414,6 +414,23 @@
    "research": ""
   },
   {
+   "id": "attiya-haseeb",
+   "name": "Attiya Haseeb",
+   "sort": "Haseeb",
+   "category": "fellow",
+   "position": "Assistant Professor",
+   "institution": "Toronto Metropolitan University",
+   "country": "Canada",
+   "strange": null,
+   "orcid": null,
+   "openalex": [
+    "A5093090017"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
+  },
+  {
    "id": "paulo-neto",
    "name": "Paulo Neto",
    "sort": "Neto",
