@@ -382,6 +382,21 @@
    "research": ""
   },
   {
+   "id": "ye-liu",
+   "name": "Ye Liu",
+   "sort": "Liu Ye",
+   "category": "fellow",
+   "position": "Full Professor",
+   "institution": "Sun Yat-sen University",
+   "country": "China",
+   "strange": null,
+   "orcid": "0000-0003-2511-5413",
+   "openalex": [],
+   "scholar": null,
+   "bio": "",
+   "research": ""
+  },
+  {
    "id": "raktim-mitra",
    "name": "Raktim Mitra",
    "sort": "Mitra",

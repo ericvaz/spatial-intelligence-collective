@@ -190,6 +190,11 @@
    "city": "Madrid",
    "lat": 40.5449,
    "lon": -3.6969
+  },
+  "Sun Yat-sen University": {
+   "city": "Guangzhou",
+   "lat": 23.0965,
+   "lon": 113.298
   }
  }
 }

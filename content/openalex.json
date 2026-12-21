@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "policy": "Matched by ORCID. Works deduplicated by OpenAlex ID, DOI and title. Counts include articles, reviews, books, book chapters and conference papers.",
  "members_indexed": [
   "eric-vaz",
@@ -25,6 +25,7 @@
   "jinhyung-lee",
   "songnian-li",
   "xintao-liu",
+  "ye-liu",
   "raktim-mitra",
   "paulo-neto",
   "otto-anker-nielsen",
@@ -62,9 +63,7 @@
    "A5095078991"
   ],
   "manfred-m-fischer": [
-   "A5037982517",
-   "A5049977392",
-   "A5129106069"
+   "A5037982517"
   ],
   "josef-strobl": [
    "A5023815396"
@@ -127,6 +126,9 @@
    "A5123662468",
    "A5125512357",
    "A5136211838"
+  ],
+  "ye-liu": [
+   "A5100346583"
   ],
   "raktim-mitra": [
    "A5019437444"
@@ -205,9 +207,9 @@
   ]
  },
  "totals": {
-  "publications": 7535,
-  "citations": 371991,
-  "multi_fellow": 149
+  "publications": 7702,
+  "citations": 386157,
+  "multi_fellow": 150
  },
  "multi_fellow": [
   {
@@ -250,7 +252,7 @@
    "title": "Census-validated agent-based modeling of immigrant settlement and diversity in Metro Vancouver",
    "year": 2026,
    "type": "article",
-   "venue": "Computers Environment and Urban Systems",
+   "venue": "Computers, Environment and Urban Systems",
    "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102515",
    "openalex": "W7204761115",
    "members": [
@@ -304,6 +306,18 @@
    "members": [
     "alysha-van-duynhoven",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "Prioritizing Marginal Lands for Reforestation: A Multiscale Ecosystem Services and Suitability Framework for New York State",
+   "year": 2026,
+   "type": "article",
+   "venue": "Sustainability",
+   "doi": "https://doi.org/10.3390/su182413055",
+   "openalex": "W7253378402",
+   "members": [
+    "eric-vaz",
+    "richard-shaker"
    ]
   },
   {
@@ -685,20 +699,6 @@
    ]
   },
   {
-   "title": "АНАЛИЗ ЗЕЛЕНЫХ ЗОН И ОСТРОВОВ ТЕПЛА ГОРОДА АЛМАТЫ НА ОСНОВЕ КОСМИЧЕСКИХ СНИМКОВ",
-   "year": 2022,
-   "type": "article",
-   "venue": "Journal of Geography and Environmental Management",
-   "doi": "https://doi.org/10.26577/jgem.2022.v67.i4.07",
-   "openalex": "W4313589668",
-   "members": [
-    "amitrajeet-batabyal",
-    "josef-strobl",
-    "manfred-m-fischer",
-    "suzana-dragicevic"
-   ]
-  },
-  {
    "title": "Characterization of the firm–firm public procurement co-bidding network from the State of Ceará (Brazil) municipalities",
    "year": 2021,
    "type": "article",
@@ -1012,6 +1012,21 @@
    "members": [
     "songnian-li",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "基于邻里效应视角的城市居民心理健康影响因素研究——以广州市为例",
+   "year": 2019,
+   "type": "article",
+   "venue": "地理科学进展",
+   "doi": "https://doi.org/10.18306/dlkxjz.2019.02.011",
+   "openalex": "W4242474104",
+   "members": [
+    "amitrajeet-batabyal",
+    "josef-strobl",
+    "manfred-m-fischer",
+    "suzana-dragicevic",
+    "ye-liu"
    ]
   },
   {
@@ -1568,18 +1583,6 @@
    ]
   },
   {
-   "title": "Aspectos metodológicos da utilização de Data Mining no âmbito da Geografia",
-   "year": 2012,
-   "type": "article",
-   "venue": "Finisterra",
-   "doi": "https://doi.org/10.18055/finis1584",
-   "openalex": "W79271422",
-   "members": [
-    "fernando-bacao",
-    "marco-painho"
-   ]
-  },
-  {
    "title": "Fuzzy Query Propagation in Sensor Networks",
    "year": 2012,
    "type": "article",
@@ -1607,7 +1610,7 @@
    "title": "Model testing and assessment: Perspectives from a swarm intelligence, agent-based model of forest insect infestations",
    "year": 2012,
    "type": "article",
-   "venue": "Computers Environment and Urban Systems",
+   "venue": "Computers, Environment and Urban Systems",
    "doi": "https://doi.org/10.1016/j.compenvurbsys.2012.10.004",
    "openalex": "W2083768211",
    "members": [
@@ -1832,6 +1835,18 @@
    ]
   },
   {
+   "title": "Aspectos metodológicos da utilização de Data Mining no âmbito da Geografia",
+   "year": 2003,
+   "type": "article",
+   "venue": "Finisterra",
+   "doi": "https://doi.org/10.18055/finis1584",
+   "openalex": "W79271422",
+   "members": [
+    "fernando-bacao",
+    "marco-painho"
+   ]
+  },
+  {
    "title": "Spatial Econometrics",
    "year": 2003,
    "type": "book-chapter",
@@ -2021,8 +2036,8 @@
   "globeland30asanalternativefinescalegloballandcovermapchallengespossibilitiesandimplication": "https://doi.org/10.1016/j.habitatint.2016.02.003",
   "investigatingurbanheatislandthroughspatialanalysisofnewyorkcitystreetscapes": "https://doi.org/10.1016/j.jclepro.2019.05.389",
   "anassessmentofacollaborativemappingapproachforexploringlandusepatternsforseveraleuropeanme": "https://doi.org/10.1016/j.jag.2014.09.009",
-  "urbanheritageendangermentattheinterfaceoffuturecitiesandpastheritageaspatialvulnerabilitya": "https://doi.org/10.1016/j.habitatint.2011.10.007",
   "spatialdataforslumupgradingvolunteeredgeographicinformationandtheroleofcitizenscience": "https://doi.org/10.1016/j.habitatint.2017.04.011",
+  "urbanheritageendangermentattheinterfaceoffuturecitiesandpastheritageaspatialvulnerabilitya": "https://doi.org/10.1016/j.habitatint.2011.10.007",
   "gravitationalforcesinthespatialimpactsofurbansprawlaninvestigationoftheregionofvenetoitaly": "https://doi.org/10.1016/j.habitatint.2014.06.024",
   "predictingurbangrowthofthegreatertorontoareacouplingamarkovcellularautomatawithdocumentmet": "https://doi.org/10.3808/jei.201500299",
   "thefutureoflandscapesandhabitatstheregionalsciencecontributiontotheunderstandingofgeograph": "https://doi.org/10.1016/j.habitatint.2015.10.004",
@@ -2031,36 +2046,36 @@
   "istheheritagereallyimportantatheoreticalframeworkforheritagereputationusingcitizensensing": "https://doi.org/10.1016/j.habitatint.2014.06.022",
   "thegeographyofenvironmentalinjustice": "https://doi.org/10.1016/j.habitatint.2016.12.001",
   "modelingnaturebasedandculturalrecreationpreferencesinmediterraneanregionsasopportunitiesfo": "https://doi.org/10.3390/su12010433",
+  "dataanalysisoflandusechangeandurbanandruralimpactsinlagosstatenigeria": "https://doi.org/10.3390/data5030072",
   "analysisof200yearsofchangeinontariowetlandsystems": "https://doi.org/10.1016/j.apgeog.2021.102625",
   "crowdsourcedmappingoflanduseinurbandenseenvironmentsanassessmentoftoronto": "https://doi.org/10.1111/cag.12170",
-  "dataanalysisoflandusechangeandurbanandruralimpactsinlagosstatenigeria": "https://doi.org/10.3390/data5030072",
   "covid19intorontoaspatialexploratoryanalysis": "https://doi.org/10.3390/su13020498",
   "adaptivemulticriteriaecotopesamemoryembeddedcellularautomataframework": "https://doi.org/10.1515/geo-2025-0990",
   "statememorychangememoryandthepersistenceceilingreexaminingterritorialmemoryinmarkovcellula": "https://doi.org/10.3390/ijgi15100448",
   "exploratorylandscapemetricsforagriculturalsustainability": "https://doi.org/10.1080/21683565.2013.825829",
   "framingurbanhabitatsthesmallandmediumtownsintheperipheries": "https://doi.org/10.1016/j.habitatint.2014.06.025",
-  "spatiotemporalmonitoringofbakhteganlakesarealfluctuationsandanexplorationofitsfuturestatus": "https://doi.org/10.1016/j.cageo.2015.02.004",
+  "urbanchangeingoaindia": "https://doi.org/10.1016/j.habitatint.2017.07.010",
   "spatiotemporalassessmentofcovid19lockdownimpactonbeachlitterstatusandcompositioningoaindia": "https://doi.org/10.1016/j.marpolbul.2021.113293",
   "modellingfuturewetlandlosswithlanduselandcoverchangesimulationinthegreatertorontoandhamilt": "https://doi.org/10.1016/j.habitatint.2023.102974",
   "assessingcoastalvulnerabilityatthevillagelevelusingarobustframeworktheexampleofcanaconains": "https://doi.org/10.1016/j.isci.2024.109129",
   "regionalchallengesintouristwetlandsystemsanintegratedapproachtotheriaformosainthealgarvepo": "https://doi.org/10.1007/s10113-012-0310-9",
-  "urbanchangeingoaindia": "https://doi.org/10.1016/j.habitatint.2017.07.010",
+  "spatiotemporalmonitoringofbakhteganlakesarealfluctuationsandanexplorationofitsfuturestatus": "https://doi.org/10.1016/j.cageo.2015.02.004",
   "urbansprawlandgrowthpredictionforlagosusingglobeland30dataandcellularautomatamodel": "https://doi.org/10.3390/sci3020023",
-  "quantummachinelearninginspatialanalysisaparadigmshiftinresourceallocationandenvironmentalm": "https://doi.org/10.1007/s12076-024-00374-y",
   "anapplicationforregionalcoastalerosionprocessesinurbanareasacasestudyofthegoldenhorseshoei": "https://doi.org/10.3390/land2040595",
   "developmentofacellularautomatamodelusingopensourcetechnologiesformonitoringurbanisationint": "https://doi.org/10.1016/j.habitatint.2017.11.003",
+  "quantummachinelearninginspatialanalysisaparadigmshiftinresourceallocationandenvironmentalm": "https://doi.org/10.1007/s12076-024-00374-y",
   "landuseperceptionofselfreportedhealthexploratoryanalysisofanthropogeniclandusephenotypes": "https://doi.org/10.1016/j.landusepol.2015.02.014",
   "sustainabilityinthetransborderregionsthecaseofandalusiaalgarve": "https://doi.org/10.1504/ijgenvi.2015.067487",
   "theoreticalfoundationsinsupportofsmallandmediumtowns": "https://doi.org/10.3390/su12135312",
   "rethinkingagriculturallanduseinalgiersaspatialanalysisoftheeasternmitidjaplain": "https://doi.org/10.1016/j.habitatint.2020.102239",
-  "potentialofgeographicinformationsystemsforrefugeecrisissyrianrefugeerelocationinurbanhabit": "https://doi.org/10.1016/j.habitatint.2017.02.001",
   "howcorporationsdealwithreportingsustainabilityassessmentusingthemulticriterialogisticbiplo": "https://doi.org/10.3390/systems3010006",
+  "potentialofgeographicinformationsystemsforrefugeecrisissyrianrefugeerelocationinurbanhabit": "https://doi.org/10.1016/j.habitatint.2017.02.001",
+  "linkingagriculturalpolicieswithdecisionmakingaspatialapproach": "https://doi.org/10.1080/09654313.2014.945818",
   "ageographicalexplorationofenvironmentalandlandusecharacteristicsofsuicideinthegreatertoron": "https://doi.org/10.1016/j.psychres.2020.112790",
   "regionalknowledgeeconomiesexploringtheintersectionoftechnologygeographyandinnovationinthed": "https://doi.org/10.1007/978-3-031-76906-1",
-  "theroleofthemetaverseandthegeographicaldimensionofknowledgemanagement": "https://doi.org/10.1007/978-3-031-76906-1_3",
   "amultilevelspatialurbanpressureanalysisofthegizapyramidplateauinegypt": "https://doi.org/10.1080/1743873x.2011.553285",
   "innovativefirmsbehindtheregionsanalysisofregionalinnovationperformanceinportugalbyexternal": "https://doi.org/10.1177/0969776412474675",
-  "linkingagriculturalpolicieswithdecisionmakingaspatialapproach": "https://doi.org/10.1080/09654313.2014.945818",
+  "theroleofthemetaverseandthegeographicaldimensionofknowledgemanagement": "https://doi.org/10.1007/978-3-031-76906-1_3",
   "trappedbetweenantiquityandurbanismamulticriteriaassessmentmodelofthegreatercairometropolit": "https://doi.org/10.1080/1747423x.2010.519059",
   "crossroadsoftourismacomplexspatialsystemsanalysisoftourismandurbansprawlinthealgarve": "https://doi.org/10.1504/ijsd.2011.041963",
   "analyzingcropchangescenariowiththesmartscapespatialdecisionsupportsystem": "https://doi.org/10.1016/j.landusepol.2015.11.002",
@@ -2082,9 +2097,9 @@
   "usinggistowardsthecharacterizationandsoilmappingofthecaiairrigationperimeter": "https://doi.org/10.3390/su8040368",
   "marsterraformingageographicinformationsystemsframework": "https://doi.org/10.1016/j.lssr.2019.12.001",
   "mumbaisbusinesslandscapeaspatialanalyticalapproachtourbanisation": "https://doi.org/10.1016/j.heliyon.2021.e07522",
+  "resilienceandregionaldynamicsaninternationalapproachtoanewresearchagenda": "https://doi.org/10.1007/978-3-319-95135-5",
   "artificialterrariumsasurbanhabitatsinnovativesolutionsforenvironmentaleconomicandsocialdev": "https://doi.org/10.1016/j.habitatint.2024.103017",
   "spatialspilloversandknowledgestructures": "https://doi.org/10.1007/978-3-031-76906-1_2",
-  "resilienceandregionaldynamicsaninternationalapproachtoanewresearchagenda": "https://doi.org/10.1007/978-3-319-95135-5",
   "regionalintelligencespatialanalysisandanthropogenicregionalchallengesinthedigitalage": "https://doi.org/10.1007/978-3-030-36479-3",
   "spatialanalysesforpolicyevaluationoftheruralworldportugueseagricultureinthelastdecade": "https://doi.org/10.1007/978-3-7908-2422-3_6",
   "innovationsinspatialanalysistheimpactofgisandpythoninknowledgesocieties": "https://doi.org/10.1007/978-3-031-76906-1_6",
@@ -2095,38 +2110,38 @@
   "theuseofgravityconceptsforagriculturallandusedynamicsacasestudyonthealgarve": "https://doi.org/10.1504/ijfip.2012.046113",
   "agraphtheoryapproachforgeovisualizationoflandusechangeanapplicationtolisbon": "https://doi.org/10.32920/ryerson.14639208.v2",
   "regionalintelligenceanewkindofgiscience": "https://doi.org/10.1016/j.habitatint.2017.11.015",
-  "introductionresilienceconceptsandgeography": "https://doi.org/10.1007/978-3-319-95135-5_1",
+  "analysisofregionalinnovationperformanceinportugalresultsfromanexternallogisticbiplotmethod": "https://doi.org/10.2139/ssrn.1898573",
   "aspatialanalysisoftheinstagramhashtaghappyanassessmentoftoronto": "https://doi.org/10.1007/978-3-031-19871-7_2",
+  "introductionresilienceconceptsandgeography": "https://doi.org/10.1007/978-3-319-95135-5_1",
   "heritagepreservationforlocalknowledgeandinnovation": "https://doi.org/10.1007/978-3-031-76906-1_9",
   "theemergenceofglobalknowledgenetworksandcollaborationplatforms": "https://doi.org/10.1007/978-3-031-76906-1_5",
   "historicalpathdependenciesandplacetheoryinknowledgesocieties": "https://doi.org/10.1007/978-3-031-76906-1_4",
-  "analysisofregionalinnovationperformanceinportugalresultsfromanexternallogisticbiplotmethod": "https://doi.org/10.2139/ssrn.1898573",
-  "sensingworldheritage": "https://doi.org/10.1007/978-3-319-09129-7_31",
   "pollensleuthingforterrestrialplantsurveyslocatingplantpopulationsbyexploitingpollenmovemen": "https://doi.org/10.1002/aps3.1020",
   "regionalscience": "https://doi.org/10.1016/b978-0-08-102295-5.10695-x",
   "agovernaoemsiocasodagestodasconveneseacordosdesadedoalgarve": "https://doi.org/10.17013/risti.15.69-81",
+  "sensingworldheritage": "https://doi.org/10.1007/978-3-319-09129-7_31",
   "aregionalspatialretrofittingapproachtogeovisualiseregionalurbangrowthanapplicationtothegol": "https://doi.org/10.32920/ryerson.14639694",
   "regionalandurbanchangeandgeographicalinformationsystemsandscienceananalysisofnortherncanad": "https://doi.org/10.1007/978-3-032-19211-0",
   "touristsresidentsandexpertsrethinkthefutureofmediterraneanregionsaquestionofregionalintell": "https://doi.org/10.1007/978-3-030-36479-3_8",
   "modellingtheimpactoftemperatureunderclimatechangescenariosonnativeandinvasivevascularveget": "https://doi.org/10.3390/geomatics2040022",
   "specialissueeditorialearthobservationandgeoinformationtechnologiesforsustainabledevelopmen": "https://doi.org/10.3390/su9050760",
   "faithpolicyandsuicideamachinelearningandspatialanalysisapproachofreligiousaffiliationandsu": "https://doi.org/10.1016/j.habitatint.2024.103119",
+  "thespatialinstitutionalarchitectureofinnovativebehaviour": "https://doi.org/10.1007/978-3-642-37819-5_3",
   "introductionregionalintelligenceanewkindofscience": "https://doi.org/10.1007/978-3-030-36479-3_1",
   "sustainabledevelopmentinsoutherneuropespatialanalysisofregionalchallenges": "https://doi.org/10.1007/978-3-662-62177-6",
-  "thespatialinstitutionalarchitectureofinnovativebehaviour": "https://doi.org/10.1007/978-3-642-37819-5_3",
   "canadianregionalscience20": "https://doi.org/10.1007/978-981-33-4098-5_3",
   "happinessgeographydefiningthefield": "https://doi.org/10.1007/978-3-031-19871-7_1",
   "spatialanalysisofcharacteristicsandinfluencingfactorsofkilledorseriouslyinjuredpersonsfrom": "https://doi.org/10.1007/978-3-031-24731-6_4",
+  "sociospatialvariationininformalcaregivingtoontarioseniors": "https://doi.org/10.1007/978-3-031-24731-6_5",
   "conclusionresiliencewhatsnext": "https://doi.org/10.1007/978-3-319-95135-5_13",
   "correctiontoresilienceandregionaldynamics": "https://doi.org/10.1007/978-3-319-95135-5_14",
   "elearningtoolforregionaldevelopment": "https://doi.org/10.4018/978-1-59904-885-7.ch062",
-  "dynamicsustainabilitybacktohistorytoadvocateforsmallandmediumsizedtowns": "https://doi.org/10.1007/978-981-33-4098-5_4",
   "amultidasymetricmappingapproachfortourism": "https://doi.org/10.32920/ryerson.14636172",
   "integratinggisinbusinesseducationbridgingdistancelearningandspatialanalyticsforfutureprofe": "https://doi.org/10.1007/978-3-031-76906-1_11",
   "quantumcomputationalparadigmsinspatialanalyticsadvancingenvironmentalandresourceeconometri": "https://doi.org/10.1007/978-3-031-76906-1_10",
+  "dynamicsustainabilitybacktohistorytoadvocateforsmallandmediumsizedtowns": "https://doi.org/10.1007/978-981-33-4098-5_4",
   "thesubjectivewellbeinginnorthafricaandtheimpactsonagricultureandurbanland": "https://doi.org/10.1007/978-3-031-19871-7_3",
   "covid19intorontoinvestigatingthespatialimpactofretailersinthefoodretailandfoodservicesecto": "https://doi.org/10.1007/978-3-031-24731-6_3",
-  "sociospatialvariationininformalcaregivingtoontarioseniors": "https://doi.org/10.1007/978-3-031-24731-6_5",
   "urbansprawlintotheniagararegionurbanencroachmentonagriculture": "https://doi.org/10.1007/978-3-031-24731-6_2",
   "whyamultidisciplinaryagendaforsoutherneurope": "https://doi.org/10.18335/region.v6i4.280",
   "couplingagentbasedmodellingwithgeographicinformationsystemsforenvironmentalstudiesareview": "https://doi.org/10.1007/978-3-030-36479-3_12",
@@ -2172,6 +2187,7 @@
   "whenaggregationlookslikecoordinationcodeandresultsforlandusecellularautomataasspatialgames": "https://doi.org/10.5281/zenodo.24513057",
   "replicationpackageformodelassistedindicatorcloudsforauditingareabaseddesignationsweightssu": "https://doi.org/10.5281/zenodo.24056431",
   "thefunctionalgeographyofrecurrenturbanmobilitycodepreregistrationandderivedresults": "https://doi.org/10.5281/zenodo.24736809",
-  "theinvisiblefacultyautismmaskingandspatialjusticeintheuniversity": "https://doi.org/10.1080/09687599.2026.2774209"
+  "theinvisiblefacultyautismmaskingandspatialjusticeintheuniversity": "https://doi.org/10.1080/09687599.2026.2774209",
+  "prioritizingmarginallandsforreforestationamultiscaleecosystemservicesandsuitabilityframewo": "https://doi.org/10.3390/su182413055"
  }
 }
