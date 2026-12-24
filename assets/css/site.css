@@ -333,3 +333,8 @@ body:has(.nav.open) .listen{visibility:hidden}
 .join button{justify-self:start;cursor:pointer;font-family:inherit}
 .join button[disabled]{opacity:.5}
 .join-msg{margin:0;font-size:15px;min-height:1.6em}
+
+.filter{margin:0 0 16px;font-size:15px}
+.filter select,.showall{font:inherit;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:4px;padding:6px 10px}
+.showall{cursor:pointer}
+.people li[hidden]{display:none}

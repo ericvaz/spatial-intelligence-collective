@@ -16,7 +16,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 SITE = 'https://spatialintelligence.network'
-CSS_V = 26
+CSS_V = 27
 # Visitor statistics: GoatCounter (no cookies, no personal data), dashboard at https://spatialintelligence.goatcounter.com
 COUNTER = '<script data-goatcounter="https://spatialintelligence.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 
@@ -278,7 +278,7 @@ def affil(p):
     return f'{esc(p["position"])} · {esc(p["institution"])}'
 
 
-PILL = {'lead': 'Director', 'honorary': 'Honorary fellow', 'advisory': 'Advisory board'}
+PILL = {'lead': 'Director', 'advisory': 'Advisory board'}
 
 
 def pills(p):
@@ -322,6 +322,24 @@ NETMAP = network_map(lead + fellows + doctoral, PLACES, LAND)
 N_MEMBERS = len(lead) + len(fellows)
 
 
+regular = lead + az([p for p in fellows if p['category'] != 'honorary'])   # director first, then fellows A to Z
+FELLOWS_SHOWN = 12
+_cc = Counter(p['country'] for p in regular)
+COUNTRY_OPTS = ''.join(f'<option value="{esc(c)}">{esc(c)} ({n})</option>' for c, n in sorted(_cc.items()))
+
+
+def compact(p):
+    return entry(p).replace('<li id=', f'<li data-country="{esc(p["country"])}" id=', 1)
+
+
+PEOPLE_JS = """
+(function(){var ul=document.getElementById('fellow-list'),sel=document.getElementById('country'),btn=document.getElementById('show-all'),bar=document.getElementById('fellow-tools');
+if(!ul)return;var li=[].slice.call(ul.children),open=false,N=%d;bar.hidden=false;
+function draw(){var c=sel.value,k=0;li.forEach(function(x){var ok=!c||x.dataset.country===c;if(ok)k++;x.hidden=!ok||(!c&&!open&&k>N);});btn.parentNode.hidden=open||!!c||li.length<=N;}
+function jump(){var t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t&&t.parentNode===ul){sel.value='';open=true;draw();t.scrollIntoView();}}
+sel.addEventListener('change',draw);btn.addEventListener('click',function(){open=true;draw();});window.addEventListener('hashchange',jump);draw();jump();})();
+""" % FELLOWS_SHOWN
+
 people_body = f"""<section class="page-head">
   <div class="wrap">
     <h1>People</h1>
@@ -330,10 +348,19 @@ people_body = f"""<section class="page-head">
   </div>
 </section>
 
+<section id="honorary">
+  <div class="wrap">
+    <h2 class="label">Honorary fellows · {len(honorary)}</h2>
+    <ul class="people cols">{''.join(entry(p) for p in honorary)}</ul>
+  </div>
+</section>
+
 <section id="fellows">
   <div class="wrap">
-    <p class="label">Director and fellows · {N_MEMBERS}</p>
-    <ul class="people cols">{''.join(entry(p) for p in az(lead + fellows))}</ul>
+    <h2 class="label">Director and fellows · {len(regular)}</h2>
+    <p class="filter" id="fellow-tools" hidden><label for="country">Country</label> <select id="country"><option value="">All countries</option>{COUNTRY_OPTS}</select></p>
+    <ul class="people cols" id="fellow-list">{''.join(compact(p) for p in regular)}</ul>
+    <p class="more" hidden><button class="showall" id="show-all" type="button">Show all {len(regular)}</button></p>
   </div>
 </section>
 
@@ -361,7 +388,7 @@ people_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Mem
 write('people/index.html', page(
     'people/', 'People · Spatial Intelligence Collective',
     f'The director, {N_FELLOWS} fellows and doctoral researchers of the Spatial Intelligence Collective, at {N_UNIS} universities in {N_COUNTRIES} countries.',
-    people_body, 'people', jsonld=people_ld))
+    people_body, 'people', jsonld=people_ld, script=PEOPLE_JS))
 
 # ================================================================== STRANGE pieces (from the journal's feed)
 JOURNAL = 'https://journals.library.torontomu.ca/index.php/strange'   # TMU Libraries' OJS
@@ -706,8 +733,12 @@ region('people', f"""
     <ul class="facts reach"><li><b>{N_FELLOWS}</b> fellows</li><li><b>{N_UNIS}</b> universities</li><li><b>{N_COUNTRIES}</b> countries</li><li><b>{N_DISC}</b> disciplines</li></ul>
     <p class="lede reach-lede">Members range from assistant to emeritus professors in geography, planning, geomatics engineering, remote sensing, information management, computing science, business, economics, and nursing, at universities in {COUNTRY_LIST}{PRACT}. Together, members can develop joint research and pursue funding across disciplines and national borders.</p>
     <details class="group fold" data-fold>
-      <summary><h3>Director and fellows <span class="c">{N_MEMBERS}</span></h3></summary>
-      <ul class="people cols">{''.join(small(p) for p in az(lead + fellows))}</ul>
+      <summary><h3>Honorary fellows <span class="c">{len(honorary)}</span></h3></summary>
+      <ul class="people cols">{''.join(small(p) for p in honorary)}</ul>
+    </details>
+    <details class="group fold" data-fold>
+      <summary><h3>Director and fellows <span class="c">{len(regular)}</span></h3></summary>
+      <ul class="people cols">{''.join(small(p) for p in regular)}</ul>
     </details>
     <details class="group fold" data-fold>
       <summary><h3>Doctoral researchers <span class="c">{len(doctoral)}</span></h3></summary>
