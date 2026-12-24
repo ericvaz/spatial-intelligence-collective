@@ -889,6 +889,40 @@
    "scholar": null,
    "bio": "",
    "research": ""
+  },
+  {
+   "id": "marco-helbich",
+   "name": "Marco Helbich",
+   "sort": "Helbich",
+   "category": "fellow",
+   "position": "Associate Professor",
+   "institution": "Utrecht University",
+   "country": "Netherlands",
+   "strange": null,
+   "orcid": "0000-0003-0392-8915",
+   "openalex": [
+    "A5079634925"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
+  },
+  {
+   "id": "peter-nijkamp",
+   "name": "Peter Nijkamp",
+   "sort": "Nijkamp",
+   "category": "honorary",
+   "position": "Professor Emeritus",
+   "institution": "Vrije Universiteit Amsterdam",
+   "country": "Netherlands",
+   "strange": null,
+   "orcid": "0000-0002-4068-8132",
+   "openalex": [
+    "A5009404760"
+   ],
+   "scholar": null,
+   "bio": "",
+   "research": ""
   }
  ]
 }

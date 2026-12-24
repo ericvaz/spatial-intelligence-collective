@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "policy": "Matched by ORCID. Works deduplicated by OpenAlex ID, DOI and title. Counts include articles, reviews, books, book chapters and conference papers.",
  "members_indexed": [
   "eric-vaz",
@@ -48,7 +48,9 @@
   "andre-torre",
   "tim-schwanen",
   "markus-moos",
-  "coro-chasco"
+  "coro-chasco",
+  "marco-helbich",
+  "peter-nijkamp"
  ],
  "author_ids": {
   "eric-vaz": [
@@ -84,8 +86,7 @@
    "A5044551536"
   ],
   "roberta-capello": [
-   "A5055294049",
-   "A5103807341"
+   "A5055294049"
   ],
   "sara-irina-fabrikant": [
    "A5021549430"
@@ -112,7 +113,6 @@
    "A5057027850"
   ],
   "jinhyung-lee": [
-   "A5020535116",
    "A5100725773",
    "A5135406960"
   ],
@@ -123,8 +123,6 @@
   ],
   "xintao-liu": [
    "A5056683902",
-   "A5123662468",
-   "A5125512357",
    "A5136211838"
   ],
   "ye-liu": [
@@ -204,12 +202,18 @@
   ],
   "coro-chasco": [
    "A5050442801"
+  ],
+  "marco-helbich": [
+   "A5079634925"
+  ],
+  "peter-nijkamp": [
+   "A5009404760"
   ]
  },
  "totals": {
-  "publications": 7702,
-  "citations": 386157,
-  "multi_fellow": 150
+  "publications": 9935,
+  "citations": 455423,
+  "multi_fellow": 325
  },
  "multi_fellow": [
   {
@@ -309,6 +313,18 @@
    ]
   },
   {
+   "title": "Introduction to Transformative Economies",
+   "year": 2026,
+   "type": "book-chapter",
+   "venue": "Footprints of Regional Science",
+   "doi": "https://doi.org/10.1007/978-3-032-25298-2_1",
+   "openalex": "W7201980527",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Prioritizing Marginal Lands for Reforestation: A Multiscale Ecosystem Services and Suitability Framework for New York State",
    "year": 2026,
    "type": "article",
@@ -330,6 +346,18 @@
    "members": [
     "ahmed-shaker",
     "songnian-li"
+   ]
+  },
+  {
+   "title": "Transformative Economies: Spatial and Societal Perspectives",
+   "year": 2026,
+   "type": "book",
+   "venue": "Footprints of Regional Science",
+   "doi": "https://doi.org/10.1007/978-3-032-25298-2",
+   "openalex": "W7201950502",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -417,6 +445,18 @@
    ]
   },
   {
+   "title": "Artificial intelligence based technologies and economic growth in a creative region",
+   "year": 2024,
+   "type": "article",
+   "venue": "Economics of Innovation and New Technology",
+   "doi": "https://doi.org/10.1080/10438599.2024.2374273",
+   "openalex": "W4400354732",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Assessing coastal vulnerability at the village level using a robust framework, the example of Canacona in South Goa, India",
    "year": 2024,
    "type": "article",
@@ -453,6 +493,18 @@
    ]
   },
   {
+   "title": "Introduction to Spatial Spillovers: Viewpoints from Asia",
+   "year": 2024,
+   "type": "book-chapter",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-981-97-4901-0_1",
+   "openalex": "W4404368054",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Machine Learning for Criteria Weighting in GIS-Based Multi-Criteria Evaluation: A Case Study of Urban Suitability Analysis",
    "year": 2024,
    "type": "article",
@@ -477,15 +529,39 @@
    ]
   },
   {
+   "title": "Political competition, fiscal policy, and economic performance in techno-creative places",
+   "year": 2024,
+   "type": "article",
+   "venue": "World Development",
+   "doi": "https://doi.org/10.1016/j.worlddev.2024.106881",
+   "openalex": "W4405093206",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Regional Resilience and Dependence on Tourism in a Changing Climate: Strategic Pathways for the Algarve Region, Southern Portugal, Through the Case Study of the Municipalities of Silves, Albufeira and Loulé",
    "year": 2024,
    "type": "book-chapter",
-   "venue": "Advances in spatial science",
+   "venue": "Advances in Spatial Science",
    "doi": "https://doi.org/10.1007/978-3-031-59431-1_6",
    "openalex": "W4399856433",
    "members": [
     "andre-samora-arvela",
     "eric-vaz"
+   ]
+  },
+  {
+   "title": "Spatial Spillovers: Viewpoints from Asia",
+   "year": 2024,
+   "type": "book",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-981-97-4901-0",
+   "openalex": "W4404353606",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -539,6 +615,30 @@
    ]
   },
   {
+   "title": "Associations between streetscape characteristics at Chinese adolescents’ activity places and active travel patterns on weekdays and weekends",
+   "year": 2023,
+   "type": "article",
+   "venue": "Journal of Transport & Health",
+   "doi": "https://doi.org/10.1016/j.jth.2023.101653",
+   "openalex": "W4382724856",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
+   ]
+  },
+  {
+   "title": "Climate change and river water pollution: An application to the Ganges in Kanpur",
+   "year": 2023,
+   "type": "article",
+   "venue": "Natural Resource Modeling",
+   "doi": "https://doi.org/10.1111/nrm.12370",
+   "openalex": "W4322492861",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "DEVELOPING COMPLETE URBAN DIGITAL TWINS IN BUSY ENVIRONMENTS: A FRAMEWORK FOR FACILITATING 3D MODEL GENERATION FROM MULTI-SOURCE POINT CLOUD DATA",
    "year": 2023,
    "type": "article",
@@ -560,6 +660,18 @@
    "members": [
     "greg-rybarczyk",
     "xinyue-ye"
+   ]
+  },
+  {
+   "title": "Introduction to The Creative Class Revisited: New Analytical Advances",
+   "year": 2023,
+   "type": "book-chapter",
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "doi": "https://doi.org/10.1142/9789811267659_0001",
+   "openalex": "W4379010546",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -601,6 +713,18 @@
    ]
   },
   {
+   "title": "Adolescents' environmental perceptions mediate associations between streetscape environments and active school travel",
+   "year": 2022,
+   "type": "article",
+   "venue": "Transportation Research Part D: Transport and Environment",
+   "doi": "https://doi.org/10.1016/j.trd.2022.103549",
+   "openalex": "W4313419072",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
+   ]
+  },
+  {
    "title": "Assessing the Impact of Neighborhood Size on Temporal Convolutional Networks for Modeling Land Cover Change",
    "year": 2022,
    "type": "article",
@@ -610,6 +734,18 @@
    "members": [
     "alysha-van-duynhoven",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "Associations between the streetscape built environment and walking to school among primary schoolchildren in Beijing, China",
+   "year": 2022,
+   "type": "article",
+   "venue": "Journal of Transport Geography",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2022.103303",
+   "openalex": "W4283378609",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
    ]
   },
   {
@@ -634,6 +770,18 @@
    "members": [
     "bruno-damasio",
     "fernando-bacao"
+   ]
+  },
+  {
+   "title": "Efficient Regional Taxes in the Presence of Mobile Creative Capital",
+   "year": 2022,
+   "type": "article",
+   "venue": "Review of Regional Studies",
+   "doi": "https://doi.org/10.52324/001c.37969",
+   "openalex": "W4293797295",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -687,6 +835,18 @@
    ]
   },
   {
+   "title": "Polluting Tanneries and Small Farmers in Kanpur, India: A Theoretical Analysis",
+   "year": 2022,
+   "type": "article",
+   "venue": "Environmental Modeling & Assessment",
+   "doi": "https://doi.org/10.1007/s10666-022-09865-y",
+   "openalex": "W4308312672",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Prospective for urban informatics",
    "year": 2022,
    "type": "article",
@@ -696,6 +856,18 @@
    "members": [
     "michael-batty",
     "xintao-liu"
+   ]
+  },
+  {
+   "title": "The Creative Class Revisited: New Analytical Advances",
+   "year": 2022,
+   "type": "book",
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "doi": "https://doi.org/10.1142/13180",
+   "openalex": "W4297347628",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -714,12 +886,13 @@
    "title": "Conclusions",
    "year": 2021,
    "type": "book-chapter",
-   "venue": "SpringerBriefs in regional science",
+   "venue": "SpringerBriefs in Regional Science",
    "doi": "https://doi.org/10.1007/978-3-319-95124-9_8",
    "openalex": "W4233675226",
    "members": [
     "alessandra-faggian",
-    "luc-anselin"
+    "luc-anselin",
+    "peter-nijkamp"
    ]
   },
   {
@@ -732,6 +905,42 @@
    "members": [
     "alysha-van-duynhoven",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "Handbook of Cities and Networks",
+   "year": 2021,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W7112155644",
+   "members": [
+    "michael-batty",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Interregional Competition for Mobile Creative Capital with and Without Physical Capital Mobility",
+   "year": 2021,
+   "type": "article",
+   "venue": "International Regional Science Review",
+   "doi": "https://doi.org/10.1177/0160017621995228",
+   "openalex": "W3129138426",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Introduction to Rural-Urban Dichotomies and Spatial Development in Asia",
+   "year": 2021,
+   "type": "book-chapter",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-981-16-1232-9_1",
+   "openalex": "W3096207171",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -798,6 +1007,18 @@
    ]
   },
   {
+   "title": "Rural–Urban Dichotomies and Spatial Development in Asia",
+   "year": 2021,
+   "type": "book",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-981-16-1232-9",
+   "openalex": "W4252859991",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "The effects of different travel modes and travel destinations on COVID-19 transmission in global cities",
    "year": 2021,
    "type": "article",
@@ -858,6 +1079,18 @@
    ]
   },
   {
+   "title": "A political-economy analysis of the provision of urban anti-crime technologies in a model with three cities",
+   "year": 2020,
+   "type": "article",
+   "venue": "Technological Forecasting and Social Change",
+   "doi": "https://doi.org/10.1016/j.techfore.2020.120211",
+   "openalex": "W3045345959",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Conclusion",
    "year": 2020,
    "type": "book-chapter",
@@ -866,7 +1099,8 @@
    "openalex": "W3112762524",
    "members": [
     "alessandra-faggian",
-    "andre-torre"
+    "andre-torre",
+    "peter-nijkamp"
    ]
   },
   {
@@ -880,6 +1114,18 @@
     "eric-vaz",
     "jamal-jokar-arsanjani",
     "richard-shaker"
+   ]
+  },
+  {
+   "title": "Establishing associations between residential greenness and markers of adiposity among middle-aged and older Chinese adults through multilevel structural equation models",
+   "year": 2020,
+   "type": "article",
+   "venue": "International Journal of Hygiene and Environmental Health",
+   "doi": "https://doi.org/10.1016/j.ijheh.2020.113606",
+   "openalex": "W3082675810",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
    ]
   },
   {
@@ -931,6 +1177,18 @@
    ]
   },
   {
+   "title": "Workplace choice, commuting costs, and wage taxation in urban and adjacent rural regions",
+   "year": 2020,
+   "type": "article",
+   "venue": "The Annals of Regional Science",
+   "doi": "https://doi.org/10.1007/s00168-020-01003-4",
+   "openalex": "W3010917507",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "(Re)emphasizing Urban Infrastructure Resilience via Scoping Review and Content Analysis",
    "year": 2019,
    "type": "article",
@@ -964,6 +1222,66 @@
    "members": [
     "alysha-van-duynhoven",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "Cross-sectional associations between long-term exposure to particulate matter and depression in China: The mediating effects of sunlight, physical activity, and neighborly reciprocity",
+   "year": 2019,
+   "type": "article",
+   "venue": "Journal of Affective Disorders",
+   "doi": "https://doi.org/10.1016/j.jad.2019.02.007",
+   "openalex": "W2912797589",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
+   ]
+  },
+  {
+   "title": "Depressive symptoms among Chinese residents: how are the natural, built, and social environments correlated?",
+   "year": 2019,
+   "type": "article",
+   "venue": "BMC Public Health",
+   "doi": "https://doi.org/10.1186/s12889-019-7171-9",
+   "openalex": "W2954944633",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
+   ]
+  },
+  {
+   "title": "Disease, Human Health, and Regional Growth and Development in Asia",
+   "year": 2019,
+   "type": "book",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-981-13-6268-2",
+   "openalex": "W4236365453",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Handbook of Regional Growth and Development Theories",
+   "year": 2019,
+   "type": "book",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781788970020",
+   "openalex": "W4210902666",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Introduction to Disease, Human Health, and Regional Growth and Development in Asia",
+   "year": 2019,
+   "type": "book-chapter",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-981-13-6268-2_1",
+   "openalex": "W2909578123",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1015,6 +1333,54 @@
    ]
   },
   {
+   "title": "The magnification of a lagging region’s initial economic disadvantages on the balanced growth path",
+   "year": 2019,
+   "type": "article",
+   "venue": "Asia-Pacific Journal of Regional Science",
+   "doi": "https://doi.org/10.1007/s41685-019-00118-7",
+   "openalex": "W2944263553",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Urban greenery and mental wellbeing in adults: Cross-sectional mediation analyses on multiple pathways across different greenery measures",
+   "year": 2019,
+   "type": "article",
+   "venue": "Environmental Research",
+   "doi": "https://doi.org/10.1016/j.envres.2019.108535",
+   "openalex": "W2949652968",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
+   ]
+  },
+  {
+   "title": "Using deep learning to examine street view green and blue spaces and their associations with geriatric depression in Beijing, China",
+   "year": 2019,
+   "type": "article",
+   "venue": "Environment International",
+   "doi": "https://doi.org/10.1016/j.envint.2019.02.013",
+   "openalex": "W2915953456",
+   "members": [
+    "marco-helbich",
+    "ye-liu"
+   ]
+  },
+  {
+   "title": "Using local public goods to attract and retain the creative class: A tale of two cities",
+   "year": 2019,
+   "type": "article",
+   "venue": "Regional Science Policy & Practice",
+   "doi": "https://doi.org/10.1111/rsp3.12214",
+   "openalex": "W2946975536",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "基于邻里效应视角的城市居民心理健康影响因素研究——以广州市为例",
    "year": 2019,
    "type": "article",
@@ -1025,15 +1391,28 @@
     "amitrajeet-batabyal",
     "josef-strobl",
     "manfred-m-fischer",
+    "peter-nijkamp",
     "suzana-dragicevic",
     "ye-liu"
+   ]
+  },
+  {
+   "title": "Creative capital, information and communication technologies, and economic growth in smart cities",
+   "year": 2018,
+   "type": "article",
+   "venue": "Economics of Innovation and New Technology",
+   "doi": "https://doi.org/10.1080/10438599.2018.1433587",
+   "openalex": "W2783319574",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
    "title": "Diversifying Mediterranean Tourism as a Strategy for Regional Resilience Enhancement",
    "year": 2018,
    "type": "book-chapter",
-   "venue": "Advances in spatial science",
+   "venue": "Advances in Spatial Science",
    "doi": "https://doi.org/10.1007/978-3-319-95135-5_6",
    "openalex": "W2888691799",
    "members": [
@@ -1063,6 +1442,18 @@
    "members": [
     "luc-anselin",
     "sara-irina-fabrikant"
+   ]
+  },
+  {
+   "title": "New Technological Knowledge, Rural and Urban Agriculture, and Steady State Economic Growth",
+   "year": 2018,
+   "type": "article",
+   "venue": "Networks and Spatial Economics",
+   "doi": "https://doi.org/10.1007/s11067-018-9413-2",
+   "openalex": "W2876009105",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1115,6 +1506,18 @@
    ]
   },
   {
+   "title": "A Two-Sector Model of Creative Capital Driven Regional Economic Growth",
+   "year": 2017,
+   "type": "article",
+   "venue": "Journal of Quantitative Economics",
+   "doi": "https://doi.org/10.1007/s40953-017-0100-9",
+   "openalex": "W2624639197",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Development of a cellular automata model using open source technologies for monitoring urbanisation in the global south: The case of Maputo, Mozambique",
    "year": 2017,
    "type": "article",
@@ -1163,6 +1566,18 @@
    ]
   },
   {
+   "title": "On pessimism and optimism by forward looking agents and the need for pensions",
+   "year": 2017,
+   "type": "article",
+   "venue": "Asia-Pacific Journal of Regional Science",
+   "doi": "https://doi.org/10.1007/s41685-017-0032-6",
+   "openalex": "W2608753358",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Spatial data for slum upgrading: Volunteered Geographic Information and the role of citizen science",
    "year": 2017,
    "type": "article",
@@ -1187,6 +1602,30 @@
    ]
   },
   {
+   "title": "A game model of international trade, transport costs, invasive species, and protocol compliance",
+   "year": 2016,
+   "type": "article",
+   "venue": "Transportation Research Part D: Transport and Environment",
+   "doi": "https://doi.org/10.1016/j.trd.2016.04.001",
+   "openalex": "W3122333356",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Creative capital in production, inefficiency, and inequality: A theoretical analysis",
+   "year": 2016,
+   "type": "article",
+   "venue": "International Review of Economics & Finance",
+   "doi": "https://doi.org/10.1016/j.iref.2016.07.010",
+   "openalex": "W2597439312",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "GEOSPATIAL MODELLING APPROACH FOR 3D URBAN DENSIFICATION DEVELOPMENTS",
    "year": 2016,
    "type": "article",
@@ -1208,6 +1647,18 @@
    "members": [
     "eric-vaz",
     "jamal-jokar-arsanjani"
+   ]
+  },
+  {
+   "title": "Introduction to Regional Growth and Sustainable Development in Asia",
+   "year": 2016,
+   "type": "book-chapter",
+   "venue": "New Frontiers in Regional Science: Asian Perspectives",
+   "doi": "https://doi.org/10.1007/978-3-319-27589-5_1",
+   "openalex": "W2510194923",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1250,7 +1701,7 @@
    "title": "AGILE 2015: Geographic Information Science as an Enabler of Smarter Cities and Communities",
    "year": 2015,
    "type": "book",
-   "venue": "Lecture notes in geoinformation and cartography",
+   "venue": "Lecture Notes in Geoinformation and Cartography",
    "doi": "https://doi.org/10.1007/978-3-319-16787-9",
    "openalex": "W4248290629",
    "members": [
@@ -1267,19 +1718,21 @@
    "openalex": "W2114161167",
    "members": [
     "alexander-zipf",
-    "jamal-jokar-arsanjani"
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
    "title": "An Introduction to OpenStreetMap in Geographic Information Science: Experiences, Research, and Applications",
    "year": 2015,
    "type": "book-chapter",
-   "venue": "Lecture notes in geoinformation and cartography",
+   "venue": "Lecture Notes in Geoinformation and Cartography",
    "doi": "https://doi.org/10.1007/978-3-319-14280-7_1",
    "openalex": "W116962720",
    "members": [
     "alexander-zipf",
-    "jamal-jokar-arsanjani"
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
@@ -1291,7 +1744,20 @@
    "openalex": "W2197581249",
    "members": [
     "eric-vaz",
-    "jamal-jokar-arsanjani"
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "Computational Approaches for Urban Environments",
+   "year": 2015,
+   "type": "book",
+   "venue": "Springer eBooks",
+   "doi": "https://doi.org/10.1007/978-3-319-11469-9",
+   "openalex": "W2101954106",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
@@ -1319,6 +1785,18 @@
    ]
   },
   {
+   "title": "Digital technologies, knowledge spillovers, innovation policies, and economic growth in a creative region",
+   "year": 2015,
+   "type": "article",
+   "venue": "Economics of Innovation and New Technology",
+   "doi": "https://doi.org/10.1080/10438599.2015.1073485",
+   "openalex": "W2219320375",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Drawing with Geography",
    "year": 2015,
    "type": "book",
@@ -1343,15 +1821,28 @@
    ]
   },
   {
+   "title": "Introduction to “The Region and Trade: New Analytical Directions”",
+   "year": 2015,
+   "type": "book-chapter",
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "doi": "https://doi.org/10.1142/9789814520164_0001",
+   "openalex": "W1549595583",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "OpenStreetMap in GIScience: Experiences, Research, and Applications",
    "year": 2015,
    "type": "book",
-   "venue": "Lecture notes in geoinformation and cartography",
+   "venue": "Lecture Notes in Geoinformation and Cartography",
    "doi": "https://doi.org/10.1007/978-3-319-14280-7",
    "openalex": "W1538477035",
    "members": [
     "alexander-zipf",
-    "jamal-jokar-arsanjani"
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
@@ -1370,7 +1861,7 @@
    "title": "Quality Assessment of the Contributed Land Use Information from OpenStreetMap Versus Authoritative Datasets",
    "year": 2015,
    "type": "book-chapter",
-   "venue": "Lecture notes in geoinformation and cartography",
+   "venue": "Lecture Notes in Geoinformation and Cartography",
    "doi": "https://doi.org/10.1007/978-3-319-14280-7_3",
    "openalex": "W2279302892",
    "members": [
@@ -1427,6 +1918,30 @@
    ]
   },
   {
+   "title": "Biodiversity prospecting over time and under uncertainty: a theory of sorts",
+   "year": 2014,
+   "type": "book-chapter",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781781951514.00022",
+   "openalex": "W3121635599",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Computational Approaches for Urban Environments: An Editorial",
+   "year": 2014,
+   "type": "book-chapter",
+   "venue": "Springer eBooks",
+   "doi": "https://doi.org/10.1007/978-3-319-11469-9_1",
+   "openalex": "W1507258830",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
    "title": "Exploiting Big VGI to Improve Routing and Navigation Services",
    "year": 2014,
    "type": "book-chapter",
@@ -1451,6 +1966,30 @@
    ]
   },
   {
+   "title": "Gravitational forces in the spatial impacts of urban sprawl: An investigation of the region of Veneto, Italy",
+   "year": 2014,
+   "type": "article",
+   "venue": "Habitat International",
+   "doi": "https://doi.org/10.1016/j.habitatint.2014.06.024",
+   "openalex": "W1974980318",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Innovation, Decentralization, and Planning in a Multi-Region Model of Schumpeterian Economic Growth",
+   "year": 2014,
+   "type": "article",
+   "venue": "Networks and Spatial Economics",
+   "doi": "https://doi.org/10.1007/s11067-014-9258-2",
+   "openalex": "W2125285940",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Is the heritage really important? A theoretical framework for heritage reputation using citizen sensing",
    "year": 2014,
    "type": "article",
@@ -1471,19 +2010,93 @@
    "openalex": "W2106288150",
    "members": [
     "eric-vaz",
-    "marco-painho"
+    "marco-painho",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Modelling innovation support systems for regional development – analysis of cluster structures in innovation in Portugal",
+   "year": 2014,
+   "type": "article",
+   "venue": "Entrepreneurship and Regional Development",
+   "doi": "https://doi.org/10.1080/08985626.2013.860193",
+   "openalex": "W2117837623",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Positive and Negative Externalities in Innovation, Trade, and Regional Economic Growth",
+   "year": 2014,
+   "type": "article",
+   "venue": "Geographical Analysis",
+   "doi": "https://doi.org/10.1111/gean.12027",
+   "openalex": "W2945833923",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Regional Development and Proximity Relations",
+   "year": 2014,
+   "type": "conference-paper",
+   "venue": "HAL",
+   "doi": "",
+   "openalex": "W4301676612",
+   "members": [
+    "andre-torre",
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Regional science at full gallop: Editorial introduction",
+   "year": 2014,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7136002575",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
    ]
   },
   {
    "title": "Sensing World Heritage",
    "year": 2014,
    "type": "conference-paper",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "doi": "https://doi.org/10.1007/978-3-319-09129-7_31",
    "openalex": "W269753523",
    "members": [
     "eric-vaz",
     "marco-painho"
+   ]
+  },
+  {
+   "title": "Some Properties of the Technology Gap between Leading and Lagging Regions",
+   "year": 2014,
+   "type": "article",
+   "venue": "Theoretical Economics Letters",
+   "doi": "https://doi.org/10.4236/tel.2014.41001",
+   "openalex": "W2896229430",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial eigenvector filtering for spatiotemporal crime mapping and spatial crime analysis",
+   "year": 2014,
+   "type": "article",
+   "venue": "Cartography and Geographic Information Science",
+   "doi": "https://doi.org/10.1080/15230406.2014.893839",
+   "openalex": "W2063751881",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
@@ -1499,6 +2112,18 @@
    ]
   },
   {
+   "title": "Technology, Learning and Long-Run Economic Growth in Leading and Lagging Regrions",
+   "year": 2014,
+   "type": "article",
+   "venue": "VU Research Portal",
+   "doi": "",
+   "openalex": "W3022905858",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Towards initiating OpenLandMap founded on citizens’ science: The current status of land use features of OpenStreetMap in Europe",
    "year": 2014,
    "type": "book-chapter",
@@ -1508,6 +2133,18 @@
    "members": [
     "eric-vaz",
     "jamal-jokar-arsanjani"
+   ]
+  },
+  {
+   "title": "A Morphological Approach to Predicting Urban Expansion",
+   "year": 2013,
+   "type": "article",
+   "venue": "Transactions in GIS",
+   "doi": "https://doi.org/10.1111/tgis.12031",
+   "openalex": "W1619270633",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
@@ -1523,6 +2160,67 @@
    ]
   },
   {
+   "title": "Analyzing Human Activities Through Volunteered Geographic Information: Using Flickr to Analyze Spatial and Temporal Pattern of Tourist Accommodation",
+   "year": 2013,
+   "type": "book-chapter",
+   "venue": "Lecture Notes in Geoinformation and Cartography",
+   "doi": "https://doi.org/10.1007/978-3-642-34203-5_4",
+   "openalex": "W2213879078",
+   "members": [
+    "alexander-zipf",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "Driving Forces of Non-Violent Crime in Houston, TX: A Spatially Filtered Negative Binomial Model",
+   "year": 2013,
+   "type": "conference-paper",
+   "venue": "GI_Forum",
+   "doi": "https://doi.org/10.1553/giscience2013s117",
+   "openalex": "W165109416",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "Entrepreneurship and Regional Development",
+   "year": 2013,
+   "type": "book-chapter",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781848445987.00017",
+   "openalex": "W2126250264",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "EXPLOITING VOLUNTEERED GEOGRAPHIC INFORMATION TO EASE LAND USE MAPPING OF AN URBAN LANDSCAPE",
+   "year": 2013,
+   "type": "article",
+   "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "doi": "https://doi.org/10.5194/isprsarchives-xl-4-w1-51-2013",
+   "openalex": "W2033822369",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "Exploratory Landscape Metrics for Agricultural Sustainability",
+   "year": 2013,
+   "type": "article",
+   "venue": "Agroecology and Sustainable Food Systems",
+   "doi": "https://doi.org/10.1080/21683565.2013.825829",
+   "openalex": "W2086715498",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Innovation for Sustainability and Networking",
    "year": 2013,
    "type": "book",
@@ -1532,6 +2230,30 @@
    "members": [
     "eric-vaz",
     "paulo-neto"
+   ]
+  },
+  {
+   "title": "Innovative firms behind the regions: Analysis of regional innovation performance in Portugal by external logistic biplots",
+   "year": 2013,
+   "type": "article",
+   "venue": "European Urban and Regional Studies",
+   "doi": "https://doi.org/10.1177/0969776412474675",
+   "openalex": "W3123015964",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Introduction: Regional Growth and Development Theories in the Twenty-first Century – Recent Theoretical Advances and Future Challenges",
+   "year": 2013,
+   "type": "book-chapter",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781848445987.00005",
+   "openalex": "W2797148610",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
    ]
   },
   {
@@ -1547,6 +2269,19 @@
    ]
   },
   {
+   "title": "Spatial Heterogeneity in Hedonic House Price Models: The Case of Austria",
+   "year": 2013,
+   "type": "article",
+   "venue": "Urban Studies",
+   "doi": "https://doi.org/10.1177/0042098013492234",
+   "openalex": "W2119194442",
+   "members": [
+    "eric-vaz",
+    "marco-helbich",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Spatiotemporal simulation of urban growth patterns using agent-based modeling: The case of Tehran",
    "year": 2013,
    "type": "article",
@@ -1555,7 +2290,56 @@
    "openalex": "W2061889996",
    "members": [
     "eric-vaz",
-    "jamal-jokar-arsanjani"
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "Sustainable Development and Regional Growth",
+   "year": 2013,
+   "type": "book-chapter",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781848445987.00023",
+   "openalex": "W25327586",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The emergence and evolution of OpenStreetMap: a cellular automata approach",
+   "year": 2013,
+   "type": "article",
+   "venue": "International Journal of Digital Earth",
+   "doi": "https://doi.org/10.1080/17538947.2013.847125",
+   "openalex": "W2040166608",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "The Region and Trade: New Analytical Directions",
+   "year": 2013,
+   "type": "book",
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "doi": "https://doi.org/10.1142/8863",
+   "openalex": "W2336469082",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The Spatial-Institutional Architecture of Innovative Behaviour",
+   "year": 2013,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-642-37819-5_3",
+   "openalex": "W3125503051",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1567,7 +2351,32 @@
    "openalex": "W2003425021",
    "members": [
     "alexander-zipf",
-    "jamal-jokar-arsanjani"
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
+   ]
+  },
+  {
+   "title": "A multi-region model of economic growth with human capital and negative externalities in innovation",
+   "year": 2012,
+   "type": "article",
+   "venue": "Journal of Evolutionary Economics",
+   "doi": "https://doi.org/10.1007/s00191-012-0293-1",
+   "openalex": "W3122441551",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "A Schumpeterian Model of Entrepreneurship, Innovation, and Regional Economic Growth",
+   "year": 2012,
+   "type": "article",
+   "venue": "International Regional Science Review",
+   "doi": "https://doi.org/10.1177/0160017611429701",
+   "openalex": "W3124358835",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1583,6 +2392,30 @@
    ]
   },
   {
+   "title": "Business Topographies: A Spatiotemporal Analysis of 150 Years of Indian Business",
+   "year": 2012,
+   "type": "conference-paper",
+   "venue": "VU Research Portal",
+   "doi": "",
+   "openalex": "W3023955471",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Continuous‐Time Modeling with Spatial Dependence",
+   "year": 2012,
+   "type": "article",
+   "venue": "Geographical Analysis",
+   "doi": "https://doi.org/10.1111/j.1538-4632.2011.00834.x",
+   "openalex": "W2148853776",
+   "members": [
+    "henk-folmer",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Fuzzy Query Propagation in Sensor Networks",
    "year": 2012,
    "type": "article",
@@ -1592,6 +2425,42 @@
    "members": [
     "alexander-zipf",
     "jamal-jokar-arsanjani"
+   ]
+  },
+  {
+   "title": "Globalization Trends and Regional Development",
+   "year": 2012,
+   "type": "book",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781781003046",
+   "openalex": "W2274805455",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Human capital use, innovation, patent protection, and economic growth in multiple regions",
+   "year": 2012,
+   "type": "article",
+   "venue": "Economics of Innovation and New Technology",
+   "doi": "https://doi.org/10.1080/10438599.2012.715823",
+   "openalex": "W3123669151",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Integration of logistic regression, Markov chain and cellular automata models to simulate urban expansion",
+   "year": 2012,
+   "type": "article",
+   "venue": "International Journal of Applied Earth Observation and Geoinformation",
+   "doi": "https://doi.org/10.1016/j.jag.2011.12.014",
+   "openalex": "W2157528778",
+   "members": [
+    "jamal-jokar-arsanjani",
+    "marco-helbich"
    ]
   },
   {
@@ -1619,6 +2488,66 @@
    ]
   },
   {
+   "title": "Regional challenges in tourist wetland systems: an integrated approach to the Ria Formosa in the Algarve, Portugal",
+   "year": 2012,
+   "type": "article",
+   "venue": "Regional Environmental Change",
+   "doi": "https://doi.org/10.1007/s10113-012-0310-9",
+   "openalex": "W2128720557",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The creative class, its preferences, and unbalanced growth in an urban economy",
+   "year": 2012,
+   "type": "article",
+   "venue": "Journal of Evolutionary Economics",
+   "doi": "https://doi.org/10.1007/s00191-012-0270-8",
+   "openalex": "W3122900967",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The use of gravity concepts for agricultural land-use dynamics: a case study on the Algarve",
+   "year": 2012,
+   "type": "article",
+   "venue": "International Journal of Foresight and Innovation Policy",
+   "doi": "https://doi.org/10.1504/ijfip.2012.046113",
+   "openalex": "W2007504735",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Walter Isard’s Contributions to Environmental Economics and Ecological Economics",
+   "year": 2012,
+   "type": "article",
+   "venue": "International Regional Science Review",
+   "doi": "https://doi.org/10.1177/0160017612459052",
+   "openalex": "W2104107237",
+   "members": [
+    "henk-folmer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "A multi-level spatial urban pressure analysis of the Giza pyramid plateau in Egypt",
+   "year": 2011,
+   "type": "article",
+   "venue": "Journal of Heritage Tourism",
+   "doi": "https://doi.org/10.1080/1743873x.2011.553285",
+   "openalex": "W2085156032",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "A multi-scenario forecast of urban change: A study on urban growth in the Algarve",
    "year": 2011,
    "type": "article",
@@ -1627,7 +2556,8 @@
    "openalex": "W2131795981",
    "members": [
     "eric-vaz",
-    "marco-painho"
+    "marco-painho",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1643,6 +2573,18 @@
    ]
   },
   {
+   "title": "Analysis of Regional Innovation Performance in Portugal - Results from an External Logistic Biplot Method",
+   "year": 2011,
+   "type": "article",
+   "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "doi": "",
+   "openalex": "W3125897827",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Crossroads of tourism: a complex spatial systems analysis of tourism and urban sprawl in the Algarve",
    "year": 2011,
    "type": "article",
@@ -1651,7 +2593,56 @@
    "openalex": "W2098594255",
    "members": [
     "eric-vaz",
-    "marco-painho"
+    "marco-painho",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "International Handbook on the Economics of Integration, Volume II",
+   "year": 2011,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W7113326803",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Introduction to Research Tools in Natural Resource and Environmental Economics",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "doi": "https://doi.org/10.1142/9789814289238_0001",
+   "openalex": "W3123375604",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Knowledge and Social Capital : Increasing Returns in Regional Growth",
+   "year": 2011,
+   "type": "article",
+   "venue": "Studies in Regional Science",
+   "doi": "https://doi.org/10.2457/srs.41.93",
+   "openalex": "W2043479572",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "New Directions in Regional Economic Development",
+   "year": 2011,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W7112681206",
+   "members": [
+    "peter-nijkamp",
+    "xinyue-ye"
    ]
   },
   {
@@ -1667,6 +2658,54 @@
    ]
   },
   {
+   "title": "Regional Growth and Development Theories Revisited",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781849804783.00020",
+   "openalex": "W2116457821",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Research Tools in Natural Resource and Environmental Economics",
+   "year": 2011,
+   "type": "book",
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "doi": "https://doi.org/10.1142/7496",
+   "openalex": "W127138711",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial Analyses for Policy Evaluation of the Rural World: Portuguese Agriculture in the Last Decade",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "Physica-Verlag eBooks",
+   "doi": "https://doi.org/10.1007/978-3-7908-2422-3_6",
+   "openalex": "W2104061542",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The Impact of Neutral and Nonneutral Productivity Growth on Creative Capital in a Trading Regional Economy. 区域经济贸易中中性和非中性生产力增长对创新资本的影响",
+   "year": 2011,
+   "type": "article",
+   "venue": "Geographical Analysis",
+   "doi": "https://doi.org/10.1111/j.1538-4632.2010.00808.x",
+   "openalex": "W2109226769",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Urban heritage endangerment at the interface of future cities and past heritage: A spatial vulnerability assessment",
    "year": 2011,
    "type": "article",
@@ -1675,7 +2714,20 @@
    "openalex": "W2045967348",
    "members": [
     "eric-vaz",
-    "marco-painho"
+    "marco-painho",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Asymmetric Information, Entrepreneurial Activity, and the Scope of Fiscal Policy in an Open Regional Economy",
+   "year": 2010,
+   "type": "article",
+   "venue": "International Regional Science Review",
+   "doi": "https://doi.org/10.1177/0160017610375442",
+   "openalex": "W3125631146",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1703,6 +2755,42 @@
    ]
   },
   {
+   "title": "Past landscapes and the reconstruction of Roman land use: Eco-history tourism in the Algarve",
+   "year": 2010,
+   "type": "book-chapter",
+   "venue": "VU Research Portal",
+   "doi": "",
+   "openalex": "W2773849067",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "TERRITORIAL CAPITAL AND REGIONAL GROWTH: INCREASING RETURNS IN KNOWLEDGE USE",
+   "year": 2010,
+   "type": "article",
+   "venue": "Tijdschrift voor Economische en Sociale Geografie",
+   "doi": "https://doi.org/10.1111/j.1467-9663.2010.00613.x",
+   "openalex": "W1559784031",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Trapped between antiquity and urbanism – a multi-criteria assessment model of the greater Cairo Metropolitan area",
+   "year": 2010,
+   "type": "article",
+   "venue": "Journal of Land Use Science",
+   "doi": "https://doi.org/10.1080/1747423x.2010.519059",
+   "openalex": "W2034488198",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "An agent-based approach for modeling dynamics of contagious disease spread",
    "year": 2009,
    "type": "article",
@@ -1712,6 +2800,30 @@
    "members": [
     "liliana-perez",
     "suzana-dragicevic"
+   ]
+  },
+  {
+   "title": "Entrepreneuership and regional development",
+   "year": 2009,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135992373",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Historico-Cultural Sustainability and Urban Dynamics",
+   "year": 2009,
+   "type": "book-chapter",
+   "venue": "Springer eBooks",
+   "doi": "https://doi.org/10.1007/978-90-481-2419-0_8",
+   "openalex": "W1939278936",
+   "members": [
+    "eric-vaz",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1727,6 +2839,42 @@
    ]
   },
   {
+   "title": "The fallow and the non-fallow states in swidden agriculture: a stochastic analysis",
+   "year": 2009,
+   "type": "article",
+   "venue": "Letters in Spatial and Resource Sciences",
+   "doi": "https://doi.org/10.1007/s12076-009-0021-0",
+   "openalex": "W3124965851",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Urban Economics at a Cross-Road: Recent Theoretical and Methodological Directions and Future Challenges",
+   "year": 2009,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-642-00627-2_11",
+   "openalex": "W1742221299",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "A probabilistic analysis of two university parking issues",
+   "year": 2008,
+   "type": "article",
+   "venue": "The Annals of Regional Science",
+   "doi": "https://doi.org/10.1007/s00168-008-0237-8",
+   "openalex": "W2054645876",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Applications of Different Self‐Organizing Map Variants to Geographical Information Science Problems",
    "year": 2008,
    "type": "book-chapter",
@@ -1739,6 +2887,78 @@
    ]
   },
   {
+   "title": "Optimal resource management in the presence of a deleterious alien species: a stochastic model for an orchard",
+   "year": 2008,
+   "type": "article",
+   "venue": "Letters in Spatial and Resource Sciences",
+   "doi": "https://doi.org/10.1007/s12076-008-0011-7",
+   "openalex": "W3121921722",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Richard Florida’s creative capital in a trading regional economy: a theoretical investigation",
+   "year": 2008,
+   "type": "article",
+   "venue": "The Annals of Regional Science",
+   "doi": "https://doi.org/10.1007/s00168-008-0262-7",
+   "openalex": "W3124965434",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Territorial Capital and Regional Growth: Increasing Returns in Local Knowledge",
+   "year": 2008,
+   "type": "conference-paper",
+   "venue": "IRIS Politecnico di Milano",
+   "doi": "",
+   "openalex": "W2189394172",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "The Impact of Innovation on a Polluting Firm's Regulation Driven Decision to Upgrade Its Capital Stock",
+   "year": 2008,
+   "type": "article",
+   "venue": "International Regional Science Review",
+   "doi": "https://doi.org/10.1177/0160017608321162",
+   "openalex": "W3124031704",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Two aspects of waste management from the viewpoints of a waste generator and a recipient",
+   "year": 2008,
+   "type": "article",
+   "venue": "Applied Economics Letters",
+   "doi": "https://doi.org/10.1080/13504850601018528",
+   "openalex": "W3122936104",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Advances in Modern Tourism Research: Economic Perspectives",
+   "year": 2007,
+   "type": "book",
+   "venue": "Physica-Verlag eBooks",
+   "doi": "https://doi.org/10.1007/978-3-7908-1718-8",
+   "openalex": "W2485395425",
+   "members": [
+    "paulo-neto",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Interaction maximization and the observed distribution of urban populations: An agent-based model of humanity\"s metric condition",
    "year": 2007,
    "type": "article",
@@ -1748,6 +2968,54 @@
    "members": [
     "michael-batty",
     "stewart-fotheringham"
+   ]
+  },
+  {
+   "title": "Trends in Tourism Research: Prefatory Remarks",
+   "year": 2007,
+   "type": "book-chapter",
+   "venue": "Physica-Verlag eBooks",
+   "doi": "https://doi.org/10.1007/978-3-7908-1718-8_1",
+   "openalex": "W101348735",
+   "members": [
+    "paulo-neto",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Is there a tradeoff between average patent pendency and examination errors?",
+   "year": 2006,
+   "type": "article",
+   "venue": "International Review of Economics & Finance",
+   "doi": "https://doi.org/10.1016/j.iref.2006.06.001",
+   "openalex": "W3125497661",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial Dynamics, Networks and Modelling",
+   "year": 2006,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W7112555700",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Alternate strategies for managing resistance to antibiotics and pesticides",
+   "year": 2005,
+   "type": "article",
+   "venue": "Environmental Economics and Policy Studies",
+   "doi": "https://doi.org/10.1007/bf03353944",
+   "openalex": "W2239507302",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1775,15 +3043,63 @@
    ]
   },
   {
+   "title": "Dossier on Decoupling of environment and economy",
+   "year": 2005,
+   "type": "article",
+   "venue": "Economisch Statistische Berichten",
+   "doi": "",
+   "openalex": "W3193613195",
+   "members": [
+    "henk-folmer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "On container versus time based inspection policies in invasive species management",
+   "year": 2005,
+   "type": "article",
+   "venue": "Stochastic Environmental Research and Risk Assessment",
+   "doi": "https://doi.org/10.1007/s00477-005-0239-3",
+   "openalex": "W2233110959",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Self-organizing Maps as Substitutes for K-Means Clustering",
    "year": 2005,
    "type": "conference-paper",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "doi": "https://doi.org/10.1007/11428862_65",
    "openalex": "W2160873061",
    "members": [
     "fernando-bacao",
     "marco-painho"
+   ]
+  },
+  {
+   "title": "Spatial Interaction Models: From the Gravity to the Neural Network Approach",
+   "year": 2005,
+   "type": "book-chapter",
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "doi": "https://doi.org/10.1108/s0573-8555(2005)0000266012",
+   "openalex": "W26758096",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Urban Dynamics and Growth: Advances in Urban Economics",
+   "year": 2005,
+   "type": "book",
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "doi": "https://doi.org/10.1108/s0573-8555(2005)266",
+   "openalex": "W596513552",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
    ]
   },
   {
@@ -1796,6 +3112,30 @@
    "members": [
     "fernando-bacao",
     "marco-painho"
+   ]
+  },
+  {
+   "title": "Beyond Optimal City Size: Theory and Evidence Reconsidered",
+   "year": 2004,
+   "type": "book-chapter",
+   "venue": "Contributions to Economic Analysis",
+   "doi": "https://doi.org/10.1016/s0573-8555(04)66003-2",
+   "openalex": "W181648551",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Entrepreneurship and Regional Economic Development",
+   "year": 2004,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W7111945745",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
    ]
   },
   {
@@ -1814,12 +3154,36 @@
    "title": "Geo-Self-Organizing Map (Geo-SOM) for Building and Exploring Homogeneous Regions",
    "year": 2004,
    "type": "conference-paper",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "doi": "https://doi.org/10.1007/978-3-540-30231-5_2",
    "openalex": "W1502058908",
    "members": [
     "fernando-bacao",
     "marco-painho"
+   ]
+  },
+  {
+   "title": "New Governance Principles for Sustainable Urban Transport",
+   "year": 2004,
+   "type": "book-chapter",
+   "venue": "Edward Elgar Publishing eBooks",
+   "doi": "https://doi.org/10.4337/9781035352463.00025",
+   "openalex": "W2128223332",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "The City Network Paradigm: Theory and Empirical Evidence",
+   "year": 2004,
+   "type": "book-chapter",
+   "venue": "Contributions to Economic Analysis",
+   "doi": "https://doi.org/10.1016/s0573-8555(04)66016-0",
+   "openalex": "W189785774",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
    ]
   },
   {
@@ -1835,6 +3199,18 @@
    ]
   },
   {
+   "title": "The Theoretical and Methodological Toolbox of Urban Economics: From and Towards Where?",
+   "year": 2004,
+   "type": "book-chapter",
+   "venue": "Contributions to Economic Analysis",
+   "doi": "https://doi.org/10.1016/s0573-8555(04)66001-9",
+   "openalex": "W3021131487",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
    "title": "Aspectos metodológicos da utilização de Data Mining no âmbito da Geografia",
    "year": 2003,
    "type": "article",
@@ -1844,6 +3220,18 @@
    "members": [
     "fernando-bacao",
     "marco-painho"
+   ]
+  },
+  {
+   "title": "Economics of Urban Sustainability",
+   "year": 2003,
+   "type": "article",
+   "venue": "Ecological Economics",
+   "doi": "",
+   "openalex": "W2593441611",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
    ]
   },
   {
@@ -1860,10 +3248,22 @@
    ]
   },
   {
+   "title": "The environment in regional science: An eclectic review",
+   "year": 2003,
+   "type": "article",
+   "venue": "Papers of the Regional Science Association",
+   "doi": "https://doi.org/10.1007/s10110-003-0187-6",
+   "openalex": "W3122198162",
+   "members": [
+    "amitrajeet-batabyal",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "The role of collective learning in local innovation processes: evidence from Italy",
    "year": 2003,
    "type": "article",
-   "venue": "CentAUR (University of Reading)",
+   "venue": "ePrints Soton (University of Southampton)",
    "doi": "",
    "openalex": "W162966410",
    "members": [
@@ -1884,6 +3284,30 @@
    ]
   },
   {
+   "title": "In search of sustainable human settlements",
+   "year": 2002,
+   "type": "article",
+   "venue": "Ecological Economics",
+   "doi": "https://doi.org/10.1016/s0921-8009(01)00251-8",
+   "openalex": "W2098592454",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Managing Sustainable Urban Environments",
+   "year": 2001,
+   "type": "book-chapter",
+   "venue": "SAGE Publications Ltd eBooks",
+   "doi": "https://doi.org/10.4135/9781848608375.n8",
+   "openalex": "W2486400323",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
    "title": "Transport, energy and environment in Italian research and policy-making",
    "year": 2001,
    "type": "article",
@@ -1893,6 +3317,150 @@
    "members": [
     "alessandra-faggian",
     "roberta-capello"
+   ]
+  },
+  {
+   "title": "A Comparative Empirical Analysis of Urban Energy Policies: a Meta-Analytic Approach",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_9",
+   "openalex": "W105251099",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Concept of a Sustainable City",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_1",
+   "openalex": "W2209711841",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Indivisibilities and Irreversibilities in Urban Renewable Energy Strategies: a Comparative Empirical Analysis",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_7",
+   "openalex": "W165825120",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Indivisibilities and Irreversibilities of Renewable Energy Adoption Processes: National Competition vs. Local Monopolistic Markets",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_6",
+   "openalex": "W92245553",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Information and Communication Strategies and Policies for a Sector in Transition",
+   "year": 1999,
+   "type": "article",
+   "venue": "Estudios De Economia",
+   "doi": "",
+   "openalex": "W2236285076",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Institutional Regimes for Sustainable Urban Development",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_2",
+   "openalex": "W103451974",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Irreversibilities and Indivisibilities of Renewable Energy Adoption Processes in a Monopolistic Market",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_5",
+   "openalex": "W2117398278",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Key Issues in the Adoption of Renewable Energy Technologies",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_4",
+   "openalex": "W191581077",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Methodological Framework for Urban Energy Policy Analysis",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_3",
+   "openalex": "W51943425",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "NEW GOVERNANCE PRINCIPLES FOR SUSTAINABLE URBAN TRANSPORT. IN: NEW CONTRIBUTIONS TO TRANSPORTATION ANALYSIS IN EUROPE",
+   "year": 1999,
+   "type": "article",
+   "venue": "Atmospheric Environment",
+   "doi": "",
+   "openalex": "W659113688",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Policy Recommendations and Guidelines for Renewable Energy Technologies in Cities",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_11",
+   "openalex": "W2225430075",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Regional Europe in the Next Millennnium",
+   "year": 1999,
+   "type": "article",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W2777475070",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1920,6 +3488,42 @@
    ]
   },
   {
+   "title": "Spatial Dynamics of European Economic Integration: Prologue",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-642-60180-4_1",
+   "openalex": "W9175101",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial Dynamics of European Integration",
+   "year": 1999,
+   "type": "book",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-642-60180-4",
+   "openalex": "W2494289882",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial Dynamics of European Integration Regional and Policy Issues at the Turn of the Century",
+   "year": 1999,
+   "type": "book",
+   "venue": "VU Research Portal",
+   "doi": "",
+   "openalex": "W637400219",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Spatial Models and GIS: New Potential and New Models",
    "year": 1999,
    "type": "book",
@@ -1932,15 +3536,183 @@
    ]
   },
   {
+   "title": "Success Factors and Barriers of Urban Energy Policies: a Qualitative Analysis",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_8",
+   "openalex": "W2162848795",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Success Factors and Barriers of Urban Energy Policies: Interdependencies among Different Critical Factors",
+   "year": 1999,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8_10",
+   "openalex": "W159781385",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Sustainable Cities and Energy Policies",
+   "year": 1999,
+   "type": "book",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-662-03833-8",
+   "openalex": "W637685818",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Towards sustainable city policy: an economy-environment technology nexus",
+   "year": 1998,
+   "type": "article",
+   "venue": "Ecological Economics",
+   "doi": "https://doi.org/10.1016/s0921-8009(97)00032-3",
+   "openalex": "W2043138338",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
    "title": "Epilogue",
    "year": 1997,
    "type": "book-chapter",
-   "venue": "Advances in spatial science",
+   "venue": "Advances in Spatial Science",
    "doi": "https://doi.org/10.1007/978-3-662-03499-6_19",
    "openalex": "W4206823253",
    "members": [
     "manfred-m-fischer",
     "stewart-fotheringham"
+   ]
+  },
+  {
+   "title": "Telecommunications Network Externalities and Regional Development: Empirical Evidence",
+   "year": 1997,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-642-60720-2_16",
+   "openalex": "W6536795",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Telecommunications Policy for Regional Development",
+   "year": 1997,
+   "type": "book-chapter",
+   "venue": "Intelligent Environments",
+   "doi": "https://doi.org/10.1016/b978-044482332-8/50010-x",
+   "openalex": "W2170310284",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Information and Communication Networks in Space",
+   "year": 1996,
+   "type": "book",
+   "venue": "VU Research Portal",
+   "doi": "",
+   "openalex": "W3159753639",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Regional housing and labour markets",
+   "year": 1996,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W642722500",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Regional housing and labour markets: Introduction",
+   "year": 1996,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135593838",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Regional Variations in Production Network Externalities",
+   "year": 1996,
+   "type": "article",
+   "venue": "Regional Studies",
+   "doi": "https://doi.org/10.1080/00343409612331349598",
+   "openalex": "W1988003549",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Sustainable City Policy: Economic, Environmental, Technological",
+   "year": 1996,
+   "type": "book",
+   "venue": "Digital Academic REpository of VU University Amsterdam (Vrije Universiteit Amsterdam)",
+   "doi": "",
+   "openalex": "W1510181889",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Telecommunications technologies and regional development: theoretical considerations and empirical evidence",
+   "year": 1996,
+   "type": "article",
+   "venue": "The Annals of Regional Science",
+   "doi": "https://doi.org/10.1007/bf01580535",
+   "openalex": "W1966278749",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Access to Telecommunication Networks: Regional Variations in Consumption Network Externalities",
+   "year": 1995,
+   "type": "book-chapter",
+   "venue": "Advances in Spatial Science",
+   "doi": "https://doi.org/10.1007/978-3-642-79827-6_9",
+   "openalex": "W1041830133",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Design and use of geographic information systems and spatial models",
+   "year": 1993,
+   "type": "book-chapter",
+   "venue": "Springer eBooks",
+   "doi": "https://doi.org/10.1007/978-3-642-77500-0_1",
+   "openalex": "W1488503931",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1956,6 +3728,90 @@
    ]
   },
   {
+   "title": "Geographic Information Systems, Spatial Modelling and Policy Evaluation",
+   "year": 1993,
+   "type": "book",
+   "venue": "Springer eBooks",
+   "doi": "https://doi.org/10.1007/978-3-642-77500-0",
+   "openalex": "W2093428650",
+   "members": [
+    "michael-batty",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Measuring Network Externalities : their role on corporate and regional performance",
+   "year": 1993,
+   "type": "article",
+   "venue": "Netcom",
+   "doi": "https://doi.org/10.3406/netco.1993.1173",
+   "openalex": "W1499294785",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Networks: An integrated perspective",
+   "year": 1993,
+   "type": "conference-paper",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135910323",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Networks: An Integrative Perspective",
+   "year": 1993,
+   "type": "article",
+   "venue": "ePubWU Institutional Repository (Vienna University of Economics and Business)",
+   "doi": "https://doi.org/10.57938/5adbe242-f94a-49f0-bde1-50b4c2a02fc2",
+   "openalex": "W2286748811",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Telecommunications as a catalyst development strategy",
+   "year": 1993,
+   "type": "article",
+   "venue": "Netcom",
+   "doi": "https://doi.org/10.3406/netco.1993.1158",
+   "openalex": "W3005764381",
+   "members": [
+    "peter-nijkamp",
+    "roberta-capello"
+   ]
+  },
+  {
+   "title": "Geographic information systems and spatial analysis",
+   "year": 1992,
+   "type": "article",
+   "venue": "The Annals of Regional Science",
+   "doi": "https://doi.org/10.1007/bf01581477",
+   "openalex": "W176140961",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Geographic Information Systems and Spatial Modelling Potentials and Bottlenecks",
+   "year": 1992,
+   "type": "article",
+   "venue": "ePubWU Institutional Repository (Vienna University of Economics and Business)",
+   "doi": "https://doi.org/10.57938/60567805-8d30-4fe2-af0c-b4412710c240",
+   "openalex": "W161777849",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Fractal Geometry and Spatial Phenomena: A Bibliography (91-1)",
    "year": 1991,
    "type": "article",
@@ -1965,6 +3821,42 @@
    "members": [
     "michael-batty",
     "stewart-fotheringham"
+   ]
+  },
+  {
+   "title": "Major Issues in Regional Labour Market Analysis",
+   "year": 1991,
+   "type": "book-chapter",
+   "venue": "Springer eBooks",
+   "doi": "https://doi.org/10.1007/978-3-642-76311-3_3",
+   "openalex": "W1533387039",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Current Trends in Behavioural Modelling",
+   "year": 1990,
+   "type": "book-chapter",
+   "venue": "Elsevier eBooks",
+   "doi": "https://doi.org/10.1016/b978-0-444-88195-3.50008-8",
+   "openalex": "W2485881321",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial Choices and Processes",
+   "year": 1990,
+   "type": "book",
+   "venue": "Elsevier eBooks",
+   "doi": "https://doi.org/10.1016/c2009-0-09928-0",
+   "openalex": "W1537392818",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
    ]
   },
   {
@@ -1992,6 +3884,42 @@
    ]
   },
   {
+   "title": "REGIONAL LABOUR MARKET POLICIES: A CROSS‐NATIONAL OVERVIEW",
+   "year": 1988,
+   "type": "article",
+   "venue": "Tijdschrift voor Economische en Sociale Geografie",
+   "doi": "https://doi.org/10.1111/j.1467-9663.1988.tb01314.x",
+   "openalex": "W2155126021",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Tendencias actuales de los mercados de trabajo regionales",
+   "year": 1988,
+   "type": "article",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W14998036",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The role of small firms for regional revitalization",
+   "year": 1988,
+   "type": "article",
+   "venue": "The Annals of Regional Science",
+   "doi": "https://doi.org/10.1007/bf01952841",
+   "openalex": "W2108012349",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
    "title": "Bootstrapping in spatial analysis",
    "year": 1987,
    "type": "article",
@@ -2001,6 +3929,186 @@
    "members": [
     "henk-folmer",
     "manfred-m-fischer"
+   ]
+  },
+  {
+   "title": "Cross-national comparisons of regional markets in 15 countries",
+   "year": 1987,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135661280",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Current trends in regional labour markets",
+   "year": 1987,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135619820",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "From static towards dynamic discrete choice modelling",
+   "year": 1987,
+   "type": "article",
+   "venue": "Regional Science and Urban Economics",
+   "doi": "https://doi.org/10.1016/0166-0462(87)90066-4",
+   "openalex": "W1566413646",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Handbook of Regional and Urban Economics",
+   "year": 1987,
+   "type": "book",
+   "venue": "RePEc: Research Papers in Economics",
+   "doi": "",
+   "openalex": "W7112823332",
+   "members": [
+    "luc-anselin",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Labour market theories: Perspectives, problems and policy implications",
+   "year": 1987,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135449019",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Regional labour markets : analytical contributions and cross-national comparisons",
+   "year": 1987,
+   "type": "book",
+   "venue": "North-Holland eBooks",
+   "doi": "",
+   "openalex": "W588520432",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Regional labour markets: Some concluding reflections",
+   "year": 1987,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135511436",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Spatial labour market analysis: Relevance and scope",
+   "year": 1987,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135881243",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "The structure of regional labour markets: Problems and perspectives",
+   "year": 1987,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135989093",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Technological Change and Regional Employment Research",
+   "year": 1986,
+   "type": "book-chapter",
+   "venue": "Lecture Notes in Economics and Mathematical Systems",
+   "doi": "https://doi.org/10.1007/978-3-642-46578-9_24",
+   "openalex": "W288617456",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Categorical Data and Choice Analysis in a Spatial Context",
+   "year": 1985,
+   "type": "book-chapter",
+   "venue": "Lecture Notes in Economics and Mathematical Systems",
+   "doi": "https://doi.org/10.1007/978-3-642-51020-5_1",
+   "openalex": "W233297152",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Developments in Explanatory Discrete Spatial Data and Choice Analysis",
+   "year": 1985,
+   "type": "article",
+   "venue": "Progress in Human Geography",
+   "doi": "https://doi.org/10.1177/030913258500900403",
+   "openalex": "W2734361096",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Discrete data and probabilistic choice analysis: Alternative models and methods",
+   "year": 1985,
+   "type": "conference-paper",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135464600",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "METHODOLOGICAL ASPECTS OF IMPACT ANALYSIS OF REGIONAL ECONOMIC POLICY",
+   "year": 1985,
+   "type": "article",
+   "venue": "Papers of the Regional Science Association",
+   "doi": "https://doi.org/10.1111/j.1435-5597.1985.tb00865.x",
+   "openalex": "W2157624639",
+   "members": [
+    "henk-folmer",
+    "peter-nijkamp"
+   ]
+  },
+  {
+   "title": "Methodology, measurement and models in spatial analysis:some major lines of recent developments.",
+   "year": 1984,
+   "type": "book-chapter",
+   "venue": "WU Research",
+   "doi": "",
+   "openalex": "W7135700299",
+   "members": [
+    "manfred-m-fischer",
+    "peter-nijkamp"
    ]
   },
   {
@@ -2025,6 +4133,18 @@
    "members": [
     "henk-folmer",
     "manfred-m-fischer"
+   ]
+  },
+  {
+   "title": "Review: Political Leadership in Local Authorities, International Studies of the Demand for Energy, towards the Dynamic Analysis of Spatial Systems, the Oregon Experiment, a Pattern Language: Towns, Buildings, Construction, Municipal Water Systems: The Challenge for Urban Resource Management, the Geography of Laws and Justice: Spatial Perspectives on the Criminal Justice System, Multiobjective Programming and Planning, Service Outlets in Shopping Centres, Australian Urban Policy, State Shareholding: The Role of Local and Regional Authorities",
+   "year": 1980,
+   "type": "article",
+   "venue": "Environment and Planning A: Economy and Space",
+   "doi": "https://doi.org/10.1068/a120469",
+   "openalex": "W4245372744",
+   "members": [
+    "michael-batty",
+    "peter-nijkamp"
    ]
   }
  ],
@@ -2054,12 +4174,12 @@
   "statememorychangememoryandthepersistenceceilingreexaminingterritorialmemoryinmarkovcellula": "https://doi.org/10.3390/ijgi15100448",
   "exploratorylandscapemetricsforagriculturalsustainability": "https://doi.org/10.1080/21683565.2013.825829",
   "framingurbanhabitatsthesmallandmediumtownsintheperipheries": "https://doi.org/10.1016/j.habitatint.2014.06.025",
-  "urbanchangeingoaindia": "https://doi.org/10.1016/j.habitatint.2017.07.010",
+  "spatiotemporalmonitoringofbakhteganlakesarealfluctuationsandanexplorationofitsfuturestatus": "https://doi.org/10.1016/j.cageo.2015.02.004",
   "spatiotemporalassessmentofcovid19lockdownimpactonbeachlitterstatusandcompositioningoaindia": "https://doi.org/10.1016/j.marpolbul.2021.113293",
   "modellingfuturewetlandlosswithlanduselandcoverchangesimulationinthegreatertorontoandhamilt": "https://doi.org/10.1016/j.habitatint.2023.102974",
   "assessingcoastalvulnerabilityatthevillagelevelusingarobustframeworktheexampleofcanaconains": "https://doi.org/10.1016/j.isci.2024.109129",
   "regionalchallengesintouristwetlandsystemsanintegratedapproachtotheriaformosainthealgarvepo": "https://doi.org/10.1007/s10113-012-0310-9",
-  "spatiotemporalmonitoringofbakhteganlakesarealfluctuationsandanexplorationofitsfuturestatus": "https://doi.org/10.1016/j.cageo.2015.02.004",
+  "urbanchangeingoaindia": "https://doi.org/10.1016/j.habitatint.2017.07.010",
   "urbansprawlandgrowthpredictionforlagosusingglobeland30dataandcellularautomatamodel": "https://doi.org/10.3390/sci3020023",
   "anapplicationforregionalcoastalerosionprocessesinurbanareasacasestudyofthegoldenhorseshoei": "https://doi.org/10.3390/land2040595",
   "developmentofacellularautomatamodelusingopensourcetechnologiesformonitoringurbanisationint": "https://doi.org/10.1016/j.habitatint.2017.11.003",
@@ -2081,8 +4201,8 @@
   "analyzingcropchangescenariowiththesmartscapespatialdecisionsupportsystem": "https://doi.org/10.1016/j.landusepol.2015.11.002",
   "analysisofwetlandlandcoverchangeingreatlakesurbanareasusingselforganizingmaps": "https://doi.org/10.3390/rs13244960",
   "tourismclimatechangeandwellbeingtheproductsdiversityasanopportunity": "https://doi.org/10.1007/978-3-031-19871-7_7",
-  "diversifyingmediterraneantourismasastrategyforregionalresilienceenhancement": "https://doi.org/10.1007/978-3-319-95135-5_6",
   "urbanhabitatsandtheinjurylandscape": "https://doi.org/10.1016/j.habitatint.2016.04.006",
+  "diversifyingmediterraneantourismasastrategyforregionalresilienceenhancement": "https://doi.org/10.1007/978-3-319-95135-5_6",
   "machinelearningforanalysisofwealthincitiesaspatialempiricalexaminationofwealthintoronto": "https://doi.org/10.1016/j.habitatint.2021.102319",
   "opendataandinjuriesinurbanareasaspatialanalyticalframeworkoftorontousingmachinelearningand": "https://doi.org/10.1371/journal.pone.0248285",
   "historicoculturalsustainabilityandurbandynamics": "https://doi.org/10.1007/978-90-481-2419-0_8",
@@ -2092,9 +4212,9 @@
   "urbanhabitatsandfoodinsecuritylessonslearnedthroughoutapandemic": "https://doi.org/10.1016/j.habitatint.2023.102779",
   "traumaticbraininjuryabuseandpoorsustainedattentioninyouthandyoungadultswhopreviouslyexperi": "https://doi.org/10.1089/neur.2020.0030",
   "spatialanalysisofsustainabilityofurbanhabitatsintroduction": "https://doi.org/10.1016/j.habitatint.2014.06.029",
-  "regionalresilienceanddependenceontourisminachangingclimatestrategicpathwaysforthealgarvere": "https://doi.org/10.1007/978-3-031-59431-1_6",
   "archaeologicalsitesinsmalltownsasustainabilityassessmentofnorthumberlandcounty": "https://doi.org/10.3390/su12052018",
   "usinggistowardsthecharacterizationandsoilmappingofthecaiairrigationperimeter": "https://doi.org/10.3390/su8040368",
+  "regionalresilienceanddependenceontourisminachangingclimatestrategicpathwaysforthealgarvere": "https://doi.org/10.1007/978-3-031-59431-1_6",
   "marsterraformingageographicinformationsystemsframework": "https://doi.org/10.1016/j.lssr.2019.12.001",
   "mumbaisbusinesslandscapeaspatialanalyticalapproachtourbanisation": "https://doi.org/10.1016/j.heliyon.2021.e07522",
   "resilienceandregionaldynamicsaninternationalapproachtoanewresearchagenda": "https://doi.org/10.1007/978-3-319-95135-5",
@@ -2110,7 +4230,6 @@
   "theuseofgravityconceptsforagriculturallandusedynamicsacasestudyonthealgarve": "https://doi.org/10.1504/ijfip.2012.046113",
   "agraphtheoryapproachforgeovisualizationoflandusechangeanapplicationtolisbon": "https://doi.org/10.32920/ryerson.14639208.v2",
   "regionalintelligenceanewkindofgiscience": "https://doi.org/10.1016/j.habitatint.2017.11.015",
-  "analysisofregionalinnovationperformanceinportugalresultsfromanexternallogisticbiplotmethod": "https://doi.org/10.2139/ssrn.1898573",
   "aspatialanalysisoftheinstagramhashtaghappyanassessmentoftoronto": "https://doi.org/10.1007/978-3-031-19871-7_2",
   "introductionresilienceconceptsandgeography": "https://doi.org/10.1007/978-3-319-95135-5_1",
   "heritagepreservationforlocalknowledgeandinnovation": "https://doi.org/10.1007/978-3-031-76906-1_9",
@@ -2121,14 +4240,14 @@
   "agovernaoemsiocasodagestodasconveneseacordosdesadedoalgarve": "https://doi.org/10.17013/risti.15.69-81",
   "sensingworldheritage": "https://doi.org/10.1007/978-3-319-09129-7_31",
   "aregionalspatialretrofittingapproachtogeovisualiseregionalurbangrowthanapplicationtothegol": "https://doi.org/10.32920/ryerson.14639694",
-  "regionalandurbanchangeandgeographicalinformationsystemsandscienceananalysisofnortherncanad": "https://doi.org/10.1007/978-3-032-19211-0",
   "touristsresidentsandexpertsrethinkthefutureofmediterraneanregionsaquestionofregionalintell": "https://doi.org/10.1007/978-3-030-36479-3_8",
+  "sustainabledevelopmentinsoutherneuropespatialanalysisofregionalchallenges": "https://doi.org/10.1007/978-3-662-62177-6",
   "modellingtheimpactoftemperatureunderclimatechangescenariosonnativeandinvasivevascularveget": "https://doi.org/10.3390/geomatics2040022",
+  "regionalandurbanchangeandgeographicalinformationsystemsandscienceananalysisofnortherncanad": "https://doi.org/10.1007/978-3-032-19211-0",
   "specialissueeditorialearthobservationandgeoinformationtechnologiesforsustainabledevelopmen": "https://doi.org/10.3390/su9050760",
   "faithpolicyandsuicideamachinelearningandspatialanalysisapproachofreligiousaffiliationandsu": "https://doi.org/10.1016/j.habitatint.2024.103119",
   "thespatialinstitutionalarchitectureofinnovativebehaviour": "https://doi.org/10.1007/978-3-642-37819-5_3",
   "introductionregionalintelligenceanewkindofscience": "https://doi.org/10.1007/978-3-030-36479-3_1",
-  "sustainabledevelopmentinsoutherneuropespatialanalysisofregionalchallenges": "https://doi.org/10.1007/978-3-662-62177-6",
   "canadianregionalscience20": "https://doi.org/10.1007/978-981-33-4098-5_3",
   "happinessgeographydefiningthefield": "https://doi.org/10.1007/978-3-031-19871-7_1",
   "spatialanalysisofcharacteristicsandinfluencingfactorsofkilledorseriouslyinjuredpersonsfrom": "https://doi.org/10.1007/978-3-031-24731-6_4",
@@ -2188,6 +4307,7 @@
   "replicationpackageformodelassistedindicatorcloudsforauditingareabaseddesignationsweightssu": "https://doi.org/10.5281/zenodo.24056431",
   "thefunctionalgeographyofrecurrenturbanmobilitycodepreregistrationandderivedresults": "https://doi.org/10.5281/zenodo.24736809",
   "theinvisiblefacultyautismmaskingandspatialjusticeintheuniversity": "https://doi.org/10.1080/09687599.2026.2774209",
-  "prioritizingmarginallandsforreforestationamultiscaleecosystemservicesandsuitabilityframewo": "https://doi.org/10.3390/su182413055"
+  "prioritizingmarginallandsforreforestationamultiscaleecosystemservicesandsuitabilityframewo": "https://doi.org/10.3390/su182413055",
+  "financialpresenceversusrelativefinancialproductivityspatialspilloversoffinanceonregionalgr": "https://doi.org/10.1016/j.finr.2026.100210"
  }
 }

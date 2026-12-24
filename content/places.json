@@ -195,6 +195,16 @@
    "city": "Guangzhou",
    "lat": 23.0965,
    "lon": 113.298
+  },
+  "Utrecht University": {
+   "city": "Utrecht",
+   "lat": 52.0853,
+   "lon": 5.175
+  },
+  "Vrije Universiteit Amsterdam": {
+   "city": "Amsterdam",
+   "lat": 52.334,
+   "lon": 4.8656
   }
  }
 }
