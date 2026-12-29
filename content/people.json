@@ -923,6 +923,23 @@
    "scholar": null,
    "bio": "",
    "research": ""
+  },
+  {
+   "id": "werner-kuhn",
+   "name": "Werner Kuhn",
+   "sort": "Kuhn",
+   "category": "honorary",
+   "position": "Professor Emeritus",
+   "institution": "University of California, Santa Barbara",
+   "country": "United States",
+   "strange": null,
+   "orcid": "0000-0002-4491-0132",
+   "openalex": [
+    "A5020322058"
+   ],
+   "scholar": "SQsXfZAAAAAJ",
+   "bio": "",
+   "research": ""
   }
  ]
 }

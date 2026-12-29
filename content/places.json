@@ -205,6 +205,11 @@
    "city": "Amsterdam",
    "lat": 52.334,
    "lon": 4.8656
+  },
+  "University of California, Santa Barbara": {
+   "city": "Santa Barbara",
+   "lat": 34.414,
+   "lon": -119.8489
   }
  }
 }
