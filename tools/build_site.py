@@ -632,6 +632,9 @@ learn_body = f"""<section class="page-head">
     <p class="label">Workshops</p>
     <h2>Live sessions for members.</h2>
     <p class="lede muted">The Lab and the tutorials stay open to everyone. Workshops are occasional live sessions on the methods taught here, and members register first. Membership is free.</p>
+    <ul class="rows" style="margin-top:28px">
+      <li><span class="k">26 February 2027</span><span class="v">Spatial Analysis in Python: A First Hour. A live introduction to spatial autocorrelation and Moran's I, led by Eric Vaz. Online, noon to 1 pm Toronto time. No installation or experience needed. <a href="../join/">Register as a member</a> to take part.</span></li>
+    </ul>
     <div class="cta"><a class="btn solid" href="../join/">Become a member</a></div>
   </div>
 </section>
@@ -782,7 +785,7 @@ join_body = f"""<section class="page-head">
     <p class="label">Membership</p>
     <h2>What members receive.</h2>
     <ul class="rows">
-      <li><span class="k">Workshops</span><span class="v">Priority registration for occasional live workshops on spatial methods. The first workshop will be chosen from members' stated interests and announced to members first.</span></li>
+      <li><span class="k">Workshops</span><span class="v">Priority registration for occasional live workshops on spatial methods. The first is Spatial Analysis in Python: A First Hour, online on Friday 26 February 2027, noon to 1 pm Toronto time. Later topics will be chosen from members' stated interests.</span></li>
       <li><span class="k">Newsletter</span><span class="v">New pieces in STRANGE and news from the Collective by email. The newsletter is separate from membership and open to everyone: <a href="https://strangemagazine.substack.com/subscribe">subscribe on Substack</a>.</span></li>
       <li><span class="k">Open tools</span><span class="v">The <a href="../learn/">Lab and the tutorials</a> stay open to everyone, with or without membership.</span></li>
     </ul>
@@ -820,7 +823,7 @@ d.append('entry.'+F.name,n);d.append('entry.'+F.email,em);d.append('entry.'+F.in
 d.append('entry.'+F.country,f.country.value.trim());d.append('entry.'+F.role,f.role.value);d.append('entry.'+F.interests,ints);
 var b=f.querySelector('button');b.disabled=true;m.textContent='Sending...';
 fetch(U,{method:'POST',mode:'no-cors',body:d}).then(function(){f.reset();b.disabled=false;
-m.textContent='Thank you. You are registered as a member of the Collective, and we will write when the first workshop is announced.'})
+m.textContent='Thank you. You are registered as a member of the Collective, and we will write with the details of the first workshop.'})
 .catch(function(){b.disabled=false;m.textContent='That did not go through. Please try again, or write to evaz@torontomu.ca.'})})})();""" % (json.dumps(JOIN_FIELDS), JOIN_FORM)
 write('join/index.html', page(
     'join/', 'Join · Spatial Intelligence Collective',
