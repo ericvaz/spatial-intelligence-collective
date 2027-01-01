@@ -58,6 +58,7 @@ honorary = [p for p in fellows if p['category'] == 'honorary']
 advisory = [p for p in fellows if p['category'] == 'advisory']
 doctoral = [p for p in PEOPLE if p['category'] == 'doctoral']
 social = [p for p in PEOPLE if p.get('sic') == 'social']
+vice = [p for p in fellows if p.get('sic') == 'vice-director']   # also counted as a fellow
 LINKEDIN = 'https://www.linkedin.com/company/spatial-intelligence-collective'
 academics = [p for p in lead + fellows if not p.get('nonacademic')]   # university-based members
 practitioners = [p for p in fellows if p.get('nonacademic') and p['category'] != 'honorary']
@@ -283,6 +284,8 @@ PILL = {'lead': 'Director', 'advisory': 'Advisory board'}
 
 def pills(p):
     out = [PILL[p['category']]] if p['category'] in PILL else []
+    if p.get('sic') == 'vice-director':
+        out.append('Vice-Director')
     if p.get('strange') == 'board':
         out.append('STRANGE board')
     if p.get('sic') == 'social':
@@ -322,7 +325,7 @@ NETMAP = network_map(lead + fellows + doctoral, PLACES, LAND)
 N_MEMBERS = len(lead) + len(fellows)
 
 
-regular = lead + az([p for p in fellows if p['category'] != 'honorary'])   # director first, then fellows A to Z
+regular = lead + vice + az([p for p in fellows if p['category'] != 'honorary' and p not in vice])   # director, vice-director, then fellows A to Z
 FELLOWS_SHOWN = 12
 _cc = Counter(p['country'] for p in regular)
 COUNTRY_OPTS = ''.join(f'<option value="{esc(c)}">{esc(c)} ({n})</option>' for c, n in sorted(_cc.items()))
@@ -357,7 +360,7 @@ people_body = f"""<section class="page-head">
 
 <section id="fellows">
   <div class="wrap">
-    <h2 class="label">Director and fellows · {len(regular)}</h2>
+    <h2 class="label">Leadership and fellows · {len(regular)}</h2>
     <p class="filter" id="fellow-tools" hidden><label for="country">Country</label> <select id="country"><option value="">All countries</option>{COUNTRY_OPTS}</select></p>
     <ul class="people cols" id="fellow-list">{''.join(compact(p) for p in regular)}</ul>
     <p class="more" hidden><button class="showall" id="show-all" type="button">Show all {len(regular)}</button></p>
@@ -662,7 +665,7 @@ FAQ = [
     ('Is SIC a university research centre?',
      'SIC is a faculty-led research network and has no formal research centre status at Toronto Metropolitan University or any other institution. It is unincorporated, has no employees, holds no funds, and signs no contracts of its own; any funding for its activities is held by an eligible host institution under that institution\'s rules. Members take part in their individual capacities, and membership does not imply that their institutions endorse SIC.'),
     ('Who leads the Collective?',
-     'SIC is led by its founder and Director, Eric Vaz, who sets its direction, invites members, and appoints its editors and organizers. The Director represents the Collective without speaking on behalf of individual members, and may seek the advice of Fellows on any matter.'),
+     'SIC is led by its founder and Director, Eric Vaz, who sets its direction, invites members, and appoints its editors and organizers. The Director represents the Collective without speaking on behalf of individual members, and may seek the advice of Fellows on any matter. The Vice-Director, Alysha van Duynhoven of Wilfrid Laurier University, shares in setting that direction. She leads the Collective\'s work with students, early-career scholars, and the member community, and has full authority to decide how it is organized.'),
     ('How do people join?',
      'Membership is by invitation of the Director and begins when the invitation is accepted. Fellows are researchers and practitioners whose work advances the purpose of the Collective, and Honorary Fellows are distinguished contributors to the field. Doctoral Members are doctoral researchers whose work falls within its remit.'),
     ('What does membership ask of me?',
@@ -740,7 +743,7 @@ region('people', f"""
       <ul class="people cols">{''.join(small(p) for p in honorary)}</ul>
     </details>
     <details class="group fold" data-fold>
-      <summary><h3>Director and fellows <span class="c">{len(regular)}</span></h3></summary>
+      <summary><h3>Leadership and fellows <span class="c">{len(regular)}</span></h3></summary>
       <ul class="people cols">{''.join(small(p) for p in regular)}</ul>
     </details>
     <details class="group fold" data-fold>
